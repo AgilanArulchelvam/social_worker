@@ -11,6 +11,7 @@
     "min": 45,
     "max": 180
   },
+  "words_per_minute": 150,
   "regenerate_on_failure": false,
   "pronunciations": {}
 }

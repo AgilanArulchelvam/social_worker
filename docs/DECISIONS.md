@@ -8,8 +8,9 @@ rules" table and the one file that defines the rule. Other docs must not restate
 
 | Topic | Rule | Defined in |
 |---|---|---|
-| Project stage | **WP2 done 3 Dec. Pilot `001-delimitation-india` is waiting at gate G2 (research + YouTube script v1). WP3 (script engine) is next.** Work packages in order, each finished only with evidence. | `docs/IMPLEMENTATION_PLAN.md` |
+| Project stage | **WP3 done 3 Dec. Pilot `001-delimitation-india` passed gate G2 (YouTube script v2, Reel script v1). WP4 (storyboard engine) is next.** Work packages in order, each finished only with evidence. | `docs/IMPLEMENTATION_PLAN.md` |
 | Research | Every claim traces to an archived, word-for-word excerpt; high-stakes claims have two independent sources or are attributed to their one source in the script. | `docs/RESEARCH_STANDARD.md` |
+| Scripts | One folder per format, one file per version; an approved version is never edited. Every factual paragraph is claim-tagged; quotations exact; one-source claims attributed; disputed claims worded as reports. | `docs/SCRIPT_STANDARD.md` |
 | Pilot | Episode `001-delimitation-india` (YouTube + Reels) is the pilot (D12). It is made with the pipeline as each work package lands, not by hand. | `docs/IMPLEMENTATION_PLAN.md` |
 | Architecture | `docs/ARCHITECTURE.md` is approved as written, with D2 to D10 and D13 decided as recommended (below). | `docs/ARCHITECTURE.md` |
 | Independence | Social Worker never reads or writes The Coding Mechanic's config, content or accounts. Useful code is copied and adapted, crediting the source (D3). | `docs/ARCHITECTURE.md` §2, §4 |
@@ -26,7 +27,7 @@ rules" table and the one file that defines the rule. Other docs must not restate
 | Portrait safe zone | Text and key action stay inside 288–1248 px down and 120–888 px across on 1080×1920: the area Reels, Shorts and TikTok all leave clear, as `hyperframes check` tests it. | `config/platforms.json` |
 | LLM work | Done in Claude Code sessions, not through the paid Claude API (D10). | `docs/ARCHITECTURE.md` §5a |
 | The Coding Mechanic fixes | Put TCM under git first, then fix its posting prompt and docs, as its own task (WP-T, D13). Not part of WP1. | `docs/IMPLEMENTATION_PLAN.md` |
-| Git | Commit only when the creator asks; never claim a commit or push that didn't happen. | `CLAUDE.md` |
+| Git | Commit and push when the creator asks, and straight after every creator approval (the approved work and its record). No other commits. Never claim a commit or push that didn't happen. | `CLAUDE.md` |
 
 ## Still open
 | # | Decision | Needed by |
@@ -39,6 +40,10 @@ rules" table and the one file that defines the rule. Other docs must not restate
 
 | Date | Decision | Status | Why |
 |---|---|---|---|
+| 3 Dec 2026 | Git rule: every creator approval is committed and pushed straight away, without waiting to be asked | **current** | The creator: "whatever things is approved commit it make it as a rule" (Claude Code session, 3 Dec) |
+| 3 Dec 2026 | G2 approved for the pilot: YouTube script v2 and Reel script v1 (R4), with the research | **current** | The creator: "Approved" (Claude Code session, 3 Dec) |
+| 3 Dec 2026 | WP3 done: `sw script new/check/text`, `sw/script.py`, `docs/SCRIPT_STANDARD.md`; approvals store each file's hash. The check found six untagged lines in the approved YouTube v1, fixed in v2 (tags and two paragraph joins; spoken words unchanged). Reel v1 written from R4 | **current** | Evidence: `pytest` 74 passed (18 new script tests, mutation-checked); `sw script check` 0 errors on YouTube v2 and Reel v1 |
+| 3 Dec 2026 | G2 approved for the pilot: research + YouTube script v1 | done (v1 superseded by v2, approved below) | The creator: "approved" (Claude Code session, 3 Dec) |
 | 3 Dec 2026 | WP2 done: `sw research init/check`, source and claim schemas, `docs/RESEARCH_STANDARD.md`, shortlist template. The pilot's research is recorded. Its YouTube script v1 is script v2 plus six wording changes the check required (the Ambedkar quote corrected; PRS calculations attributed) | **current** | Evidence: `pytest` 56 passed (14 new research tests, mutation-checked); `sw research check 001-delimitation-india`: 0 errors, 0 warnings |
 | 3 Dec 2026 | D12 decided: the pilot is "Delimitation in India: The Complete Story" (`001-delimitation-india`), made through the pipeline (WP2 to WP10) rather than by hand. Topic approved; script v2 (`drafts/delimitation/script_v2.md`) approved by the creator, to be recorded at gate G2 once the research is in WP2's format | **current** | The creator chose "Build pipeline, pilot on it" and "Approve script v2" (answers in the Claude Code session, 3 Dec) |
 | 3 Dec 2026 | WP1b look approved; WP2 started | **current** | The creator: "Approve the look" (answer in the Claude Code session, 3 Dec) |

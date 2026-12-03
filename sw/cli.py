@@ -8,6 +8,9 @@
   sw unlock <episode>
   sw research init <episode>                          create research/ from the templates
   sw research check <episode>                         check sources and claims (docs/RESEARCH_STANDARD.md)
+  sw script new <episode> --format youtube            create the next version (v1 from the template)
+  sw script check <episode> --format youtube          check the latest version (docs/SCRIPT_STANDARD.md)
+  sw script text <episode> --format youtube           print the narration as it will be voiced
   (topic shortlists: copy docs/templates/shortlist.md to episodes/_shortlist/<date>.md)
   sw doctor
 """
@@ -19,6 +22,7 @@ from pathlib import Path
 
 from . import config as cfg
 from . import doctor, episodes, research, validators
+from . import script as scripts
 from .state import FORMATS, Episode, StageFailed, StateError, find_episode, stage_key
 
 
@@ -100,6 +104,34 @@ def cmd_research(a, root):
     return 0 if r.ok else 1
 
 
+def cmd_script(a, root):
+    ep = find_episode(root, a.episode)
+    ep.check_format("script", a.format)
+    d = ep.dir / "script" / a.format
+    if a.action == "new":
+        path = scripts.new_version(d, fmt=a.format, title=ep.info["title"])
+        print(f"created {path.relative_to(root).as_posix()}")
+        if ep.state["approvals"].get(f"script:{a.format}"):
+            print(f"the earlier version stays as approved; this one needs the creator's approval (script:{a.format})")
+        return 0
+    path = scripts.latest(d)
+    if a.action == "text":
+        if path is None:
+            raise StateError(f"no script for {a.format} yet: sw script new {ep.id} --format {a.format}")
+        print(scripts.parse(path).narration(), end="")
+        return 0
+    r, s = scripts.check_episode(ep, a.format)
+    for w in r.warnings:
+        print(f"warn  {w}")
+    for e in r.errors:
+        print(f"FAIL  {e}")
+    if s is not None:
+        wpm = cfg.load(root, "voice")["words_per_minute"]
+        print(f"\n{path.relative_to(root).as_posix()}: {s.words} words, about {s.words / wpm:.1f} min at {wpm:g} words a minute")
+    print(f"{len(r.errors)} error(s), {len(r.warnings)} warning(s)")
+    return 0 if r.ok else 1
+
+
 def cmd_doctor(a, root):
     results = doctor.run(root)
     for level, name, detail in results:
@@ -154,6 +186,12 @@ def parser() -> argparse.ArgumentParser:
     s.add_argument("action", choices=["init", "check"])
     s.add_argument("episode")
     s.set_defaults(fn=cmd_research)
+
+    s = sub.add_parser("script", help="create, check or print an episode's script")
+    s.add_argument("action", choices=["new", "check", "text"])
+    s.add_argument("episode")
+    s.add_argument("--format", required=True, choices=FORMATS)
+    s.set_defaults(fn=cmd_script)
 
     s = sub.add_parser("doctor", help="check tools, configs, vendored files and readiness")
     s.set_defaults(fn=cmd_doctor)

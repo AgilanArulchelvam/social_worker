@@ -19,7 +19,7 @@ from pathlib import Path
 from typing import Callable
 
 from . import config as cfg
-from .jsonio import hash_obj, hash_path, now, read_json, write_json_atomic
+from .jsonio import files_under, hash_obj, hash_path, now, read_json, sha256_file, write_json_atomic
 
 STATE_SCHEMA = 1
 FORMATS = ("youtube", "reel", "short")
@@ -287,7 +287,9 @@ class Episode:
         stale = [k for k in needed if not self.is_fresh(k)]
         if stale:
             raise StateError(f"can't approve {gate}: {', '.join(stale)} not done or changed since it ran")
-        a = {"subject": self._hashes(subject), "at": now(), "by": by, "note": note}
+        files = {f.relative_to(self.dir).as_posix(): sha256_file(f)       # so a changed version can be named
+                 for rel in subject for f in files_under(self.dir / rel)}
+        a = {"subject": self._hashes(subject), "files": files, "at": now(), "by": by, "note": note}
         self.state["approvals"][gate] = a
         self.log("approved", gate, by=by, note=note)
         self.save()

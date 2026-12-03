@@ -169,8 +169,7 @@ script must trace to the research.
 | `episode.json` | `sw new` | Schema: id, slug, title, category, formats wanted, status |
 | `state.json` | `sw` only | Stage status, hashes, approvals, errors, retries, costs (§11) |
 | `research/research.md` + `research/sources.json` + `research/claims.json` | Claude | Every claim has ≥ 1 source; a "high-stakes" claim (statistics, quotations, allegations, casualties) has ≥ 2 independent sources or is marked `single-source` and worded that way |
-| `script/v<n>.md` (one file per version, never overwritten) | Claude / creator | Every factual sentence carries claim tags (`[c12]`), removed before voicing. Cue markers (`{#vote}`) |
-| `script/<format>.md` (youtube, reel, short) | Claude | Each has its own hook and structure (§7 of the brief) |
+| `script/<format>/v<n>.md` (youtube, reel, short; one file per version, never overwritten) | Claude / creator | Every factual paragraph carries claim tags (`[C12]`), removed before voicing. Cue markers (`{#vote}`). Each format has its own hook and structure (§7 of the brief). Rules: `docs/SCRIPT_STANDARD.md` |
 | `storyboard/<format>.json` | Claude | JSON Schema: every scene has the brief's required fields; every narration segment is covered; each asset exists or is listed as to-build |
 | `scenes/<format>/<scene_id>.html` | Claude | Renders alone; passes overlap and blank-frame checks |
 | `audio/` (voice takes, `timing.json`, mix) | `sw` | Hash-addressed; takes are never deleted |
