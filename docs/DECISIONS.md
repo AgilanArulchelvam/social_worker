@@ -18,7 +18,7 @@ rules" table and the one file that defines the rule. Other docs must not restate
 | Visual approach | HTML/CSS/SVG + GSAP, rendered with HyperFrames, finished with ffmpeg. No photorealistic AI video, no per-scene video-generation services. Vendored GSAP and fonts; no network during render. | `docs/ARCHITECTURE.md` §8 |
 | Approvals | Gates: topic, script (with its research), storyboard, final video; plus an explicit publish. Each approval stores the hash of what was approved and lapses if it changes. `sw approve` is run only after the creator has said so. | `sw/state.py`, `CLAUDE.md` |
 | Accuracy | No invented facts, statistics, quotations, people or events. Every factual claim traces to a recorded source. | `docs/ARCHITECTURE.md` §10 (detail: `docs/RESEARCH_STANDARD.md`, WP2) |
-| Voice | ElevenLabs through its **API with a key** in `ELEVENLABS_API_KEY` (D2), generated per section and cached; never regenerate to retry. | `config/voice.json` |
+| Voice | ElevenLabs "Bella" (premade, `hpp4J3VqNfWAUOO0d1Us`), model `eleven_multilingual_v2` (D1), through its **API with a key** in `ELEVENLABS_API_KEY` (D2), generated per section and cached; never regenerate to retry. | `config/voice.json` |
 | Media storage | Audio, renders and scene caches stay **outside git** (git-ignored); git stores hashes in `state.json`. Backed up to `production.json` `media_backup_dir` once the creator names one (D4). | `config/production.json`, `.gitignore` |
 | Music and SFX | Free-licence or owner-licensed libraries only, each file with a recorded licence (D5). | `docs/ARCHITECTURE.md` §9 |
 | Real people | No likeness: neutral figure, silhouette or name card, unless the creator holds rights to a real image (D6). | `docs/ARCHITECTURE.md` §7a |
@@ -33,7 +33,6 @@ rules" table and the one file that defines the rule. Other docs must not restate
 ## Still open
 | # | Decision | Needed by |
 |---|---|---|
-| D1 | Narration voice and model (choose from a shortlist after a 30 s test) | WP6 |
 | D4b | The backup location for media | First real voice take (WP6) |
 | D11 | Posting cadence | After the pilot (WP10) |
 
@@ -41,6 +40,7 @@ rules" table and the one file that defines the rule. Other docs must not restate
 
 | Date | Decision | Status | Why |
 |---|---|---|---|
+| 3 Dec 2026 | D1 decided: narration voice is ElevenLabs premade "Bella - Professional, Bright, Warm" (`hpp4J3VqNfWAUOO0d1Us`); model `eleven_multilingual_v2` (Claude's default for long-form narration, open to change after the first take) | **current** | The creator: "Use bella" (Claude Code session, 3 Dec) |
 | 3 Dec 2026 | WP5 look approved, with the map convention as shown (D7: borders as administered, every disputed area involving India hatched and dashed, convention named on screen) and the rest of the library deferred until an episode needs it | **current** | The creator: "Approved" in reply to the gallery sheets and the three questions (look, border convention, deferral), Claude Code session, 3 Dec |
 | 3 Dec 2026 | WP5 built for the pilot's needs: `indiaMap` and `constituencyMesh` (Natural Earth, pinned commit, `scripts/mapdata.py`), counters, share bars, timeline, document and source cards, seat grid, vote board, checklist, name and end cards, freeze lock, balance scale, school, invented states; gallery demos and `scripts/gallery.mjs` (visual regression, type size and safe-zone checks); `SW.fontsReady` loads every face before text is measured. The rest of the brief's library (chamber layouts, street, house, office, routes and markers, newspaper, transitions) is deferred until an episode needs it | **current** | Evidence: `pytest` 91 passed (5 new); `node scripts/gallery.mjs`: 64 frames, 0 problems |
 | 3 Dec 2026 | G3 approved for the pilot: YouTube storyboard (22 scenes) and Reel storyboard (6 scenes), with the Parliament building drawn as the generic civic building | **current** | The creator: "Approved" (Claude Code session, 3 Dec) |

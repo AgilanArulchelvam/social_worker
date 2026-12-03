@@ -3,9 +3,9 @@
   "provider": "elevenlabs",
   "route": "api",
   "api_key_env": "ELEVENLABS_API_KEY",
-  "voice_id": null,
-  "voice_name": null,
-  "model": null,
+  "voice_id": "hpp4J3VqNfWAUOO0d1Us",
+  "voice_name": "Bella - Professional, Bright, Warm (ElevenLabs premade)",
+  "model": "eleven_multilingual_v2",
   "settings": {},
   "section_seconds": {
     "min": 45,
