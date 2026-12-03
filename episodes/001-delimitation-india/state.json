@@ -66,12 +66,12 @@
       "configs": {},
       "tools": {},
       "outputs": {
-        "script/reel": "510616f7147f2a4e098a4413ce8b9db923e5ebca1f9505325c8c455e9606e334"
+        "script/reel": "8b690d9673a67139a6c50c932f9f8a9ce76b28398a8fe13103cf4d796acd9142"
       },
-      "started": "2026-12-03T15:41:15+00:00",
-      "finished": "2026-12-03T15:41:15+00:00",
+      "started": "2026-12-03T16:06:44+00:00",
+      "finished": "2026-12-03T16:06:44+00:00",
       "error": null,
-      "attempts": 2,
+      "attempts": 3,
       "failures": 0,
       "provider": null,
       "cost": null
@@ -168,7 +168,7 @@
     "script:reel": {
       "subject": {
         "research": "937890ec6faa6166d628fd842183bc4a44a662cb7f880af93f1bc27730b6d862",
-        "script/reel": "510616f7147f2a4e098a4413ce8b9db923e5ebca1f9505325c8c455e9606e334"
+        "script/reel": "8b690d9673a67139a6c50c932f9f8a9ce76b28398a8fe13103cf4d796acd9142"
       },
       "files": {
         "research/archive/assam.txt": "38d5b05525ef1de73f001db60b62e9081d247041a9e7a7ca6da1ad34f9a041b6",
@@ -192,11 +192,12 @@
         "research/research.md": "7806412433b94e52f55509d6a78df0f16f449360847b68d927b03f2c32af2d23",
         "research/sources.json": "7b85b7ac7c3c96b3196be340794798e98d52ae4a9b14a65b5f5d1d19b70e7b2c",
         "script/reel/v1.md": "64179a8d1626f164d06597cad36060a90e2cd490e0313d8d316f5bde15e29fda",
-        "script/reel/v2.md": "1ad704b96a8815cf4425a98034099b28c6e9f3b1cd4a3cf1ee4437ee35ee03c2"
+        "script/reel/v2.md": "1ad704b96a8815cf4425a98034099b28c6e9f3b1cd4a3cf1ee4437ee35ee03c2",
+        "script/reel/v3.md": "5825998db28fbb1052a3a9c05c04942f679aba2ab880b502da343041e1ce2332"
       },
-      "at": "2026-12-03T15:41:19+00:00",
+      "at": "2026-12-03T16:06:44+00:00",
       "by": "creator",
-      "note": "Reel script v2 (opening line \"So what does it actually do?\" replacing \"Here's what it does, in about a minute.\"): the creator replied \"Approved\" to the question proposing this line, Claude Code session, 3 Dec"
+      "note": "Reel script v3 (simple explainer, 255 words): the creator said \"Now it's ok\" after reviewing the draft, Claude Code session, 3 Dec"
     },
     "storyboard:youtube": {
       "subject": {
@@ -424,6 +425,25 @@
       "event": "done",
       "stage": "storyboard:reel",
       "cost": null
+    },
+    {
+      "at": "2026-12-03T16:06:44+00:00",
+      "event": "started",
+      "stage": "script:reel",
+      "attempt": 3
+    },
+    {
+      "at": "2026-12-03T16:06:44+00:00",
+      "event": "done",
+      "stage": "script:reel",
+      "cost": null
+    },
+    {
+      "at": "2026-12-03T16:06:44+00:00",
+      "event": "approved",
+      "stage": "script:reel",
+      "by": "creator",
+      "note": "Reel script v3 (simple explainer, 255 words): the creator said \"Now it's ok\" after reviewing the draft, Claude Code session, 3 Dec"
     }
   ]
 }

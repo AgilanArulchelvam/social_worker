@@ -15,6 +15,17 @@ rules are in [RESEARCH_STANDARD.md](RESEARCH_STANDARD.md); the approval rules ar
 - Each format has its own hook and structure. A Reel or Short stands alone, keeps every caveat in the
   same video, and ends with a short call to action.
 
+## Style: a simple explainer
+Every script explains; it doesn't just narrate. Write for a viewer who has never heard of the
+topic (the creator, 3 Dec 2026):
+- Open on the news or a puzzle, then explain: what it is, why it happened, what the problem is,
+  what is being done about it, what happens next, and the open question.
+- Short sentences and everyday words. Explain every term the first time it comes up ("a census,
+  the count of everyone in the country"); prefer plain words to legal ones ("agree" for "ratify").
+- One idea per scene. A comparison from daily life helps, marked `[hypothetical]`.
+- Simple never means loose: every fact keeps its claim tag and its caveats.
+This is reviewed by the creator at gate G2; the check can't judge it.
+
 ## Layout
 - Scenes are `## Scene N: title` sections.
 - Narration is the text under a `**Voiceover**` line. Paragraphs are separated by blank lines.
