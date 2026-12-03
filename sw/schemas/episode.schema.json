@@ -9,7 +9,7 @@
     "slug": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"},
     "title": {"type": "string", "minLength": 3},
     "category": {"type": "string"},
-    "formats": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"enum": ["youtube", "reel", "short"]}},
+    "formats": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "pattern": "^(youtube|reel|short)$|^(reel|short)-[a-z0-9]{1,12}$"}},
     "source": {"enum": ["creator", "discovered"]},
     "created": {"type": "string"}
   }

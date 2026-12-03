@@ -13,17 +13,13 @@
       },
       "purpose": "Stop the scroll: Parliament voted on MPs per state; promise a simple explanation.",
       "setting": "Parliament (generic civic building)",
-      "visual": "The generic civic building; two PASSED stamps land, one per House. Cover text: MORE MPs FOR EVERY STATE?",
+      "visual": "Full-screen India map; constituency lines draw across ten big states; the generic Parliament rises from the bottom; two PASSED stamps.",
       "layout": "Portrait: building in the middle band; stamps above it, inside the safe zone.",
       "camera": "fast push-in, then hold",
       "beats": [
         {
           "at": "p1",
-          "action": "Two PASSED stamps land."
-        },
-        {
-          "at": "p2",
-          "action": "Title card: 'Simply explained'."
+          "action": "Mesh draws; Parliament rises; PASSED stamps"
         }
       ],
       "on_screen_text": [
@@ -33,12 +29,34 @@
           "role": "title"
         },
         {
+          "text": "PASSED · LOK SABHA",
+          "claims": [
+            "C26"
+          ],
+          "role": "label"
+        },
+        {
+          "text": "PASSED · RAJYA SABHA",
+          "claims": [
+            "C27"
+          ],
+          "role": "label"
+        },
+        {
           "text": "Simply explained",
           "claims": [],
           "role": "caption"
         }
       ],
-      "source_cards": [],
+      "source_cards": [
+        {
+          "text": "Source: PRS Legislative Research",
+          "claims": [
+            "C26",
+            "C27"
+          ]
+        }
+      ],
       "characters": [],
       "assets": [
         {
@@ -63,46 +81,77 @@
       },
       "purpose": "Teach the rule: more people, more MPs; a census counts people; delimitation redraws the map.",
       "setting": "India map",
-      "visual": "India map; people dots fill each state; seat chairs appear in proportion. Then the census: a tally counts the dots, and constituency lines redraw inside a state (labelled illustrative).",
+      "visual": "Two real states drawn on their own: Uttar Pradesh (80 MPs) with more people dots than Tamil Nadu (39 MPs). Then Tamil Nadu's real outline fills with people and is divided into four example areas (labelled 'Example lines').",
       "layout": "Portrait: map top half; one-line captions below.",
       "camera": "slow push-in",
       "beats": [
         {
           "at": "p3",
-          "action": "Dots fill states; seats appear in proportion."
+          "action": "Uttar Pradesh and Tamil Nadu fill with people; MP counts appear"
         },
         {
           "at": "p4",
-          "action": "Tally counts; lines redraw: 'Delimitation = redrawing the map'."
+          "action": "Census fills Tamil Nadu; example lines divide it"
         }
       ],
       "on_screen_text": [
         {
-          "text": "More people → more MPs",
-          "claims": [],
-          "role": "caption"
+          "text": "More people,\nmore MPs",
+          "claims": [
+            "C3"
+          ],
+          "role": "title"
         },
         {
-          "text": "Census = counting everyone",
-          "claims": [],
+          "text": "Uttar Pradesh:\n80 MPs",
+          "claims": [
+            "C2"
+          ],
           "role": "label"
         },
         {
-          "text": "Delimitation = redrawing the map",
-          "claims": [],
+          "text": "Tamil Nadu:\n39 MPs",
+          "claims": [
+            "C1"
+          ],
           "role": "label"
         },
         {
-          "text": "Illustrative boundaries",
-          "claims": [],
+          "text": "Census:\ncount everyone",
+          "claims": [
+            "C3"
+          ],
           "role": "caption"
+        },
+        {
+          "text": "Delimitation:\nredraw the lines",
+          "claims": [
+            "C3"
+          ],
+          "role": "caption"
+        },
+        {
+          "text": "About the same number of people in each area",
+          "claims": [
+            "C4"
+          ],
+          "role": "caption"
+        },
+        {
+          "text": "Example\nlines",
+          "claims": [],
+          "role": "label",
+          "hypothetical": true
         }
       ],
       "source_cards": [
         {
           "text": "Source: PRS Legislative Research",
           "claims": [
-            "C3"
+            "C1",
+            "C2",
+            "C3",
+            "C4"
           ]
         }
       ],
@@ -132,6 +181,13 @@
           "kind": "component",
           "status": "exists",
           "component": "sourceCard"
+        },
+        {
+          "id": "real_state_divided",
+          "kind": "component",
+          "status": "exists",
+          "component": "realState",
+          "describes": "A real state's outline filled with people and divided into example areas. No invented states (the creator, 3 Dec)."
         }
       ],
       "transition_in": "push",
@@ -147,17 +203,17 @@
       },
       "purpose": "1976: seats frozen on 1971 numbers, to encourage slower population growth.",
       "setting": "India map",
-      "visual": "A calendar flips to 1976; the freeze lock settles over the map with '1971' on it. Then a small family icon for 'slow population growth'.",
+      "visual": "The real map: Uttar Pradesh and Tamil Nadu labelled with locked seat counts; the year runs from 1976 to 2026 while people dots grow everywhere; frost and a lock settle.",
       "layout": "Portrait: map and lock in the middle band; date chip above.",
       "camera": "static",
       "beats": [
         {
           "at": "p5",
-          "action": "Calendar 1976; lock settles: 'Frozen at 1971 numbers'."
+          "action": "Year counter runs; dots grow; numbers lock"
         },
         {
           "at": "p6",
-          "action": "Caption: 'Goal: slower population growth'."
+          "action": "Why: slower population growth"
         }
       ],
       "on_screen_text": [
@@ -169,7 +225,21 @@
           "role": "date"
         },
         {
-          "text": "Frozen at 1971 numbers",
+          "text": "Uttar Pradesh: 80 🔒",
+          "claims": [
+            "C2"
+          ],
+          "role": "label"
+        },
+        {
+          "text": "Tamil Nadu: 39 🔒",
+          "claims": [
+            "C1"
+          ],
+          "role": "label"
+        },
+        {
+          "text": "Seats frozen at 1971 numbers",
           "claims": [
             "C6",
             "C11"
@@ -177,7 +247,7 @@
           "role": "caption"
         },
         {
-          "text": "Goal: slower population growth",
+          "text": "Why? To slow population growth",
           "claims": [
             "C7"
           ],
@@ -188,9 +258,11 @@
         {
           "text": "Source: PRS Legislative Research",
           "claims": [
+            "C1",
+            "C2",
             "C6",
-            "C11",
-            "C7"
+            "C7",
+            "C11"
           ]
         }
       ],
@@ -229,31 +301,67 @@
       },
       "purpose": "Show why the freeze matters now: by population, states that slowed down would lose out.",
       "setting": "Share bars",
-      "visual": "Two invented states grow different numbers of people; then one real comparison: Tamil Nadu 43 by population vs 59 under the plan (PRS).",
-      "layout": "Portrait: invented states top; comparison bars below.",
+      "visual": "The real map: Tamil Nadu and Kerala teal, Uttar Pradesh and Bihar ochre, with a legend; then the map moves aside for a table of PRS estimates.",
+      "layout": "Portrait: real map top; comparison table below.",
       "camera": "static",
       "beats": [
         {
           "at": "p7",
-          "action": "Invented states grow; then bars: 43 vs 59."
+          "action": "Colour four states; then the table"
         }
       ],
       "on_screen_text": [
         {
-          "text": "Two invented states",
-          "claims": [],
-          "role": "caption",
-          "hypothetical": true
+          "text": "Seats if they followed population:",
+          "claims": [
+            "C12"
+          ],
+          "role": "caption"
         },
         {
-          "text": "Tamil Nadu by population: 43",
+          "text": "■ fewer than this plan gives",
+          "claims": [
+            "C12"
+          ],
+          "role": "label"
+        },
+        {
+          "text": "■ more than this plan gives",
+          "claims": [
+            "C12"
+          ],
+          "role": "label"
+        },
+        {
+          "text": "MPs: by population vs this plan",
+          "claims": [
+            "C12"
+          ],
+          "role": "caption"
+        },
+        {
+          "text": "Tamil Nadu 43 → 59",
           "claims": [
             "C12"
           ],
           "role": "figure"
         },
         {
-          "text": "Tamil Nadu under the plan: 59",
+          "text": "Kerala 21 → 30",
+          "claims": [
+            "C12"
+          ],
+          "role": "figure"
+        },
+        {
+          "text": "Uttar Pradesh 137 → 120",
+          "claims": [
+            "C12"
+          ],
+          "role": "figure"
+        },
+        {
+          "text": "Bihar 75 → 60",
           "claims": [
             "C12"
           ],
@@ -262,7 +370,7 @@
       ],
       "source_cards": [
         {
-          "text": "Source: PRS Legislative Research",
+          "text": "Source: PRS Legislative Research (estimates)",
           "claims": [
             "C12"
           ]
@@ -302,25 +410,25 @@
       },
       "purpose": "The answer: every state +50%; a bigger cake, same slices; 543 → about 824; shares fixed to 2051; one in three seats for women.",
       "setting": "Cake, then seat counter",
-      "visual": "A cake grows bigger and every slice grows with it. Then the counter climbs 543 → about 824, share bars stay level with '2051', and one-third of the seat grid lights up.",
+      "visual": "Growing bars for Tamil Nadu 39 → 59 and Uttar Pradesh 80 → 120; a cake that grows while Tamil Nadu's slice keeps its share; a chamber of 543 that becomes about 824; 100 seats with 33 lit.",
       "layout": "Portrait: cake centred; counter above, bars and grid below as each comes in.",
       "camera": "slow push-in",
       "beats": [
         {
           "at": "p8",
-          "action": "Every state +50%."
+          "action": "Bars grow by half"
         },
         {
           "at": "p9",
-          "action": "Cake grows; slices keep their shares."
+          "action": "Bigger cake, same slices"
         },
         {
           "at": "p10",
-          "action": "Counter 543 → about 824; bars level; '2051'."
+          "action": "543 → about 824; maximum 850; shares to 2051"
         },
         {
           "at": "p11",
-          "action": "One-third of seat grid lights up."
+          "action": "1 in 3 seats for women"
         }
       ],
       "on_screen_text": [
@@ -332,16 +440,51 @@
           "role": "figure"
         },
         {
-          "text": "A bigger cake",
+          "text": "Tamil Nadu",
+          "claims": [
+            "C1",
+            "C31"
+          ],
+          "role": "label"
+        },
+        {
+          "text": "Uttar Pradesh",
+          "claims": [
+            "C2"
+          ],
+          "role": "label"
+        },
+        {
+          "text": "A bigger cake,\nthe same slices",
           "claims": [],
-          "role": "caption",
+          "role": "title",
           "hypothetical": true
         },
         {
-          "text": "543 → about 824 (PRS)",
+          "text": "Tamil Nadu's slice: 7.18% → 7.16%",
           "claims": [
-            "C39",
+            "C31"
+          ],
+          "role": "figure"
+        },
+        {
+          "text": "Lok Sabha today: 543 seats",
+          "claims": [
+            "C39"
+          ],
+          "role": "figure"
+        },
+        {
+          "text": "About 824 seats (PRS estimate)",
+          "claims": [
             "C22"
+          ],
+          "role": "figure"
+        },
+        {
+          "text": "Legal maximum: 850",
+          "claims": [
+            "C21"
           ],
           "role": "figure"
         },
@@ -350,25 +493,40 @@
           "claims": [
             "C23"
           ],
-          "role": "date"
+          "role": "caption"
         },
         {
-          "text": "1 in 3 seats for women · 15 years",
+          "text": "1 in 3 seats for women",
           "claims": [
-            "C13",
-            "C24"
+            "C13"
           ],
           "role": "figure"
+        },
+        {
+          "text": "for 15 years",
+          "claims": [
+            "C24"
+          ],
+          "role": "caption"
         }
       ],
       "source_cards": [
         {
+          "text": "Source: PRS Legislative Research",
+          "claims": [
+            "C1",
+            "C2",
+            "C20",
+            "C31"
+          ]
+        },
+        {
           "text": "Source: PRS Legislative Research; Wikipedia",
           "claims": [
-            "C20",
+            "C39",
             "C22",
-            "C23",
-            "C39"
+            "C21",
+            "C23"
           ]
         },
         {
@@ -425,7 +583,7 @@
       },
       "purpose": "Keep the caveat: 14 of 28 state assemblies, then the President; nothing changes until then.",
       "setting": "Checklist",
-      "visual": "Two ticks (Lok Sabha, Rajya Sabha), then two empty boxes: '14 of 28 states agree' and 'President approves'. Boxes pulse.",
+      "visual": "Ticks for the Lok Sabha and Rajya Sabha; a grid of 28 state boxes with 14 outlined and pulsing; then the President; then 'Nothing changes yet'.",
       "layout": "Portrait: checklist in the middle band.",
       "camera": "slow push-in",
       "beats": [
@@ -440,37 +598,38 @@
       ],
       "on_screen_text": [
         {
-          "text": "Lok Sabha ✓",
+          "text": "Lok Sabha",
           "claims": [
             "C26"
           ],
           "role": "label"
         },
         {
-          "text": "Rajya Sabha ✓",
+          "text": "Rajya Sabha",
           "claims": [
             "C27"
           ],
           "role": "label"
         },
         {
-          "text": "14 of 28 states agree",
+          "text": "States: 14 of 28 must agree",
           "claims": [
             "C28"
           ],
-          "role": "figure"
+          "role": "caption"
         },
         {
-          "text": "President approves",
+          "text": "Then the President",
           "claims": [
             "C29"
           ],
-          "role": "label"
+          "role": "caption"
         },
         {
           "text": "Nothing changes yet",
           "claims": [
-            "C28"
+            "C28",
+            "C29"
           ],
           "role": "caption"
         }
@@ -519,7 +678,7 @@
       },
       "purpose": "Leave the open question and send viewers to the full story.",
       "setting": "Balance scale, then end card",
-      "visual": "The balance scale tips one way, then the other; then the end card: channel name and 'Full story on YouTube'.",
+      "visual": "A balance scale tilts between 'Equal for people' and 'Fair to states'; then the end card.",
       "layout": "Portrait: scale centred; end card in the safe zone.",
       "camera": "static",
       "beats": [
@@ -533,6 +692,16 @@
           "text": "Is this fair?",
           "claims": [],
           "role": "title"
+        },
+        {
+          "text": "Equal for\npeople",
+          "claims": [],
+          "role": "label"
+        },
+        {
+          "text": "Fair to\nstates",
+          "claims": [],
+          "role": "label"
         },
         {
           "text": "Full story on YouTube",

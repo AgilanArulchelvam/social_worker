@@ -28,6 +28,15 @@
             "type": "object", "required": ["top", "bottom", "left", "right"],
             "additionalProperties": {"type": "integer", "minimum": 0}
           },
+          "captions": {
+            "type": "object", "required": ["line_chars"],
+            "properties": {
+              "line_chars": {"type": "integer", "minimum": 12, "maximum": 60},
+              "font": {"type": "string"}, "font_file": {"type": "string"},
+              "size_px": {"type": "integer", "minimum": 24}, "box_px": {"type": "integer", "minimum": 0},
+              "lift_px": {"type": "integer", "minimum": 0}
+            }
+          },
           "thumbnail": {
             "type": "object", "required": ["width", "height"],
             "properties": {"width": {"type": "integer"}, "height": {"type": "integer"}}

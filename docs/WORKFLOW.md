@@ -55,6 +55,7 @@ Neither Instagram's nor YouTube's API can set a profile picture or banner, so th
 | Script approval | **The creator** | `sw approve <id> script:<format> --note "..."` (covers the research too) |
 | Storyboard | Claude writes `storyboard/<format>.json` (paragraph numbers from `sw script text <id> --format <format> --numbered`) | `sw storyboard check <id> --format <format>`, then `sw record <id> storyboard --format <format>`; `sw storyboard assets` lists what to build |
 | Narration | Claude writes tone directions in `voice/<format>.directions.json` (eleven_v4 tags by paragraph number, never in the script), runs `sw voice plan <id> --format <format>`, generates one take per section through the ElevenLabs connector (`generations_count` 1, never retried), and imports it with `sw voice import <id> --format <format> --section sNN --url URL --flow ID --credits N` | `sw voice check <id> --format <format>`, then `sw record <id> voice --format <format>` |
+| Subtitles | `sw subtitles <id> --format <format>` after `sw voice align`: the approved narration's words, timed to the takes' pauses. Writes `subtitles/<format>.srt` and `.vtt` (YouTube's caption file) and, for Reels and Shorts, `.ass`, which the render burns in | The command fails if a burned line is wider than the safe zone; the render fails if scene text sits under the captions |
 | Storyboard approval | **The creator** | `sw approve <id> storyboard:<format> --note "..."` |
 | Later stages | `sw` itself | Added in WP6 to WP9 |
 

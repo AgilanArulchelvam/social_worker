@@ -24,6 +24,7 @@ from pathlib import Path
 
 from .jsonio import read_json, sha256_file
 from .research import Report, normalise
+from .state import base_format
 
 VERSION_FILE = re.compile(r"^v([1-9][0-9]*)\.md$")
 SCENE = re.compile(r"^##\s+(.+?)\s*$")
@@ -221,7 +222,7 @@ def new_version(fmt_dir: Path, *, fmt: str, title: str) -> Path:
         text = v[-1][1].read_text(encoding="utf-8")
         text = re.sub(r"(\(\w+ script, v)[0-9]+(\))", rf"\g<1>{n}\2", text, count=1)
     else:
-        text = TEMPLATES[fmt].format(title=title, n=n)
+        text = TEMPLATES[base_format(fmt)].format(title=title, n=n)
     path = d / f"v{n}.md"
     fd = os.open(path, os.O_CREAT | os.O_EXCL | os.O_WRONLY)     # fails if it exists
     with os.fdopen(fd, "w", encoding="utf-8", newline="\n") as fh:
@@ -357,7 +358,7 @@ def check_episode(ep, fmt: str) -> tuple[Report, Script | None]:
         r.errors.append(f"no script for {fmt}: `sw script new {ep.id} --format {fmt}`")
         return r, None
     stray = [f.name for f in d.iterdir() if f.is_file() and not VERSION_FILE.match(f.name)]
-    limits = cfg.load(ep.root, "platforms")["formats"][fmt]
+    limits = cfg.load(ep.root, "platforms")["formats"][base_format(fmt)]
     wpm = cfg.load(ep.root, "voice")["words_per_minute"]
     r, s = check(path, ep.dir / "research", fmt=fmt, limits=limits, wpm=wpm)
     for name in stray:

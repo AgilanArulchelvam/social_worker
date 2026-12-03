@@ -1,0 +1,24 @@
+{
+  "_about": "What was posted, where and when. Written by hand until `sw publish` exists (WP9).",
+  "format": "youtube",
+  "platform": "youtube",
+  "channel_id": "UCbU4w4gtrXClFg8IoYhGoKA",
+  "handle": "@thesocial_worker01",
+  "video_id": "jW_VjcwFd7U",
+  "url": "https://www.youtube.com/watch?v=jW_VjcwFd7U",
+  "privacy": "private",
+  "uploaded_at": "2026-12-03T17:55:06Z",
+  "title": "Why Are Southern States Worried About Delimitation?",
+  "script": "v4",
+  "video_file": "output/renders/001-delimitation-india/youtube.mp4",
+  "video_sha256": "a61f000351613368e140a2343febcb7d05b78f4be6a1596f4dc343a589d94b20",
+  "package": "review/youtube/package (title, description, captions, thumbnail)",
+  "captions": { "language": "en", "file": "review/youtube/package/captions.en.srt", "status": "serving" },
+  "thumbnail": {
+    "file": "review/youtube/package/thumbnail.jpg",
+    "set": false,
+    "why": "YouTube refused: custom thumbnails need a verified channel (youtube.com/verify)"
+  },
+  "requested_by": "creator: \"Post the youtube video\"; title, cover and private visibility chosen by the creator in the Claude Code session, 3 Dec 2026. The cover is the creator's own image.",
+  "via": "Composio YOUTUBE_MULTIPART_UPLOAD_VIDEO"
+}

@@ -195,6 +195,54 @@
     };
   };
 
+  // ---- a real state, drawn large on its own (data/india.js outline), filled with people dots and
+  // divided into `parts` areas of about equal numbers of people. The creator's rule: no invented
+  // states; examples use a real state's shape. Numbers shown on it are the script's, never the map's.
+  C.realState = function (parent, { name, x, y, w, h, people = 140, parts = 4, seed = 1, colour }) {
+    const st = SW.data.india.states[name];
+    if (!st) throw new Error(`no state "${name}" in data/india.js`);
+    const g = SW.el('g', { class: 'sw-real-state' }, parent);
+    const probe = SW.el('path', { d: st.d }, g);
+    const bb = probe.getBBox();
+    probe.remove();
+    const k = Math.min(w / bb.width, h / bb.height);
+    const ox = x + (w - bb.width * k) / 2 - bb.x * k, oy = y + (h - bb.height * k) / 2 - bb.y * k;
+    const inner = SW.el('g', { transform: `translate(${ox.toFixed(1)} ${oy.toFixed(1)}) scale(${k.toFixed(4)})` }, g);
+    const outline = SW.el('path', { d: st.d, fill: colour || T().paper_shade, stroke: T().ink, 'stroke-width': 5 / k, 'stroke-linejoin': 'round' }, inner);
+    const r = SW.rng(seed);
+    const dots = [], pts = [];
+    let tries = 0;
+    while (dots.length < people && tries++ < people * 200) {
+      const px = bb.x + r.range(0.03, 0.97) * bb.width, py = bb.y + r.range(0.03, 0.97) * bb.height;
+      if (!outline.isPointInFill(new DOMPoint(px, py))) continue;
+      pts.push([px, py]);
+      dots.push(SW.el('circle', { cx: px.toFixed(2), cy: py.toFixed(2), r: 7 / k, fill: r.pick([T().slate, T().teal, T().ink]) }, inner));
+    }
+    // cuts: split the dots into equal groups by angle round their centre
+    const cx = pts.reduce((a, p) => a + p[0], 0) / pts.length, cy = pts.reduce((a, p) => a + p[1], 0) / pts.length;
+    const ang = pts.map(([px, py]) => Math.atan2(py - cy, px - cx)).sort((a, b) => a - b);
+    const clipId = `rs-clip-${seed}`;
+    const clip = SW.el('clipPath', { id: clipId }, SW.defs(parent.ownerSVGElement || parent));
+    SW.el('path', { d: st.d }, clip);
+    const cutsG = SW.el('g', { 'clip-path': `url(#${clipId})` }, inner);
+    const reach = Math.max(bb.width, bb.height);
+    const cuts = [];
+    for (let i = 0; i < parts; i++) {
+      const j = Math.floor((i * ang.length) / parts);
+      const a = i === 0 ? ang[0] - 0.02 : (ang[j - 1] + ang[j]) / 2;
+      cuts.push(SW.el('path', { d: `M${cx.toFixed(1)} ${cy.toFixed(1)} L${(cx + Math.cos(a) * reach).toFixed(1)} ${(cy + Math.sin(a) * reach).toFixed(1)}`,
+        fill: 'none', stroke: T().teal, 'stroke-width': 7 / k, 'stroke-linecap': 'round' }, cutsG));
+    }
+    return {
+      g, dots, cuts, outline, centre: { x: ox + cx * k, y: oy + cy * k },
+      draw(tl, at) { tl.from(outline, { drawSVG: '0%', duration: M().transition_s, ease: 'power2.inOut' }, at); },
+      fill(tl, at, dur) { tl.from(dots, { scale: 0, transformOrigin: '50% 50%', duration: M().reveal_s * 0.6, stagger: { amount: dur || 1.5, from: 'random' } }, at); },
+      divide(tl, at, dur) { cuts.forEach((c, i) => tl.from(c, { drawSVG: '0%', duration: (dur || 1.6) / parts * 1.4, ease: 'power1.inOut' }, at + (i * (dur || 1.6)) / parts)); },
+      // move the lines (the redraw), turning each cut about the centre
+      redraw(tl, at, dur) { tl.to(cuts, { rotation: (i) => (i % 2 ? 10 : -8), svgOrigin: `${cx.toFixed(1)} ${cy.toFixed(1)}`, duration: dur || 2.4, ease: 'power2.inOut' }, at); },
+    };
+  };
+
   // ---- cake: a round cake seen from above, cut into slices (shares). grow() bakes a bigger cake:
   // every slice grows and keeps its share. The script's comparison, never data.
   C.cake = function (parent, { x, y, r = 200, shares = [0.3, 0.25, 0.2, 0.15, 0.1], seed = 1 }) {

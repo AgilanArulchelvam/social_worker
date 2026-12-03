@@ -7,7 +7,7 @@
   "properties": {
     "_about": {"type": "string"},
     "episode": {"type": "string", "pattern": "^[0-9]{3}-[a-z0-9-]+$"},
-    "format": {"enum": ["youtube", "reel", "short"]},
+    "format": {"type": "string", "pattern": "^(youtube|reel|short)$|^(reel|short)-[a-z0-9]{1,12}$"},
     "script_version": {"type": "string", "pattern": "^v[1-9][0-9]*$"},
     "notes": {"type": "string"},
     "scenes": {

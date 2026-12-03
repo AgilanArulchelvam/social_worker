@@ -19,17 +19,25 @@ const args = process.argv.slice(4);
 const opt = (f) => (args.includes(f) ? args[args.indexOf(f) + 1] : null);
 const EP = path.resolve(ROOT, epArg || '');
 const FORMATS = { youtube: ['landscape', 1920, 1080], reel: ['portrait', 1080, 1920], short: ['portrait', 1080, 1920] };
-if (!fs.existsSync(EP) || !FORMATS[fmt]) {
+// a variant ("reel-r5") renders like its base format ("reel")
+const baseFmt = /^(reel|short)-[a-z0-9]{1,12}$/.test(fmt || '') ? fmt.split('-')[0] : fmt;
+if (!fs.existsSync(EP) || !FORMATS[baseFmt]) {
   console.error('usage: node scripts/render.mjs <episode-dir> <youtube|reel|short> [--stills t,...] [--draft]');
   process.exit(2);
 }
-const [format, W, H] = FORMATS[fmt];
+const [format, W, H] = FORMATS[baseFmt];
 const epId = path.basename(EP);
 const read = (p) => JSON.parse(fs.readFileSync(p, 'utf8'));
 const timing = read(path.join(EP, 'audio', fmt, 'timing.json'));
 const board = read(path.join(EP, 'storyboard', `${fmt}.json`));
 const style = read(path.join(ROOT, 'config', 'visual_style.json'));
-const zone = read(path.join(ROOT, 'config', 'platforms.json')).formats[fmt].safe_zone;
+const platform = read(path.join(ROOT, 'config', 'platforms.json')).formats[baseFmt];
+const zone = platform.safe_zone;
+// burned-in captions (sw/subtitles.py writes subtitles/<format>.ass): scene text must keep clear of
+// the band they use, the bottom of the safe zone, two lines high
+const cap = platform.subtitles === 'burned' ? platform.captions : null;
+const capFile = path.join(EP, 'subtitles', `${fmt}.ass`);
+const bandTop = cap ? H - zone.bottom - cap.lift_px - Math.ceil(2 * cap.size_px * 1.22) - cap.box_px : H;
 if (board.script_version !== timing.script) throw new Error(`storyboard is for script ${board.script_version}, narration for ${timing.script}`);
 const ids = board.scenes.map((s) => s.id).join(',');
 if (ids !== timing.scenes.map((s) => s.id).join(',')) throw new Error('storyboard scenes and timing scenes differ: run `sw voice align` again');
@@ -83,6 +91,9 @@ if (!problems.length) {
       if (x.l < zone.left - 1 || x.r > W - zone.right + 1 || x.t < zone.top - 1 || x.b > H - zone.bottom + 1) {
         problems.push(`${t.toFixed(1)} s: "${x.text}" is outside the safe zone (${Math.round(x.l)},${Math.round(x.t)})-(${Math.round(x.r)},${Math.round(x.b)})`);
       }
+      if (cap && x.b > bandTop + 1 && x.t < H - zone.bottom) {
+        problems.push(`${t.toFixed(1)} s: "${x.text}" is under the captions (bottom ${Math.round(x.b)}, captions from ${bandTop})`);
+      }
     }
     if (stills) {
       const file = path.join(OUT, `${fmt}-${t.toFixed(1)}s.png`);
@@ -126,8 +137,17 @@ const loud = (inp, filter) => {
 const m = loud(inputs, `${base},loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json`);
 const second = `${base},loudnorm=I=-14:TP=-1.5:LRA=11:measured_I=${m.input_i}:measured_TP=${m.input_tp}:measured_LRA=${m.input_lra}:measured_thresh=${m.input_thresh}:offset=${m.target_offset},aresample=48000,apad=whole_dur=${duration}[a]`;
 const final = path.join(OUT, `${fmt}.mp4`);
+let audioGraph = second.replace(/\[(\d+):a\]/g, (_, i) => `[${+i + 1}:a]`);
+let video = ['-map', '0:v', '-c:v', 'copy'];
+if (cap) {   // burn the captions in: re-encode the picture once
+  if (!fs.existsSync(capFile) || fs.statSync(capFile).mtimeMs < fs.statSync(path.join(EP, 'audio', fmt, 'timing.json')).mtimeMs) {
+    throw new Error(`subtitles/${fmt}.ass is missing or older than the timing: run \`sw subtitles ${epId} --format ${fmt}\``);
+  }
+  audioGraph = `[0:v]ass=filename='${capFile}':fontsdir='${path.dirname(cap.font_file)}'[v];` + audioGraph;
+  video = ['-map', '[v]', '-c:v', 'libx264', '-preset', 'medium', '-crf', '17', '-pix_fmt', 'yuv420p'];
+}
 run('ffmpeg', ['-loglevel', 'error', '-y', '-i', picture, ...takes.flatMap((f) => ['-i', f]), '-filter_complex',
-  second.replace(/\[(\d+):a\]/g, (_, i) => `[${+i + 1}:a]`), '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-t', String(duration), final]);
+  audioGraph, ...video, '-map', '[a]', '-c:a', 'aac', '-b:a', '192k', '-t', String(duration), final]);
 // verify the loudness of what was written
 const lufs = +loud(['-i', final], '[0:a]loudnorm=I=-14:print_format=json').input_i;
 if (Math.abs(lufs + 14) > 1) problems.push(`loudness ${lufs} LUFS, not -14 ±1`);

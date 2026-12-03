@@ -121,6 +121,120 @@
       "failures": 0,
       "provider": null,
       "cost": null
+    },
+    "script:reel-r5": {
+      "status": "done",
+      "key": "f9d26c859f0b3d6ad992f76fbe973412ff94ce9a0d6b191dc31bb4e652280f8b",
+      "inputs": {
+        "research": "d45f2b04aa484e7074e77e84ee02d6437e6e5e7f3bdebdebd589053151d29a71"
+      },
+      "configs": {},
+      "tools": {},
+      "outputs": {
+        "script/reel-r5": "96aee11b685f24d70274168341b0712cbdd44152b8bef04cd0dfd07b8b72bb51"
+      },
+      "started": "2026-12-03T17:15:35+00:00",
+      "finished": "2026-12-03T17:15:35+00:00",
+      "error": null,
+      "attempts": 1,
+      "failures": 0,
+      "provider": null,
+      "cost": null
+    },
+    "script:reel-r1": {
+      "status": "done",
+      "key": "c3a92d5104b029d63343d307b82d7b1fcda010291b6150468e4b4e52fd40d2e9",
+      "inputs": {
+        "research": "d45f2b04aa484e7074e77e84ee02d6437e6e5e7f3bdebdebd589053151d29a71"
+      },
+      "configs": {},
+      "tools": {},
+      "outputs": {
+        "script/reel-r1": "7ea08871f4dab9ddf6ee475ababfbe94c55acc35224eaefddbe81735f46114d7"
+      },
+      "started": "2026-12-03T17:15:35+00:00",
+      "finished": "2026-12-03T17:15:35+00:00",
+      "error": null,
+      "attempts": 1,
+      "failures": 0,
+      "provider": null,
+      "cost": null
+    },
+    "script:reel-r2": {
+      "status": "done",
+      "key": "063938c4a870d47c15a2ecf7e3f2f05cb841b4a327af76a44d00e4e93288424a",
+      "inputs": {
+        "research": "d45f2b04aa484e7074e77e84ee02d6437e6e5e7f3bdebdebd589053151d29a71"
+      },
+      "configs": {},
+      "tools": {},
+      "outputs": {
+        "script/reel-r2": "44f3080571fc1f4bbfaf9d0d1209263fdff594cb99e50c40405523564cd857f5"
+      },
+      "started": "2026-12-03T17:15:35+00:00",
+      "finished": "2026-12-03T17:15:35+00:00",
+      "error": null,
+      "attempts": 1,
+      "failures": 0,
+      "provider": null,
+      "cost": null
+    },
+    "script:reel-r3": {
+      "status": "done",
+      "key": "960f6b2bd3071e16ec1e35e41f28b40af29d99cbfc321c703b65f26074c29393",
+      "inputs": {
+        "research": "d45f2b04aa484e7074e77e84ee02d6437e6e5e7f3bdebdebd589053151d29a71"
+      },
+      "configs": {},
+      "tools": {},
+      "outputs": {
+        "script/reel-r3": "e3765d915a7f2f8fbee11594ac844fdf3df7ed57d259c9671bab6ea986ed8fdb"
+      },
+      "started": "2026-12-03T17:15:36+00:00",
+      "finished": "2026-12-03T17:15:36+00:00",
+      "error": null,
+      "attempts": 1,
+      "failures": 0,
+      "provider": null,
+      "cost": null
+    },
+    "script:reel-r7": {
+      "status": "done",
+      "key": "c96a3564a69d8ae34110b8df2c07a902fc870f8143a6a5adadb4ff785ecc9fd3",
+      "inputs": {
+        "research": "d45f2b04aa484e7074e77e84ee02d6437e6e5e7f3bdebdebd589053151d29a71"
+      },
+      "configs": {},
+      "tools": {},
+      "outputs": {
+        "script/reel-r7": "ea8512978b890d8fd2ef4036e5507a7cebc32e419500ac015721f38ead832d30"
+      },
+      "started": "2026-12-03T17:15:36+00:00",
+      "finished": "2026-12-03T17:15:36+00:00",
+      "error": null,
+      "attempts": 1,
+      "failures": 0,
+      "provider": null,
+      "cost": null
+    },
+    "script:reel-r6": {
+      "status": "done",
+      "key": "8eb737c5e318674b1953e0675a71e4d30459f9d7287a635a6f81d30bf8c764b6",
+      "inputs": {
+        "research": "d45f2b04aa484e7074e77e84ee02d6437e6e5e7f3bdebdebd589053151d29a71"
+      },
+      "configs": {},
+      "tools": {},
+      "outputs": {
+        "script/reel-r6": "1960d678c8d1e701fbdbb0b87f1c97eea46f8f23f96ab4291b2a524460425a7f"
+      },
+      "started": "2026-12-03T17:15:36+00:00",
+      "finished": "2026-12-03T17:15:36+00:00",
+      "error": null,
+      "attempts": 1,
+      "failures": 0,
+      "provider": null,
+      "cost": null
     }
   },
   "approvals": {
@@ -500,6 +614,78 @@
       "at": "2026-12-03T17:02:03+00:00",
       "event": "done",
       "stage": "script:reel",
+      "cost": null
+    },
+    {
+      "at": "2026-12-03T17:15:35+00:00",
+      "event": "started",
+      "stage": "script:reel-r5",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-03T17:15:35+00:00",
+      "event": "done",
+      "stage": "script:reel-r5",
+      "cost": null
+    },
+    {
+      "at": "2026-12-03T17:15:35+00:00",
+      "event": "started",
+      "stage": "script:reel-r1",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-03T17:15:35+00:00",
+      "event": "done",
+      "stage": "script:reel-r1",
+      "cost": null
+    },
+    {
+      "at": "2026-12-03T17:15:35+00:00",
+      "event": "started",
+      "stage": "script:reel-r2",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-03T17:15:35+00:00",
+      "event": "done",
+      "stage": "script:reel-r2",
+      "cost": null
+    },
+    {
+      "at": "2026-12-03T17:15:36+00:00",
+      "event": "started",
+      "stage": "script:reel-r3",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-03T17:15:36+00:00",
+      "event": "done",
+      "stage": "script:reel-r3",
+      "cost": null
+    },
+    {
+      "at": "2026-12-03T17:15:36+00:00",
+      "event": "started",
+      "stage": "script:reel-r7",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-03T17:15:36+00:00",
+      "event": "done",
+      "stage": "script:reel-r7",
+      "cost": null
+    },
+    {
+      "at": "2026-12-03T17:15:36+00:00",
+      "event": "started",
+      "stage": "script:reel-r6",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-03T17:15:36+00:00",
+      "event": "done",
+      "stage": "script:reel-r6",
       "cost": null
     }
   ]

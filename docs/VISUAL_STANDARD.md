@@ -70,6 +70,10 @@ the approved architecture (§5, §7, §8, §9, §10), and each one is required b
   output hashes are in `visuals/data/manifest.json`. Borders are shown as administered, every
   disputed area involving India is hatched with a dashed edge, and scenes show the map's
   `convention` line on screen (D7). The constituency mesh is illustrative and is labelled so.
+- **No invented states** (the creator, 3 Dec 2026): every state on screen is a real one. An example
+  ("imagine a state with 10 constituencies") is drawn on a real state's outline with `realState`,
+  labelled as an example with imagined lines and numbers. `abstractStates` and `dividedState` are
+  not used in episodes.
 - **Gallery:** `visuals/gallery/demos.js` holds one demo per component; `frame.html` shows one at
   full size (`frame.html?demo=india_map&format=portrait`).
 - **Visual regression:** `node scripts/gallery.mjs` renders every demo in both formats at the middle

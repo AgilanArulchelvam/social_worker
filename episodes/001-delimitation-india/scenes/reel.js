@@ -1,12 +1,13 @@
 // Reel scenes for 001-delimitation-india (storyboard/reel.json, script v3). Portrait 1080 x 1920.
 // Visual rules (docs/VISUAL_STANDARD.md "Motion and clarity"): illustrate the idea, not the sentence;
 // one idea per screen; large type; something moves at least every 4 s; real places only with real
-// data. Text stays in the Reel safe zone (left 120, top 288, right 888, bottom 1248); pictures may
-// run full bleed behind it.
+// data. Text stays in the Reel safe zone (left 120, top 288, right 888, bottom 1248) and above the
+// burned-in captions (CAP: they fill the safe zone's bottom from y 1063); pictures may run full bleed behind.
 (function () {
   const SW = window.SW, C = SW.components;
   const T = () => SW.tokens.colours, M = () => SW.tokens.motion;
   const S = { l: 120, t: 288, r: 888, b: 1248, w: 768 };
+  const CAP = 1050;                       // nothing to read below this: the captions (config/platforms.json captions)
   const PRS = 'Source: PRS Legislative Research';
   const art = (layer, ctx) => SW.svg(ctx.w, ctx.h, SW.html('div', { class: 'layer' }, layer));
 
@@ -23,7 +24,7 @@
   const IN = (tl, el, at) => tl.from(el, { opacity: 0, y: 26, duration: M().reveal_s, ease: 'power2.out' }, at);
   const OUT = (tl, el, at) => tl.to(el, { opacity: 0, duration: M().reveal_s * 0.6 }, at);
   const hidden = (tl, el, t) => tl.set(el, { opacity: 0 }, t.start);   // for elements faded in with tl.to
-  const card = (layer, ctx, text) => C.sourceCard(layer, { ctx, text, left: S.l, width: S.w, bottom: 1920 - S.b });
+  const card = (layer, ctx, text) => C.sourceCard(layer, { ctx, text, left: S.l, width: S.w, bottom: 1920 - CAP });
   const cardIn = (tl, c, at) => tl.fromTo(c.el, { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: M().reveal_s }, at);
   const drift = (tl, svg, t, s) => SW.pushIn(tl, svg, { start: t.start, dur: t.end - t.start, scale: s || 1.06, ox: 540, oy: 860 });
   const conv = (layer, ctx, map, top) => say(layer, ctx, map.convention, { top, cls: 'sw-label', size: ctx.minPx, colour: T().slate });
@@ -43,7 +44,7 @@
     const title = say(layer, ctx, 'MORE MPs FOR EVERY STATE?', { top: S.t, size: 96 });
     IN(tl, title, t.start + 0.1);
     ['PASSED · LOK SABHA', 'PASSED · RAJYA SABHA'].forEach((s, i) => {
-      const st = say(layer, ctx, s, { top: 860 + i * 120, size: ctx.minPx, cls: 'txt tag', align: 'center', colour: T().signal_red });
+      const st = say(layer, ctx, s, { top: 730 + i * 120, size: ctx.minPx, cls: 'txt tag', align: 'center', colour: T().signal_red });
       Object.assign(st.style, { boxSizing: 'border-box', left: (S.l + 40) + 'px', width: (S.w - 80) + 'px', border: `6px solid ${T().signal_red}`, padding: '6px 0', transform: `rotate(${i ? 3 : -4}deg)` });
       tl.from(st, { opacity: 0, scale: 1.7, duration: 0.3, ease: 'back.out(2)' }, t.start + 2.4 + i * 1.0);
     });
@@ -55,24 +56,21 @@
   SW.SCENES.s02_the_basics = function (tl, ctx, layer, t) {
     const svg = art(layer, ctx);
     drift(tl, svg, t);
-    // p3: two invented states; the one with more people gets more seats
+    // p3: two real states; the one with more people has more MPs (C1, C2)
     const two = SW.el('g', {}, svg);
-    const a = C.abstractStates(two, { x: 0, y: 560, w: 1080, h: 560, seed: SW.seed('r2-two') });
-    a.draw(tl, t.p(3));
-    a.grow(tl, 0, t.p(3) + 0.6, 10, 1.2);
-    a.grow(tl, 1, t.p(3) + 0.6, 34, 2.2);
-    const seats = (cx, n, at) => { for (let k = 0; k < n; k++) {
-      const s = SW.el('rect', { x: cx - n * 34 + k * 68, y: 1150, width: 52, height: 52, rx: 10, fill: T().ochre, stroke: T().ink, 'stroke-width': 3 }, two);
-      tl.from(s, { scale: 0, transformOrigin: '50% 50%', duration: M().reveal_s, ease: 'back.out(2)' }, at + k * 0.25); } };
-    seats(281, 1, t.p(3) + 3.0);
-    seats(799, 3, t.p(3) + 3.0);
+    const up = C.realState(two, { name: 'Uttar Pradesh', x: 60, y: 500, w: 520, h: 240, people: 60, parts: 1, seed: SW.seed('r2-up'), colour: T().paper_shade });
+    const tn = C.realState(two, { name: 'Tamil Nadu', x: 640, y: 500, w: 300, h: 240, people: 22, parts: 1, seed: SW.seed('r2-tn'), colour: T().paper_shade });
+    [up, tn].forEach((s, i) => { tl.set(s.cuts, { opacity: 0 }, t.start); s.draw(tl, t.p(3) + i * 0.3); s.fill(tl, t.p(3) + 0.6 + i * 0.3, 2.0); });
     const q1 = say(layer, ctx, 'More people,\nmore MPs', { top: S.t, size: 92, pre: true });
     IN(tl, q1, t.p(3) + 0.3);
-    const ill = say(layer, ctx, 'Invented states', { top: 540, cls: 'sw-label', size: ctx.minPx, colour: T().slate, bare: true });
-    IN(tl, ill, t.p(3) + 0.5);
-    OUT(tl, [two, q1, ill], t.p(4) - 0.3);
+    const l1 = say(layer, ctx, 'Uttar Pradesh:\n80 MPs', { top: 750, width: 440, pre: true, cls: 'sw-label', size: 56, colour: T().ochre });
+    const l2 = say(layer, ctx, 'Tamil Nadu:\n39 MPs', { top: 750, left: 600, width: 288, pre: true, cls: 'sw-label', size: 56, colour: T().teal });
+    IN(tl, l1, t.p(3) + 2.4); IN(tl, l2, t.p(3) + 3.0);
+    const c3 = card(layer, ctx, PRS);
+    cardIn(tl, c3, t.p(3) + 2.4);
+    OUT(tl, [two, q1, l1, l2, c3.el], t.p(4) - 0.3);
     // p4: count everyone, then redraw the lines so each area holds about the same number of people
-    const d = C.dividedState(svg, { x: 90, y: 480, w: 900, h: 600, people: 120, parts: 4, seed: SW.seed('r2-div') });
+    const d = C.realState(svg, { name: 'Tamil Nadu', x: 140, y: 490, w: 800, h: 400, people: 120, parts: 4, seed: SW.seed('r2-div') });
     hidden(tl, d.g, t);
     tl.to(d.g, { opacity: 1, duration: 0.01 }, t.p(4));
     d.draw(tl, t.p(4));
@@ -84,9 +82,9 @@
     d.divide(tl, cut, 2.0);
     const delim = say(layer, ctx, 'Delimitation:\nredraw the lines', { top: S.t, size: 84, pre: true });
     IN(tl, delim, cut);
-    const eq = say(layer, ctx, 'About the same number of people in each area', { top: 1100, size: 60, colour: T().teal });
+    const eq = say(layer, ctx, 'About the same number of people in each area', { bottom: CAP, size: 60, colour: T().teal });
     IN(tl, eq, cut + 1.6);
-    const ill2 = say(layer, ctx, 'Invented\nstate', { top: S.t + 10, left: 660, width: 228, pre: true, cls: 'sw-label', size: ctx.minPx, colour: T().slate, bare: true });
+    const ill2 = say(layer, ctx, 'Example\nlines', { top: S.t + 10, left: 660, width: 228, pre: true, cls: 'sw-label', size: ctx.minPx, colour: T().slate, bare: true });
     IN(tl, ill2, t.p(4) + 0.6);
   };
 
@@ -111,14 +109,14 @@
     yr.run(tl, t.p(5) + 2.4, 1976, 2026, (t.end - t.p(5)) - 3.2);
     const lab = (text, name, top, at) => {
       const c = map.centroid(name);
-      const e = say(layer, ctx, text, { top, left: S.l, width: 560, cls: 'sw-label', size: 60 });
+      const e = say(layer, ctx, text, { top, left: S.l, width: 640, cls: 'sw-label', size: 60 });
       e.style.border = `4px solid ${T().ink}`; e.style.padding = '6px 14px'; e.style.boxSizing = 'border-box';
-      const ln = SW.el('path', { d: `M${S.l + 560} ${top + 40} L${c.x} ${c.y}`, stroke: T().ink, 'stroke-width': 3, fill: 'none' }, svg);
+      const ln = SW.el('path', { d: `M${S.l + 640} ${top + 40} L${c.x} ${c.y}`, stroke: T().ink, 'stroke-width': 3, fill: 'none' }, svg);
       IN(tl, e, at); tl.from(ln, { drawSVG: '0%', duration: M().reveal_s }, at + 0.2);
       return e;
     };
     const up = lab('Uttar Pradesh: 80 🔒', 'Uttar Pradesh', 620, t.p(5) + 1.6);
-    const tn = lab('Tamil Nadu: 39 🔒', 'Tamil Nadu', 900, t.p(5) + 2.0);
+    const tn = lab('Tamil Nadu: 39 🔒', 'Tamil Nadu', 770, t.p(5) + 2.0);
     map.fill(tl, 'Uttar Pradesh', t.p(5) + 1.6, T().ochre);
     map.fill(tl, 'Tamil Nadu', t.p(5) + 2.0, T().teal);
     const f = C.freezeLock(svg, { x: mx, y: my, w: 1000 * sc, h: 1078 * sc, seed: SW.seed('r3-frost'), lockSize: 120 });
@@ -147,13 +145,13 @@
     IN(tl, k1, t.p(7) + 0.8); IN(tl, k2, t.p(7) + 1.6);
     const mid = t.p(7) + (t.pEnd(7) - t.p(7)) * 0.42;
     // then the numbers: the map moves aside and a table comes in
-    tl.to(g, { scale: 0.42, x: 560, y: 330, transformOrigin: '0 0', duration: M().transition_s, ease: 'power2.inOut' }, mid);
+    tl.to(g, { scale: 0.3, x: 588, y: 290, transformOrigin: '0 0', duration: M().transition_s, ease: 'power2.inOut' }, mid);
     OUT(tl, [key, k1, k2], mid - 0.1);
     const head = say(layer, ctx, 'MPs: by population vs this plan', { top: S.t, width: 440, size: 60 });
     IN(tl, head, mid + 0.5);
     const rows = [['Tamil Nadu', 43, 59, T().teal], ['Kerala', 21, 30, T().teal], ['Uttar Pradesh', 137, 120, T().ochre], ['Bihar', 75, 60, T().ochre]];
     rows.forEach(([name, pop, plan, col], i) => {
-      const top = 700 + i * 105;
+      const top = 580 + i * 75;
       const e = say(layer, ctx, `${name}`, { top, width: 420, cls: 'sw-label', size: 56 });
       const v = say(layer, ctx, `${pop} → ${plan}`, { top, left: 548, width: 340, cls: 'sw-data', size: 56, align: 'right', colour: col });
       if (i === 0) { e.style.fontWeight = 800; v.style.fontWeight = 800; }
@@ -171,7 +169,7 @@
     const ex = [['Tamil Nadu', 39, 59], ['Uttar Pradesh', 80, 120]];
     const p8 = [h8];
     ex.forEach(([name, now, plan], i) => {
-      const top = 560 + i * 260;
+      const top = 500 + i * 220;
       const l = say(layer, ctx, name, { top, cls: 'sw-label', size: 60 });
       const bar = SW.html('div', {}, layer);
       Object.assign(bar.style, { position: 'absolute', left: S.l + 'px', top: (top + 84) + 'px', height: '64px', width: Math.round((S.w - 200) * plan / 120) + 'px',
@@ -188,7 +186,7 @@
     cardIn(tl, c8, t.p(8) + 0.6);
     OUT(tl, [...p8, c8.el], t.p(9) - 0.25);
     // p9: a bigger cake, the same slices: Tamil Nadu's share barely moves
-    const cake = C.cake(svg, { x: 540, y: 820, r: 230, shares: [0.0718, 0.25, 0.22, 0.2, 0.2582], seed: SW.seed('r5-cake') });
+    const cake = C.cake(svg, { x: 540, y: 850, r: 160, shares: [0.0718, 0.25, 0.22, 0.2, 0.2582], seed: SW.seed('r5-cake') });
     hidden(tl, cake.g, t);
     tl.to(cake.g, { opacity: 1, duration: 0.01 }, t.p(9));
     cake.show(tl, t.p(9));
@@ -196,13 +194,13 @@
     IN(tl, h9, t.p(9) + 0.2);
     cake.mark(tl, t.p(9) + 1.2, 0);
     cake.grow(tl, t.p(9) + 2.4, 1.3, 1.6);
-    const share = say(layer, ctx, "Tamil Nadu's slice: 7.18% → 7.16%", { top: 1110, size: 60, cls: 'sw-label', colour: T().teal });
+    const share = say(layer, ctx, "Tamil Nadu's slice: 7.18% → 7.16%", { top: 500, size: 60, cls: 'sw-label', colour: T().teal });
     IN(tl, share, t.p(9) + 3.6);
     cake.mark(tl, t.p(9) + 4.2, 0);
     OUT(tl, [cake.g, h9, share], t.p(10) - 0.25);
     // p10: the chamber grows: 543 today, about 824 after (PRS), 850 the legal maximum
-    const now = C.hemicycle(svg, { cx: 540, cy: 1000, r0: 120, r1: 420, n: 543 });
-    const after = C.hemicycle(svg, { cx: 540, cy: 1000, r0: 120, r1: 470, n: 824, colour: T().paper_shade });
+    const now = C.hemicycle(svg, { cx: 540, cy: 870, r0: 100, r1: 290, n: 543 });
+    const after = C.hemicycle(svg, { cx: 540, cy: 870, r0: 100, r1: 320, n: 824, colour: T().paper_shade });
     hidden(tl, [now.g, after.g], t);
     tl.to(now.g, { opacity: 1, duration: 0.01 }, t.p(10));
     now.appear(tl, t.p(10), 1.0);
@@ -218,13 +216,14 @@
     const max = say(layer, ctx, 'Legal maximum: 850', { top: S.t + 190, cls: 'sw-label', size: 56, colour: T().slate });
     IN(tl, max, swap + 1.0);
     const c10 = card(layer, ctx, 'Source: PRS Legislative Research; Wikipedia');
-    const fixed = say(layer, ctx, 'Shares fixed until 2051', { above: c10.el, size: 72 });
+    const fixed = say(layer, ctx, 'Shares fixed until 2051', { top: S.t + 190, size: 60 });
+    OUT(tl, max, swap + 2.4);
     IN(tl, fixed, swap + 2.6);
     hidden(tl, c10.el, t);
     cardIn(tl, c10, t.p(10) + 0.4);
     OUT(tl, [after.g, lab2, max, fixed, c10.el], t.p(11) - 0.25);
     // p11: 100 seats, a third for women
-    const hundred = C.hemicycle(svg, { cx: 540, cy: 1000, r0: 180, r1: 420, n: 100, dot: 20 });
+    const hundred = C.hemicycle(svg, { cx: 540, cy: 870, r0: 140, r1: 310, n: 100, dot: 17 });
     hidden(tl, hundred.g, t);
     tl.to(hundred.g, { opacity: 1, duration: 0.01 }, t.p(11));
     hundred.appear(tl, t.p(11), 0.8);
@@ -247,15 +246,15 @@
     IN(tl, lab, t.p(12) + 1.4);
     const boxes = [];
     for (let i = 0; i < 28; i++) {
-      const x = 130 + (i % 7) * 118, y = 640 + Math.floor(i / 7) * 118;
-      boxes.push(SW.el('rect', { x, y, width: 96, height: 96, rx: 12, fill: T().paper, stroke: i < 14 ? T().teal : T().slate, 'stroke-width': i < 14 ? 6 : 3, 'stroke-dasharray': i < 14 ? '' : '8 6' }, svg));
+      const x = 125 + (i % 14) * 54, y = 650 + Math.floor(i / 14) * 70;   // two rows of 14: the 14 needed on top
+      boxes.push(SW.el('rect', { x, y, width: 46, height: 46, rx: 8, fill: T().paper, stroke: i < 14 ? T().teal : T().slate, 'stroke-width': i < 14 ? 5 : 3, 'stroke-dasharray': i < 14 ? '' : '8 6' }, svg));
     }
     tl.from(boxes, { scale: 0, transformOrigin: '50% 50%', duration: M().reveal_s * 0.6, stagger: { amount: 1.2 } }, t.p(12) + 1.6);
     tl.to(boxes.slice(0, 14), { attr: { fill: T().paper_shade }, duration: 0.4, yoyo: true, repeat: 3 }, t.p(12) + 3.4);
-    const pres = say(layer, ctx, 'Then the President', { top: 1130, size: 64 });
+    const pres = say(layer, ctx, 'Then the President', { top: 900, size: 64 });
     IN(tl, pres, t.p(12) + 4.4);
     OUT(tl, pres, t.p(13) - 0.2);
-    const n = say(layer, ctx, 'Nothing changes yet', { top: 1130, size: 72, colour: T().signal_red });
+    const n = say(layer, ctx, 'Nothing changes yet', { top: 900, size: 72, colour: T().signal_red });
     IN(tl, n, t.p(13));
   };
 

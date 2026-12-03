@@ -31,7 +31,13 @@ from . import doctor, episodes, research, validators
 from . import script as scripts
 from . import storyboard as boards
 from . import voice as voices
-from .state import FORMATS, Episode, StageFailed, StateError, find_episode, stage_key
+from .state import FORMATS, Episode, is_format, StageFailed, StateError, find_episode, stage_key
+
+
+def _fmt(v: str) -> str:
+    if not is_format(v):
+        raise argparse.ArgumentTypeError(f"{v!r}: one of {', '.join(FORMATS)}, or a variant like reel-r5")
+    return v
 
 
 def _episodes(root: Path) -> list[Episode]:
@@ -201,6 +207,22 @@ def cmd_voice(a, root):
     return 0
 
 
+def cmd_subtitles(a, root):
+    from . import subtitles
+    ep = find_episode(root, a.episode)
+    if a.format not in ep.formats:
+        raise StateError(f"{ep.id} isn't being made for {a.format} (formats: {', '.join(ep.formats)})")
+    try:
+        r = subtitles.write(ep, a.format, root)
+    except subtitles.SubtitleError as e:
+        raise StateError(str(e)) from None
+    for p in r["too_wide"]:
+        print(f"FAIL  {p}")
+    print(f"{len(r['cues'])} cues, longest line {r['longest_line']} characters -> "
+          + ", ".join(f"episodes/{ep.id}/subtitles/{f}" for f in r["files"]))
+    return 1 if r["too_wide"] else 0
+
+
 def cmd_doctor(a, root):
     results = doctor.run(root)
     for level, name, detail in results:
@@ -231,7 +253,7 @@ def parser() -> argparse.ArgumentParser:
     s = sub.add_parser("record", help="check and record a stage written by hand")
     s.add_argument("episode")
     s.add_argument("stage")
-    s.add_argument("--format", choices=FORMATS)
+    s.add_argument("--format", type=_fmt, metavar="{youtube,reel,short,reel-<name>}")
     s.set_defaults(fn=cmd_record)
 
     s = sub.add_parser("approve", help="record the creator's approval (only after they gave it)")
@@ -259,20 +281,20 @@ def parser() -> argparse.ArgumentParser:
     s = sub.add_parser("script", help="create, check or print an episode's script")
     s.add_argument("action", choices=["new", "check", "text"])
     s.add_argument("episode")
-    s.add_argument("--format", required=True, choices=FORMATS)
+    s.add_argument("--format", required=True, type=_fmt, metavar="{youtube,reel,short,reel-<name>}")
     s.add_argument("--numbered", action="store_true", help="number the paragraphs, as storyboards refer to them")
     s.set_defaults(fn=cmd_script)
 
     s = sub.add_parser("storyboard", help="check a storyboard or list its assets")
     s.add_argument("action", choices=["check", "assets"])
     s.add_argument("episode")
-    s.add_argument("--format", required=True, choices=FORMATS)
+    s.add_argument("--format", required=True, type=_fmt, metavar="{youtube,reel,short,reel-<name>}")
     s.set_defaults(fn=cmd_storyboard)
 
     s = sub.add_parser("voice", help="plan, import and check narration takes")
     s.add_argument("action", choices=["plan", "import", "check", "align"])
     s.add_argument("episode")
-    s.add_argument("--format", required=True, choices=FORMATS)
+    s.add_argument("--format", required=True, type=_fmt, metavar="{youtube,reel,short,reel-<name>}")
     s.add_argument("--section")
     s.add_argument("--file", type=Path)
     s.add_argument("--url")
@@ -280,6 +302,11 @@ def parser() -> argparse.ArgumentParser:
     s.add_argument("--credits", type=float, help="credits the generation cost, if known")
     s.add_argument("--note")
     s.set_defaults(fn=cmd_voice)
+
+    s = sub.add_parser("subtitles", help="write subtitle files from the approved narration and its timing")
+    s.add_argument("episode")
+    s.add_argument("--format", required=True, type=_fmt, metavar="{youtube,reel,short,reel-<name>}")
+    s.set_defaults(fn=cmd_subtitles)
 
     s = sub.add_parser("doctor", help="check tools, configs, vendored files and readiness")
     s.set_defaults(fn=cmd_doctor)
