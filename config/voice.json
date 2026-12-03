@@ -1,0 +1,16 @@
+{
+  "_about": "Narration settings (DECISIONS.md: Voice). voice_id and model stay null until the creator picks a voice after a test (D1).",
+  "provider": "elevenlabs",
+  "route": "api",
+  "api_key_env": "ELEVENLABS_API_KEY",
+  "voice_id": null,
+  "voice_name": null,
+  "model": null,
+  "settings": {},
+  "section_seconds": {
+    "min": 45,
+    "max": 180
+  },
+  "regenerate_on_failure": false,
+  "pronunciations": {}
+}

@@ -1,0 +1,17 @@
+{
+  "_about": "How production runs. Gates are fixed in code (sw/state.py); this file holds the tunable parts.",
+  "default_formats": ["youtube", "reel"],
+  "categories": [
+    "world-affairs", "politics", "parliament", "social-issues", "human-interest", "history",
+    "science-technology", "environment-climate", "disasters", "education-infrastructure",
+    "economics-society", "international-relations", "current-events", "facts-and-questions",
+    "general-awareness"
+  ],
+  "media_backup_dir": null,
+  "lock_stale_hours": 12,
+  "renderer": {
+    "hyperframes": "0.10.2",
+    "gsap": "3.15.0",
+    "node_min_major": 22
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "config/account.json",
+  "type": "object",
+  "required": ["brand_name", "language", "timezone", "instagram", "youtube", "posting_times_utc"],
+  "properties": {
+    "brand_name": {"type": "string", "minLength": 1},
+    "language": {"type": "string", "pattern": "^[a-z]{2}$"},
+    "audience": {"type": "string"},
+    "timezone": {"type": "string"},
+    "instagram": {
+      "type": "object", "required": ["handle", "user_id"],
+      "properties": {
+        "handle": {"type": ["string", "null"], "pattern": "^@[A-Za-z0-9._]+$"},
+        "user_id": {"type": ["string", "null"], "pattern": "^[0-9]+$"}
+      }
+    },
+    "youtube": {
+      "type": "object", "required": ["channel_id"],
+      "properties": {
+        "channel_id": {"type": ["string", "null"], "pattern": "^UC[A-Za-z0-9_-]{22}$"},
+        "category_id": {"type": "string"}
+      }
+    },
+    "posting_times_utc": {
+      "type": "object",
+      "additionalProperties": {"type": "array", "items": {"type": "string", "pattern": "^[0-2][0-9]:[0-5][0-9]$"}}
+    }
+  }
+}

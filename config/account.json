@@ -1,0 +1,20 @@
+{
+  "_about": "Social Worker's own accounts. Never The Coding Mechanic's. IDs are filled in once the accounts are connected in Composio (WP9). No secrets here.",
+  "brand_name": "Social Worker",
+  "language": "en",
+  "audience": "global",
+  "timezone": "UTC",
+  "instagram": {
+    "handle": null,
+    "user_id": null
+  },
+  "youtube": {
+    "channel_id": null,
+    "category_id": "27"
+  },
+  "posting_times_utc": {
+    "youtube": [],
+    "reel": [],
+    "short": []
+  }
+}

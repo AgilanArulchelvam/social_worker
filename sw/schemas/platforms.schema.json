@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "config/platforms.json",
+  "type": "object",
+  "required": ["formats"],
+  "properties": {
+    "formats": {
+      "type": "object",
+      "propertyNames": {"enum": ["youtube", "reel", "short"]},
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "object",
+        "required": ["orientation", "width", "height", "fps", "video_codec", "audio_codec", "audio_rate", "loudness_lufs", "true_peak_db", "min_seconds", "max_seconds", "subtitles", "safe_zone", "thumbnail"],
+        "properties": {
+          "orientation": {"enum": ["landscape", "portrait"]},
+          "width": {"type": "integer", "minimum": 320},
+          "height": {"type": "integer", "minimum": 320},
+          "fps": {"enum": [24, 25, 30, 50, 60]},
+          "video_codec": {"enum": ["h264"]},
+          "audio_codec": {"enum": ["aac"]},
+          "audio_rate": {"enum": [44100, 48000]},
+          "loudness_lufs": {"type": "number", "minimum": -24, "maximum": -9},
+          "true_peak_db": {"type": "number", "maximum": 0},
+          "min_seconds": {"type": ["number", "null"], "minimum": 0},
+          "max_seconds": {"type": ["number", "null"], "minimum": 1},
+          "subtitles": {"enum": ["sidecar", "burned", "none"]},
+          "safe_zone": {
+            "type": "object", "required": ["top", "bottom", "left", "right"],
+            "additionalProperties": {"type": "integer", "minimum": 0}
+          },
+          "thumbnail": {
+            "type": "object", "required": ["width", "height"],
+            "properties": {"width": {"type": "integer"}, "height": {"type": "integer"}}
+          }
+        }
+      }
+    }
+  }
+}

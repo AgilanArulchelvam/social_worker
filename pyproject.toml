@@ -1,0 +1,27 @@
+[project]
+name = "social-worker"
+version = "0.1.0"
+description = "Social Worker documentary production line (the sw command)"
+requires-python = ">=3.11"
+dependencies = [
+  "jsonschema==4.23.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.0.2"]
+
+[project.scripts]
+sw = "sw.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["sw"]
+
+[tool.setuptools.package-data]
+sw = ["schemas/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

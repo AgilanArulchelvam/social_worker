@@ -1,0 +1,57 @@
+{
+  "_about": "Output requirements per format. Values marked in _verify are to be confirmed against each platform's current rules in WP9.",
+  "_verify": [
+    "reel.max_seconds",
+    "short.max_seconds"
+  ],
+  "formats": {
+    "youtube": {
+      "orientation": "landscape",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "audio_rate": 48000,
+      "loudness_lufs": -14,
+      "true_peak_db": -1.5,
+      "min_seconds": null,
+      "max_seconds": null,
+      "subtitles": "sidecar",
+      "safe_zone": { "top": 54, "bottom": 54, "left": 96, "right": 96 },
+      "thumbnail": { "width": 1280, "height": 720 }
+    },
+    "reel": {
+      "orientation": "portrait",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "audio_rate": 48000,
+      "loudness_lufs": -14,
+      "true_peak_db": -1.5,
+      "min_seconds": 15,
+      "max_seconds": 180,
+      "subtitles": "burned",
+      "safe_zone": { "top": 110, "bottom": 330, "left": 60, "right": 60 },
+      "thumbnail": { "width": 1080, "height": 1920 }
+    },
+    "short": {
+      "orientation": "portrait",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "audio_rate": 48000,
+      "loudness_lufs": -14,
+      "true_peak_db": -1.5,
+      "min_seconds": 15,
+      "max_seconds": 180,
+      "subtitles": "burned",
+      "safe_zone": { "top": 110, "bottom": 330, "left": 60, "right": 60 },
+      "thumbnail": { "width": 1080, "height": 1920 }
+    }
+  }
+}

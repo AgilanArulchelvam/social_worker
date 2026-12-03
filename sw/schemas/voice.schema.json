@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "config/voice.json",
+  "type": "object",
+  "required": ["provider", "route", "api_key_env", "voice_id", "model", "settings", "section_seconds", "regenerate_on_failure", "pronunciations"],
+  "properties": {
+    "provider": {"enum": ["elevenlabs"]},
+    "route": {"enum": ["api"]},
+    "api_key_env": {"type": "string", "pattern": "^[A-Z_][A-Z0-9_]*$"},
+    "voice_id": {"type": ["string", "null"]},
+    "voice_name": {"type": ["string", "null"]},
+    "model": {"type": ["string", "null"]},
+    "settings": {"type": "object"},
+    "section_seconds": {
+      "type": "object", "required": ["min", "max"],
+      "properties": {"min": {"type": "number", "minimum": 5}, "max": {"type": "number", "minimum": 10}}
+    },
+    "regenerate_on_failure": {"const": false},
+    "pronunciations": {"type": "object", "additionalProperties": {"type": "string"}}
+  }
+}

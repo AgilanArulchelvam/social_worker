@@ -1,0 +1,16 @@
+# environments
+.venv/
+node_modules/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+
+# scratch renders
+output/
+
+# media stays outside git (DECISIONS.md: Media storage); state.json keeps their hashes
+episodes/*/audio/
+episodes/*/renders/
+episodes/*/review/
+episodes/*/.cache/
+episodes/*/.lock

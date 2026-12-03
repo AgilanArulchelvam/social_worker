@@ -1,0 +1,2 @@
+# Vendored files are checked against sha256 in visuals/vendor/manifest.json: keep them byte-exact.
+visuals/vendor/** -text

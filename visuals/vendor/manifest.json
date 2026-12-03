@@ -1,0 +1,143 @@
+{
+  "_about": "Every vendored render-time file with its SHA-256. Regenerate with `npm run vendor`; `sw doctor` checks it.",
+  "files": [
+    {
+      "path": "gsap/gsap.min.js",
+      "source": "gsap@3.15.0",
+      "licence": "GSAP Standard \"no charge\" licence: https://gsap.com/standard-license",
+      "sha256": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb"
+    },
+    {
+      "path": "gsap/DrawSVGPlugin.min.js",
+      "source": "gsap@3.15.0",
+      "licence": "GSAP Standard \"no charge\" licence: https://gsap.com/standard-license",
+      "sha256": "beb19529f54c1212f1f5117d027be01afda2f363a4926d32aa979bc11140edc1"
+    },
+    {
+      "path": "gsap/MotionPathPlugin.min.js",
+      "source": "gsap@3.15.0",
+      "licence": "GSAP Standard \"no charge\" licence: https://gsap.com/standard-license",
+      "sha256": "ace44a07c6c179f5347d9b46a152d468e4c9f272ee0d68bf0354e00d60000693"
+    },
+    {
+      "path": "gsap/CustomEase.min.js",
+      "source": "gsap@3.15.0",
+      "licence": "GSAP Standard \"no charge\" licence: https://gsap.com/standard-license",
+      "sha256": "466e426a5c60c21c94b15a30a3dffacac9bb39ce8f4e07d071d7d4bb1be43390"
+    },
+    {
+      "path": "gsap/SplitText.min.js",
+      "source": "gsap@3.15.0",
+      "licence": "GSAP Standard \"no charge\" licence: https://gsap.com/standard-license",
+      "sha256": "419f7027a5f086a12cb7988736d8fdd3a6ed2200229661de25b6628ca7ced344"
+    },
+    {
+      "path": "fonts/fraunces/LICENSE",
+      "source": "@fontsource-variable/fraunces@5.3.0",
+      "licence": "SIL OFL 1.1",
+      "sha256": "cd3384cafac6f2bddc3955273958a2e029f97027c8037ac539ef5744a77b579e"
+    },
+    {
+      "path": "fonts/fraunces/fraunces-latin-ext-full-normal.woff2",
+      "source": "@fontsource-variable/fraunces@5.3.0",
+      "licence": "SIL OFL 1.1",
+      "sha256": "e9521563d0935c9bda4277e242cc88c75993a77878f5f7eed537989e94f976c9"
+    },
+    {
+      "path": "fonts/fraunces/fraunces-latin-full-normal.woff2",
+      "source": "@fontsource-variable/fraunces@5.3.0",
+      "licence": "SIL OFL 1.1",
+      "sha256": "7e744849028e2219e2aa1bc467dc4032980dc4487c9c3da3010081cd72d3b103"
+    },
+    {
+      "path": "fonts/fraunces/fraunces-latin-ext-full-italic.woff2",
+      "source": "@fontsource-variable/fraunces@5.3.0",
+      "licence": "SIL OFL 1.1",
+      "sha256": "356dfdbe2d7f1edde716c37ca63df364afeb058e7e180fc819214293a50a74f0"
+    },
+    {
+      "path": "fonts/fraunces/fraunces-latin-full-italic.woff2",
+      "source": "@fontsource-variable/fraunces@5.3.0",
+      "licence": "SIL OFL 1.1",
+      "sha256": "04a14ea380db53a35a3ec651934b21061234685bb604d30aac82663b5d9e539b"
+    },
+    {
+      "path": "fonts/inter/LICENSE",
+      "source": "@fontsource-variable/inter@5.3.0",
+      "licence": "SIL OFL 1.1",
+      "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345"
+    },
+    {
+      "path": "fonts/inter/inter-latin-ext-opsz-normal.woff2",
+      "source": "@fontsource-variable/inter@5.3.0",
+      "licence": "SIL OFL 1.1",
+      "sha256": "5e6d4fe9d9f4bff8b2a2469d25ab19576bb85331e22c6ed51398e16f95d56a9c"
+    },
+    {
+      "path": "fonts/inter/inter-latin-opsz-normal.woff2",
+      "source": "@fontsource-variable/inter@5.3.0",
+      "licence": "SIL OFL 1.1",
+      "sha256": "2c295d99e26dcf357d4d01bcf270fd6924b600c9a13dd8c363ef114f4c6976fa"
+    },
+    {
+      "path": "fonts/inter/inter-latin-ext-opsz-italic.woff2",
+      "source": "@fontsource-variable/inter@5.3.0",
+      "licence": "SIL OFL 1.1",
+      "sha256": "cd92c8740f77f482bcd39e831fa7b1445589e9203cc9edb39fd49435d8976257"
+    },
+    {
+      "path": "fonts/inter/inter-latin-opsz-italic.woff2",
+      "source": "@fontsource-variable/inter@5.3.0",
+      "licence": "SIL OFL 1.1",
+      "sha256": "c58f9d530baa7e96355f444502eca739d5eefa0f328f3d635b73648373214629"
+    },
+    {
+      "path": "fonts/ibm-plex-mono/LICENSE",
+      "source": "@fontsource/ibm-plex-mono@5.3.0",
+      "licence": "SIL OFL 1.1",
+      "sha256": "23b0a9d0c6d3f140a0b77e483c5cfa6bba574325ef5cb189ed9f2fec4884533f"
+    },
+    {
+      "path": "fonts/ibm-plex-mono/ibm-plex-mono-latin-ext-400-normal.woff2",
+      "source": "@fontsource/ibm-plex-mono@5.3.0",
+      "licence": "SIL OFL 1.1",
+      "sha256": "6bc0f226a5b7884a8170e3f62c63d7675609d4631bdc5931b5cdab81821f00eb"
+    },
+    {
+      "path": "fonts/ibm-plex-mono/ibm-plex-mono-latin-400-normal.woff2",
+      "source": "@fontsource/ibm-plex-mono@5.3.0",
+      "licence": "SIL OFL 1.1",
+      "sha256": "08949f728dc52d528e69b1667d15c89a5686a4ee9a296ff90983985f99c380f7"
+    },
+    {
+      "path": "fonts/ibm-plex-mono/ibm-plex-mono-latin-ext-500-normal.woff2",
+      "source": "@fontsource/ibm-plex-mono@5.3.0",
+      "licence": "SIL OFL 1.1",
+      "sha256": "6bb06407c97584b0867a959e05e8874693bfeb8c317de190811c51598f2d99ea"
+    },
+    {
+      "path": "fonts/ibm-plex-mono/ibm-plex-mono-latin-500-normal.woff2",
+      "source": "@fontsource/ibm-plex-mono@5.3.0",
+      "licence": "SIL OFL 1.1",
+      "sha256": "01d285447409c8a588692162439a038b8cbd7871309ee20267b0d2d91c6e8e22"
+    },
+    {
+      "path": "fonts/ibm-plex-mono/ibm-plex-mono-latin-ext-600-normal.woff2",
+      "source": "@fontsource/ibm-plex-mono@5.3.0",
+      "licence": "SIL OFL 1.1",
+      "sha256": "32057cf50dd14bdb21a2c93766c4a2c43e4abe688ea3922df3203cac7751a98b"
+    },
+    {
+      "path": "fonts/ibm-plex-mono/ibm-plex-mono-latin-600-normal.woff2",
+      "source": "@fontsource/ibm-plex-mono@5.3.0",
+      "licence": "SIL OFL 1.1",
+      "sha256": "0d1f0b8d0722224e32e9f28261bdc86c79115be73444ae5eceb73976a1bcdf83"
+    },
+    {
+      "path": "fonts/fonts.css",
+      "source": "scripts/vendor.mjs",
+      "licence": "generated",
+      "sha256": "8f6086f62b8ca55816189df2f5a49d5d7b3a75d1e043b62614f3d9a7120aa7a7"
+    }
+  ]
+}
