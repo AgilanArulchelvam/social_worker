@@ -13,6 +13,9 @@
   sw script text <episode> --format youtube [--numbered]   print the narration as it will be voiced
   sw storyboard check <episode> --format youtube      check storyboard/<format>.json (docs/VISUAL_STANDARD.md)
   sw storyboard assets <episode> --format youtube     list the assets the storyboard needs
+  sw voice plan <episode> --format youtube            split the script into sections; what to generate
+  sw voice import <episode> --format youtube --section s01 (--file F | --url U) [--flow ID] [--credits N]
+  sw voice check <episode> --format youtube           every section has a take for its current text
   (topic shortlists: copy docs/templates/shortlist.md to episodes/_shortlist/<date>.md)
   sw doctor
 """
@@ -26,6 +29,7 @@ from . import config as cfg
 from . import doctor, episodes, research, validators
 from . import script as scripts
 from . import storyboard as boards
+from . import voice as voices
 from .state import FORMATS, Episode, StageFailed, StateError, find_episode, stage_key
 
 
@@ -161,6 +165,35 @@ def cmd_storyboard(a, root):
     return 0 if r.ok else 1
 
 
+def cmd_voice(a, root):
+    ep = find_episode(root, a.episode)
+    ep.check_format("voice", a.format)
+    if a.action in ("plan", "import") and not ep.approval_valid(f"script:{a.format}"):
+        raise StateError(f"the {a.format} script isn't approved (or changed since): no narration before gate G2")
+    try:
+        if a.action == "import":
+            e = voices.import_take(ep, a.format, a.section, file=a.file, url=a.url, flow_id=a.flow,
+                                   credits=a.credits, note=a.note or "")
+            print(f"imported {e['file']}: {e['seconds']:.1f} s, {e['chars']} characters")
+            return 0
+        secs, use, problems = voices.chosen(ep, a.format)
+    except voices.VoiceError as e:
+        raise StateError(str(e)) from None
+    total = sum(len(s.text) for s in secs)
+    todo = sum(len(s.text) for s in secs if s.id not in use)
+    for s in secs:
+        t = use.get(s.id)
+        state = f"take {t['take']}, {t['seconds']:.1f} s" if t else "TO GENERATE"
+        print(f"  {s.id}  p{s.first}-p{s.last}  {s.words:4} words  {len(s.text):5} chars  {state:18} {', '.join(s.scenes)}")
+    print(f"\n{len(secs)} section(s), {total} characters; {todo} still to generate")
+    if a.action == "check":
+        for p in problems:
+            print(f"FAIL  {p}")
+        return 1 if problems else 0
+    print(f"texts: episodes/{ep.id}/audio/{a.format}/sections.json")
+    return 0
+
+
 def cmd_doctor(a, root):
     results = doctor.run(root)
     for level, name, detail in results:
@@ -228,6 +261,18 @@ def parser() -> argparse.ArgumentParser:
     s.add_argument("episode")
     s.add_argument("--format", required=True, choices=FORMATS)
     s.set_defaults(fn=cmd_storyboard)
+
+    s = sub.add_parser("voice", help="plan, import and check narration takes")
+    s.add_argument("action", choices=["plan", "import", "check"])
+    s.add_argument("episode")
+    s.add_argument("--format", required=True, choices=FORMATS)
+    s.add_argument("--section")
+    s.add_argument("--file", type=Path)
+    s.add_argument("--url")
+    s.add_argument("--flow", help="the ElevenLabs flow id the take came from")
+    s.add_argument("--credits", type=float, help="credits the generation cost, if known")
+    s.add_argument("--note")
+    s.set_defaults(fn=cmd_voice)
 
     s = sub.add_parser("doctor", help="check tools, configs, vendored files and readiness")
     s.set_defaults(fn=cmd_doctor)

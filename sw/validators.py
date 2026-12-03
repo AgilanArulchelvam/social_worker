@@ -37,6 +37,13 @@ def storyboard_check(ctx: Context) -> None:
         raise StageFailed("storyboard check failed:\n  " + "\n  ".join(r.errors))
 
 
+def voice_check(ctx: Context) -> None:
+    from . import voice
+    _, _, problems = voice.chosen(ctx.episode, ctx.fmt)
+    if problems:
+        raise StageFailed("voice takes incomplete:\n  " + "\n  ".join(problems))
+
+
 def outputs_only(ctx: Context) -> None:
     """No content check yet: the stage runner itself fails if the outputs are missing or empty."""
 
@@ -47,4 +54,5 @@ RECORDABLE = {
     "script": script_check,
     "storyboard": storyboard_check,
     "scenes": outputs_only,
+    "voice": voice_check,
 }

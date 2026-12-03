@@ -1,0 +1,23 @@
+{
+  "_about": "Narration takes (sw/voice.py). Media files are in audio/, outside git.",
+  "format": "reel",
+  "takes": [
+    {
+      "section": "s01",
+      "take": 1,
+      "key": "fe49abea9ffe53ea5eba8b030cbf3eac29f27e014224306179c7c10c1abd9b25",
+      "file": "s01-fe49abea9ffe-t1.mp3",
+      "sha256": "e330c7a047b99c4cf03ba300c60959ff57f43f0d62f2d51087989368d50140d8",
+      "seconds": 61.753,
+      "chars": 865,
+      "voice_id": "hpp4J3VqNfWAUOO0d1Us",
+      "model": "eleven_multilingual_v2",
+      "provider": "elevenlabs-mcp",
+      "flow_id": "YIkxyVHUp0zM0oDGkd8P",
+      "url": "https://elevenlabsusercontent.com/database/workspace/6cdc38c7358b47c7950cbaaa78c12fb9/content_generation/6AyIr9JxdPNWN3mAgnFn/zLCztjb2ixL6eU1CLUxx/content.mp3",
+      "credits": 865.0,
+      "imported": "2026-12-03T13:53:51+00:00",
+      "note": "generation zLCztjb2ixL6eU1CLUxx, Bella, eleven_multilingual_v2"
+    }
+  ]
+}

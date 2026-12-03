@@ -1,10 +1,10 @@
 {
-  "_about": "Narration settings (DECISIONS.md: Voice). voice_id and model stay null until the creator picks a voice after a test (D1).",
+  "_about": "Narration settings (DECISIONS.md: Voice). voice_id and model are the creator's choice (D1).",
   "provider": "elevenlabs",
   "route": "mcp",
   "api_key_env": "ELEVENLABS_API_KEY",
-  "voice_id": "hpp4J3VqNfWAUOO0d1Us",
-  "voice_name": "Bella - Professional, Bright, Warm (ElevenLabs premade)",
+  "voice_id": "Txmsc1sMMJjB3YTRQgpO",
+  "voice_name": "Malar - Warm & Clear Narrator (ElevenLabs library, Indian English, female)",
   "model": "eleven_multilingual_v2",
   "settings": {},
   "section_seconds": {
