@@ -3,8 +3,8 @@
   "provider": "elevenlabs",
   "route": "mcp",
   "api_key_env": "ELEVENLABS_API_KEY",
-  "voice_id": "Txmsc1sMMJjB3YTRQgpO",
-  "voice_name": "Malar - Warm & Clear Narrator (ElevenLabs library, Indian English, female)",
+  "voice_id": "KMLpM4tgKxYUlv81Ue0p",
+  "voice_name": "Christian - Warm Documentary Narrator (ElevenLabs library, American English, male)",
   "model": "eleven_multilingual_v2",
   "settings": {},
   "section_seconds": {
