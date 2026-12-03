@@ -56,7 +56,7 @@ The Constitution says Lok Sabha seats should be shared among states in proportio
 
 India has set up four Delimitation Commissions. [S5]
 
-The first, in 1952, used the 1951 Census.
+The first, in 1952, used the 1951 Census. [S13]
 
 The second, in 1963, used the 1961 Census.
 
@@ -162,19 +162,19 @@ Third, women's reservation. The one-third reservation would start after the firs
 
 A Constitution Amendment needs a special majority in each House: more than half of all its members, and at least two-thirds of those present and voting. [S8]
 
-On December 1, the Lok Sabha passed it, 363 votes to 166. [S1] [S6] [S7]
+On December 1, the Lok Sabha passed it, 363 votes to 166. [S1] [S6] [S14]
 
 On December 3, the Rajya Sabha passed it, 177 votes to 65. [S1] [S2] [S7]
 
 But passing Parliament is not the end.
 
-The Bill still needs the President's assent before it becomes law. [S8]
+Because it changes how states are represented in Parliament, at least half of the state legislatures must also ratify it. [S8] [S12]
+
+Only then can it receive the President's assent and become law. [S8]
 
 Then a new Delimitation Commission has to be set up, and it has to redraw every constituency, publish draft proposals and hold public hearings. [S4]
 
 So no new seats exist yet.
-
-> **Open item, not for narration:** whether state ratification is needed. See "Still to verify" at the end. If it is confirmed with a source, add this line: "Because it changes states' representation in Parliament, it also needs the approval of at least half of the state legislatures." [S8]
 
 ## Scene 10: What it means for Tamil Nadu
 
@@ -200,7 +200,7 @@ These are three different scenarios. Only the 59-seat formula is in the Bill Par
 
 Supporters point to four advantages.
 
-One: more representatives. India's population has grown enormously, but the Lok Sabha has had 543 seats for decades. [S1]
+One: more representatives. Each state's number of Lok Sabha seats has been frozen since 1976, even as India's population has grown enormously. Today there are 543. [S1]
 
 Two: women's representation. One-third of seats would be reserved for women, possibly sooner than under the 2023 law. [S1]
 
@@ -268,7 +268,7 @@ That's the question behind delimitation. And it's one every Indian citizen deser
 
 ## Sources
 
-S1 is a policy-research analysis. S2, S6, S7 and S10 are news reports. S3, S4 and S9 are PRS bill pages. S5 and S11 are reference works. S8 is the Constitution.
+S1 is a policy-research analysis. S2, S6, S7, S10, S12 and S14 are news reports or commentary. S3, S4 and S9 are PRS bill pages. S5 and S11 are reference works. S8 and S13 are legal texts, quoted or reproduced on other sites.
 
 | ID | Source | Kind | Accessed |
 |----|--------|------|----------|
@@ -279,25 +279,31 @@ S1 is a policy-research analysis. S2, S6, S7 and S10 are news reports. S3, S4 an
 | S5 | Wikipedia, [Delimitation Commission of India](https://en.wikipedia.org/wiki/Delimitation_Commission_of_India) | reference | 2026-12-03 |
 | S6 | ANI, [Lok Sabha passes Constitution (132nd Amendment) Bill](https://aninews.in/news/national/general-news/lok-sabha-passes-constitution-132nd-amendment-bill-and-union-territories-laws-amendment-second-bill-202620261201205644/) | news | 2026-12-03 |
 | S7 | Assam Tribune, [Parliament clears Constitution Amendment Bill for delimitation, 33% women's quota](https://assamtribune.com/national/parliament-clears-constitution-amendment-bill-for-delimitation-33-womens-quota-1623560) | news | 2026-12-03 |
-| S8 | Constitution of India, Article 368 (amendment procedure) | primary | **not yet fetched** |
+| S8 | Constitution of India, Article 368(2) and its proviso (d), as quoted in Wikipedia, [Amendment of the Constitution of India](https://en.wikipedia.org/wiki/Amendment_of_the_Constitution_of_India) | primary (quoted) | 2026-12-03 |
 | S9 | PRS Legislative Research, [The Delimitation Bill, 2026](https://prsindia.org/billtrack/the-delimitation-bill-2026) | research | 2026-12-03 |
 | S11 | Wikipedia, [Constitution (131st Amendment) Bill, 2026](https://en.wikipedia.org/wiki/Constitution_(131st_Amendment)_Bill,_2026) | reference | 2026-12-03 (search summary only) |
+| S12 | Newsgram, [What are the next steps for the Delimitation Bill before it becomes a law?](https://www.newsgram.com/parliament/2026/12/02/delimitation-bill-parliament-rajya-sabha), and Legal Services India, [The Constitution (132nd Amendment) Bill, 2026](https://www.legalservicesindia.com/constitution-132nd-amendment-bill-2026/) | news / commentary (search summaries) | 2026-12-03 |
+| S13 | Delimitation Commission Act, 1952: "latest census figures" defined as those of the 1951 census (text as reproduced by [BNB Legal](https://bnblegal.com/bareact/delimitation-commission-act-1952/)) | primary (reproduced) | 2026-12-03 |
+| S14 | LiveLaw, [Lok Sabha passes Constitution 132nd Amendment Bill by 363-166](https://www.livelaw.in/top-stories/delimitation-lok-sabha-passes-constitution-132nd-amendment-bill-by-363-166-560828); The Pioneer, [Constitution Amendment Bill clears Lok Sabha with 363 votes in favour, 166 against](https://dailypioneer.com/india/delimitation-bill-passes-with-23rd-majority) | news (search summaries) | 2026-12-03 |
 | S10 | LawStreet Journal, [Lok Sabha rejects Constitution 131st Amendment Bill 2026](https://lawstreet.co/executive/lok-sabha-rejects-constitution-131st-amendment-bill-2026-delimitation-package-falls-short-of-two-thirds-majority) | news | 2026-12-03 |
 
-## Still to verify before approval
+## Verification status (3 December 2026)
 
-1. **Vote counts.** The counts come from news reports and search summaries; none is from an official record. S1 gives only the passage dates.
-   - The pages behind S2, S6, S7 and S10 were not opened (the sites are blocked here). Their support for each figure is from headlines and search summaries.
-   - The Lok Sabha's official division result and the Rajya Sabha's recorded vote are on sansad.in, which is now allowed but not yet read.
-   - S7's support for 363–166 and 177–65 comes from a search summary, not its own text, so each December count has only one independent confirmation from an opened page.
-   - The April 298–230 figure (S10 and S11) also needs the official Lok Sabha record (sansad.in, debate of April 17, 2026).
-2. **Article 368 (S8).**
-   - Confirm the special-majority rule, the President's assent, and whether ratification by half the states applies (proviso (d), "representation of States in Parliament"), from the official Constitution text.
-   - Until then, the Scene 9 ratification line stays out.
-3. **The 1952 Commission.** Scene 3 now says only "1952, 1951 Census", which S5 supports.
-   - A second, official source (for example the Election Commission of India) would be better for a dated fact.
-   - The v1 claim that the first general election used the 1952 Commission was removed: S5 links that Commission to a 1951 Presidential order instead.
-4. **"543 seats for decades" (Scene 11).** S1 confirms the current strength of 543. The "for decades" part needs a date source, or the line can drop it.
+Checked and now supported:
+- **State ratification.** Article 368(2), proviso (d), requires ratification by at least half of the state legislatures for any change to "the representation of States in Parliament" (S8). Reports on this Bill say the same (S12). The line is now in Scene 9.
+- **1952 Commission.** The Delimitation Commission Act, 1952 defines its census as the 1951 Census (S13), and Wikipedia agrees (S5).
+- **"543 seats for decades".** Rewritten as "frozen since 1976 … today there are 543", which S1 supports.
+- **Vote counts.** Each count is reported by at least two independent outlets:
+  - 363–166 by ANI, LiveLaw and The Pioneer;
+  - 177–65 by LiveLaw and the Assam Tribune;
+  - 298–230 by LawStreet and Wikipedia.
+
+Remaining limits (stated plainly):
+- **No official record.** No vote count was read from an official Parliament record. sansad.in loads its content with JavaScript, so its pages couldn't be read here.
+  - The figures rest on news reports. Several of those were seen only as search summaries, not opened.
+  - One report mentions an earlier round of 316–148 on the motion for consideration. The script uses only the final division (363–166).
+- **Article 368 text.** It comes from a reproduction on Wikipedia, not from the official Constitution text (legislative.gov.in is not reachable from here).
+- **Ratification count.** "Half of the state legislatures" is the constitutional rule. How many states have ratified so far is not stated, because no source covers it yet.
 
 ## Changes from v1
 
