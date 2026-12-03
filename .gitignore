@@ -14,3 +14,8 @@ episodes/*/renders/
 episodes/*/review/
 episodes/*/.cache/
 episodes/*/.lock
+
+# generated root composition (visuals/spike/build.mjs)
+visuals/index.html
+visuals/_test_*.html
+visuals/.hyperframes/

@@ -8,7 +8,7 @@ rules" table and the one file that defines the rule. Other docs must not restate
 
 | Topic | Rule | Defined in |
 |---|---|---|
-| Project stage | **WP1 (foundation) done 3 Dec. Next: WP1b, the visual spike.** Work packages in order, each finished only with evidence. | `docs/IMPLEMENTATION_PLAN.md` |
+| Project stage | **WP1b (visual spike) built 3 Dec, waiting for the creator to approve the look.** WP2 starts only after that approval. Work packages in order, each finished only with evidence. | `docs/IMPLEMENTATION_PLAN.md` |
 | Architecture | `docs/ARCHITECTURE.md` is approved as written, with D2 to D10 and D13 decided as recommended (below). | `docs/ARCHITECTURE.md` |
 | Independence | Social Worker never reads or writes The Coding Mechanic's config, content or accounts. Useful code is copied and adapted, crediting the source (D3). | `docs/ARCHITECTURE.md` §2, §4 |
 | Visual approach | HTML/CSS/SVG + GSAP, rendered with HyperFrames, finished with ffmpeg. No photorealistic AI video, no per-scene video-generation services. Vendored GSAP and fonts; no network during render. | `docs/ARCHITECTURE.md` §8 |
@@ -21,6 +21,7 @@ rules" table and the one file that defines the rule. Other docs must not restate
 | Disputed borders | De facto control with a dashed line for disputed areas; the convention named on screen (D7). | `docs/ARCHITECTURE.md` §16 |
 | Language and audience | English, global audience; posting times decided after the pilot (D8). | `config/account.json` |
 | Subtitles | Burned in for Reels and Shorts, a caption file for YouTube (D9). | `config/platforms.json` |
+| Portrait safe zone | Text and key action stay inside 288–1248 px down and 120–888 px across on 1080×1920: the area Reels, Shorts and TikTok all leave clear, as `hyperframes check` tests it. | `config/platforms.json` |
 | LLM work | Done in Claude Code sessions, not through the paid Claude API (D10). | `docs/ARCHITECTURE.md` §5a |
 | The Coding Mechanic fixes | Put TCM under git first, then fix its posting prompt and docs, as its own task (WP-T, D13). Not part of WP1. | `docs/IMPLEMENTATION_PLAN.md` |
 | Git | Commit only when the creator asks; never claim a commit or push that didn't happen. | `CLAUDE.md` |
@@ -37,6 +38,9 @@ rules" table and the one file that defines the rule. Other docs must not restate
 
 | Date | Decision | Status | Why |
 |---|---|---|---|
+| 3 Dec 2026 | Accounts: Instagram `@thesocial_worker01`; YouTube channel `UCbU4w4gtrXClFg8IoYhGoKA` (the creator's own channel, rebranded as Social Worker). The Coding Mechanic's Instagram connection was removed from Composio | **current** | The creator: "we can use my account and establish it as the social worker"; "Can you remove the the coding mechanic account" |
+| 3 Dec 2026 | WP1b built: tokens, `visuals/core`, map / building / figure components, a 10 s spike scene in both ratios | **current, waiting for approval** | Evidence: `pytest` 42 passed; `hyperframes check` passes for both ratios; `npm run spike` renders both MP4s and contact sheets |
+| 3 Dec 2026 | Portrait safe zone changed from 110 / 330 / 60 / 60 px to 288 / 672 / 120 / 192 px (top / bottom / left / right) | **current** | The old values let the apps' own buttons and captions cover text; the new ones are the area HyperFrames 0.10.2 checks (`outside_safe_zone`) |
 | 3 Dec 2026 | WP1 done: `sw` CLI, state engine, configs with schemas, pinned dependencies, vendored GSAP 3.15.0 and fonts | **current** | Evidence: `pytest` 33 passed; `sw doctor` 0 failing |
 | 3 Dec 2026 | Architecture approved; recommendations taken for D2 to D10 and D13; WP1 started | done | The creator: "approved, go with your recommendations and start WP1" |
 | 3 Dec 2026 | Brief received; repository audited; architecture and plan proposed | done | The creator's "Social Worker" brief, Part 18 WP0 |

@@ -1,0 +1,43 @@
+<!doctype html>
+<!-- Social Worker YouTube banner: 2560 x 1440. Everything that matters sits in the 1546 x 423
+     centre area YouTube shows on every device; the map texture fills the rest. -->
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../vendor/fonts/fonts.css">
+<link rel="stylesheet" href="../core/tokens.css">
+<style>
+  html, body { margin: 0; background: var(--paper); }
+  #root { position: relative; width: 2560px; height: 1440px; overflow: hidden; background: var(--paper); }
+  #map { position: absolute; inset: 0; }
+  .safe { position: absolute; left: 507px; top: 508px; width: 1546px; height: 423px; display: flex; align-items: center; gap: 56px; }
+  .plate { position: absolute; left: 467px; top: 478px; width: 1626px; height: 483px; background: var(--paper);
+           border: 4px solid var(--ink); box-shadow: 14px 14px 0 rgba(28,27,26,.16); }
+  .plate::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 14px; background: var(--teal); }
+  .badge { width: 300px; height: 300px; flex: none; position: relative; margin-left: 60px; }
+  .badge img { width: 300px; height: 300px; border-radius: 50%; border: 4px solid var(--ink); }
+  .words { display: flex; flex-direction: column; gap: 18px; }
+  .kicker { font-family: var(--font-data); font-weight: 600; font-size: 40px; letter-spacing: .1em; text-transform: uppercase; color: var(--teal); }
+  .name { font-family: var(--font-display); font-weight: 700; font-size: 150px; line-height: .95; letter-spacing: -.02em; color: var(--ink);
+          font-variation-settings: "opsz" 144, "SOFT" 30; }
+  .line { font-family: var(--font-text); font-weight: 500; font-size: 46px; color: var(--slate); }
+</style></head>
+<body><div id="root">
+  <div id="map"></div>
+  <div class="plate"></div>
+  <div class="safe">
+    <div class="badge"><img id="badge" alt=""></div>
+    <div class="words">
+      <div class="kicker">Field notes on the world</div>
+      <div class="name">Social Worker</div>
+      <div class="line">Animated documentaries · every fact sourced</div>
+    </div>
+  </div>
+</div>
+<script src="../core/tokens.js"></script><script src="../core/core.js"></script><script src="../components/map.js"></script>
+<script>
+  SW.components.genericMap(document.getElementById('map'), { w: 2560, h: 1440, seed: SW.seed('banner-coast'), coastAt: 0.7, pinAt: 0.32 })
+    .pin.group.remove();                                   // texture only: no pin, no place
+  const src = new URLSearchParams(location.search).get('badge');
+  const img = document.getElementById('badge');
+  img.onload = () => document.fonts.ready.then(() => { window.__ready = true; });
+  img.src = src || 'avatar.png';
+</script></body></html>

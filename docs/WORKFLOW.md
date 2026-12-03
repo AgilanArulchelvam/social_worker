@@ -11,10 +11,28 @@ uv pip install --python .venv\Scripts\python.exe -e ".[dev]"
 npm ci                                  # hyperframes, gsap, playwright, fonts (pinned in package-lock.json)
 npx playwright install chromium
 npm run vendor                          # only after changing a pinned browser package; updates visuals/vendor/
+npm run tokens                          # only after editing config/visual_style.json; updates visuals/core/tokens.*
 .venv\Scripts\sw doctor                 # must end with "0 failing"
 .venv\Scripts\python -m pytest          # all tests pass
 ```
 `sw` is `.venv\Scripts\sw` (or `.venv\Scripts\python -m sw`).
+
+## The visual spike (WP1b)
+```powershell
+npm run spike                           # checks and renders the 10 s spike scene in both ratios (about 1.5 min)
+npm run spike -- --draft                # faster, lower quality
+```
+Output: `output/spike/spike-01-landscape.mp4`, `spike-01-portrait.mp4` and a contact sheet for each.
+The scene is `visuals/spike/scene.js`; its cue times are in `visuals/spike/timing.json`.
+`visuals/spike/build.mjs` writes `visuals/index.html` (the one root composition HyperFrames
+renders) for one format at a time; that file is generated and git-ignored.
+
+## Brand images
+```powershell
+npm run brand                           # output/brand/avatar.png (1080x1080) and banner.png (2560x1440)
+```
+Made from `visuals/brand/avatar.html` and `banner.html` with the same tokens and components as the videos.
+Neither Instagram's nor YouTube's API can set a profile picture or banner, so the creator uploads them.
 
 ## An episode, stage by stage
 | Step | Who | Command |

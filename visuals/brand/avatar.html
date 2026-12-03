@@ -1,0 +1,31 @@
+<!doctype html>
+<!-- Social Worker profile picture: 1080 x 1080, built to survive a circular crop. -->
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../vendor/fonts/fonts.css">
+<link rel="stylesheet" href="../core/tokens.css">
+<style>
+  html, body { margin: 0; background: var(--paper); }
+  #root { position: relative; width: 1080px; height: 1080px; overflow: hidden; background: var(--paper); }
+  svg { position: absolute; inset: 0; }
+  .mono { position: absolute; left: 0; right: 0; top: 380px; text-align: center; font-family: var(--font-display);
+          font-weight: 700; font-size: 330px; letter-spacing: -0.04em; line-height: 1; color: var(--ink);
+          font-variation-settings: "opsz" 144, "SOFT" 30; }
+</style></head>
+<body><div id="root"><svg id="art" width="1080" height="1080" viewBox="0 0 1080 1080"></svg><div class="mono">SW</div></div>
+<script src="../core/tokens.js"></script><script src="../core/core.js"></script>
+<script>
+  const T = SW.tokens.colours, svg = document.getElementById('art');
+  SW.grainFilter(svg, 'g', SW.seed('avatar'), 0.12);
+  SW.hatch(svg, 'h', T.teal, 10, 0, 1.6);
+  // a teal "sea" band at the bottom with engraved lines, like the map in every episode
+  const sea = 'M0 800 C220 760 380 830 560 800 C760 766 900 820 1080 790 L1080 1080 L0 1080 Z';
+  SW.el('path', { d: sea, fill: T.teal, opacity: 0.18 }, svg);
+  SW.el('path', { d: sea, fill: 'url(#h)', opacity: 0.3 }, svg);
+  SW.el('path', { d: 'M0 800 C220 760 380 830 560 800 C760 766 900 820 1080 790', fill: 'none', stroke: T.ink, 'stroke-width': 5 }, svg);
+  [22, 46].forEach((dy, i) => SW.el('path', { d: `M0 ${800 + dy} C220 ${760 + dy} 380 ${830 + dy} 560 ${800 + dy} C760 ${766 + dy} 900 ${820 + dy} 1080 ${790 + dy}`, fill: 'none', stroke: T.teal, 'stroke-width': 3, opacity: 0.6 - i * 0.2 }, svg));
+  // the signature red-ink loop around the monogram
+  const c = SW.inkCircle(svg, 540, 545, 330, 250, SW.seed('avatar-loop'));
+  c.setAttribute('stroke-width', 16);
+  SW.el('rect', { x: 0, y: 0, width: 1080, height: 1080, filter: 'url(#g)' }, svg);
+  document.fonts.ready.then(() => { window.__ready = true; });
+</script></body></html>

@@ -1,5 +1,5 @@
 {
-  "_about": "Output requirements per format. Values marked in _verify are to be confirmed against each platform's current rules in WP9.",
+  "_about": "Output requirements per format. Values marked in _verify are to be confirmed against each platform's current rules in WP9. Portrait safe zones: the area Reels, Shorts and TikTok all leave clear, as HyperFrames 0.10.2 checks it (outside_safe_zone).",
   "_verify": [
     "reel.max_seconds",
     "short.max_seconds"
@@ -34,7 +34,7 @@
       "min_seconds": 15,
       "max_seconds": 180,
       "subtitles": "burned",
-      "safe_zone": { "top": 110, "bottom": 330, "left": 60, "right": 60 },
+      "safe_zone": { "top": 288, "bottom": 672, "left": 120, "right": 192 },
       "thumbnail": { "width": 1080, "height": 1920 }
     },
     "short": {
@@ -50,7 +50,7 @@
       "min_seconds": 15,
       "max_seconds": 180,
       "subtitles": "burned",
-      "safe_zone": { "top": 110, "bottom": 330, "left": 60, "right": 60 },
+      "safe_zone": { "top": 288, "bottom": 672, "left": 120, "right": 192 },
       "thumbnail": { "width": 1080, "height": 1920 }
     }
   }

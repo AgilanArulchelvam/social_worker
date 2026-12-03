@@ -5,11 +5,11 @@
   "audience": "global",
   "timezone": "UTC",
   "instagram": {
-    "handle": null,
-    "user_id": null
+    "handle": "@thesocial_worker01",
+    "user_id": "17841447394845088"
   },
   "youtube": {
-    "channel_id": null,
+    "channel_id": "UCbU4w4gtrXClFg8IoYhGoKA",
     "category_id": "27"
   },
   "posting_times_utc": {
