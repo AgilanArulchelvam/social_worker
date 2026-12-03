@@ -104,10 +104,12 @@ def check_isolation(root: Path):
 
 def check_readiness(root: Path):
     voice = cfg.load(root, "voice")
-    if os.environ.get(voice["api_key_env"]):
+    if voice["route"] == "mcp":
+        yield OK, "elevenlabs route", "MCP connector: Claude generates each take and `sw voice import` records it (D2)"
+    elif os.environ.get(voice["api_key_env"]):
         yield OK, "elevenlabs key", f"${voice['api_key_env']} is set"
     else:
-        yield WARN, "elevenlabs key", f"${voice['api_key_env']} not set (needed from WP6)"
+        yield WARN, "elevenlabs key", f"${voice['api_key_env']} not set (route is api)"
     yield (OK if voice["voice_id"] else WARN), "voice", voice["voice_id"] or "not chosen yet (decision D1)"
     backup = cfg.load(root, "production")["media_backup_dir"]
     if not backup:

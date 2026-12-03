@@ -1,7 +1,7 @@
 {
   "_about": "Narration settings (DECISIONS.md: Voice). voice_id and model stay null until the creator picks a voice after a test (D1).",
   "provider": "elevenlabs",
-  "route": "api",
+  "route": "mcp",
   "api_key_env": "ELEVENLABS_API_KEY",
   "voice_id": "hpp4J3VqNfWAUOO0d1Us",
   "voice_name": "Bella - Professional, Bright, Warm (ElevenLabs premade)",

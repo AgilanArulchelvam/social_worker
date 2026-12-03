@@ -5,7 +5,7 @@
   "required": ["provider", "route", "api_key_env", "voice_id", "model", "settings", "section_seconds", "words_per_minute", "regenerate_on_failure", "pronunciations"],
   "properties": {
     "provider": {"enum": ["elevenlabs"]},
-    "route": {"enum": ["api"]},
+    "route": {"enum": ["api", "mcp"]},
     "api_key_env": {"type": "string", "pattern": "^[A-Z_][A-Z0-9_]*$"},
     "voice_id": {"type": ["string", "null"]},
     "voice_name": {"type": ["string", "null"]},
