@@ -19,8 +19,9 @@
   const reveal = (tl, el, at, dy) => tl.from(el, { opacity: 0, y: dy == null ? 24 : dy, duration: M().reveal_s, ease: 'power2.out' }, at);
 
   // ---- counter: a number that runs from one value to another (tabular figures, so it doesn't jitter)
-  C.counter = function (parent, { ctx, left, top, value = 0, size: s, prefix = '', suffix = '', decimals = 0, colour }) {
-    const fmt = (v) => prefix + v.toLocaleString('en-IN', { minimumFractionDigits: decimals, maximumFractionDigits: decimals }) + suffix;
+  // grouping: false for years (1976, not 1,976)
+  C.counter = function (parent, { ctx, left, top, value = 0, size: s, prefix = '', suffix = '', decimals = 0, colour, grouping = true }) {
+    const fmt = (v) => prefix + v.toLocaleString('en-IN', { minimumFractionDigits: decimals, maximumFractionDigits: decimals, useGrouping: grouping }) + suffix;
     const el = txt(parent, 'sw-data sw-counter', fmt(value), size(ctx, s, 2.2));
     place(el, { left, top });
     if (colour) el.style.color = colour;

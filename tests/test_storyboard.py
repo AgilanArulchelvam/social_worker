@@ -145,3 +145,9 @@ def test_hypothetical_numbers_need_no_claim_but_are_marked(ep):
     assert errors(ep, board([s, GOOD[1]])) == []
     s["on_screen_text"][0]["hypothetical"] = False
     assert any("cites no claim" in e for e in errors(ep, board([s, GOOD[1]])))
+
+
+def test_components_include_those_defined_through_the_alias():
+    from tests.conftest import REPO
+    found = storyboard.components(REPO)
+    assert {"indiaMap", "civicBuilding", "counter", "checklist", "freezeLock", "endCard"} <= found

@@ -407,6 +407,52 @@
         "S19",
         "S29"
       ]
+    },
+    {
+      "id": "C40",
+      "statement": "The 1976 freeze (42nd Amendment) was made during the Emergency.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S52"
+      ]
+    },
+    {
+      "id": "C41",
+      "statement": "States that implemented family planning widely, such as Kerala and Tamil Nadu, would lose seats if seats followed population, and states with higher fertility, such as Uttar Pradesh and Bihar, would gain them.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S53"
+      ]
+    },
+    {
+      "id": "C42",
+      "statement": "Southern states sharply opposed population-based redistribution, arguing that it rewards higher population growth and penalises states that stabilised their population.",
+      "type": "interpretation",
+      "status": "verified",
+      "sources": [
+        "S54",
+        "S55"
+      ]
+    },
+    {
+      "id": "C43",
+      "statement": "The Delimitation (Second) Bill and the Union Territories Laws (Amendment) Second Bill, 2026 also cleared Parliament.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S56"
+      ]
+    },
+    {
+      "id": "C44",
+      "statement": "The first delimitation after the Bill must raise the Lok Sabha seats of every state and union territory by 50%.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S57"
+      ]
     }
   ]
 }

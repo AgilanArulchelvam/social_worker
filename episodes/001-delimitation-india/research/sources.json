@@ -526,6 +526,75 @@
       "kind": "news",
       "excerpt": "goes to President Droupadi Murmu for assent before a Delimitation Commission is constituted",
       "archive": "archive/tn_next.txt"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Delimitation_Commission_of_India",
+      "title": "Delimitation Commission of India",
+      "publisher": "Wikipedia",
+      "accessed": "2026-12-03",
+      "kind": "reference",
+      "archive": "archive/wiki_dc.txt",
+      "id": "S52",
+      "excerpt": "However, during The Emergency , through Forty-second Amendment the government froze the total Parliamentary and Assembly seats in each state till 2001 Census.",
+      "notes": "The 1976 freeze was made during the Emergency"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Delimitation_Commission_of_India",
+      "title": "Delimitation Commission of India",
+      "publisher": "Wikipedia",
+      "accessed": "2026-12-03",
+      "kind": "reference",
+      "archive": "archive/wiki_dc.txt",
+      "id": "S53",
+      "excerpt": "states which had implemented family planning widely like Kerala , Tamil Nadu and Punjab would stand to lose many parliamentary seats and states with poor family planning programs and higher fertility rates like Uttar Pradesh , Bihar and Rajasthan would gain many of the seats",
+      "notes": "Why the freeze was extended: which states would lose and gain"
+    },
+    {
+      "url": "https://lawstreet.co/executive/lok-sabha-rejects-constitution-131st-amendment-bill-2026-delimitation-package-falls-short-of-two-thirds-majority",
+      "title": "Lok Sabha Rejects Constitution 131st Amendment Bill 2026: Delimitation Package Falls Short of Two-Thirds Majority",
+      "publisher": "LawStreet Journal",
+      "accessed": "2026-12-03",
+      "kind": "news",
+      "archive": "archive/lawstreet.txt",
+      "published": "2026-04-18",
+      "id": "S54",
+      "excerpt": "which rewards higher population growth and penalises states that have achieved demographic stabilisation",
+      "notes": "The southern states' argument"
+    },
+    {
+      "url": "https://lawstreet.co/executive/lok-sabha-rejects-constitution-131st-amendment-bill-2026-delimitation-package-falls-short-of-two-thirds-majority",
+      "title": "Lok Sabha Rejects Constitution 131st Amendment Bill 2026: Delimitation Package Falls Short of Two-Thirds Majority",
+      "publisher": "LawStreet Journal",
+      "accessed": "2026-12-03",
+      "kind": "news",
+      "archive": "archive/lawstreet.txt",
+      "published": "2026-04-18",
+      "id": "S55",
+      "excerpt": "These projections drove sharp opposition from southern states",
+      "notes": "Southern opposition to the April Bill"
+    },
+    {
+      "url": "https://www.hindustantimes.com/india-news/delimitation-bill-clears-parliament-months-after-setback-what-happens-next-101796288676143.html",
+      "title": "Delimitation bill clears Parliament months after setback: what happens next",
+      "publisher": "Hindustan Times",
+      "accessed": "2026-12-03",
+      "kind": "news",
+      "archive": "archive/ht_next.txt",
+      "published": "2026-12-03",
+      "id": "S56",
+      "excerpt": "Two other bills were cleared - the Delimitation (Second) Bill, 2026, and the Union Territories Laws (Amendment) Second Bill, 2026.",
+      "notes": "The two related Bills also cleared Parliament"
+    },
+    {
+      "url": "https://prsindia.org/billtrack/the-constitution-132nd-amendment-bill-2026",
+      "title": "The Constitution (132nd Amendment) Bill, 2026 [Delimitation Bills of November 2026]",
+      "publisher": "PRS Legislative Research",
+      "accessed": "2026-12-03",
+      "kind": "research",
+      "archive": "archive/prs132.txt",
+      "id": "S57",
+      "excerpt": "The Constitution Amendment Bill provides that the first delimitation after its commencement must increase Lok Sabha seats of each state and union territory (UT) by 50%.",
+      "notes": "The 50% rise covers union territories too"
     }
   ]
 }

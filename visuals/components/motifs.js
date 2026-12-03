@@ -133,6 +133,103 @@
     };
   };
 
+  // ---- hemicycle: a chamber's seats as dots in arcs (n seats). light() colours a share of them;
+  // grow() adds seats (a second, larger hemicycle fades in). Seat dots are a picture of a count, not a seating plan.
+  C.hemicycle = function (parent, { cx, cy, r0 = 140, r1 = 420, n = 543, dot, colour }) {
+    const g = SW.el('g', { class: 'sw-hemicycle' }, parent);
+    const rows = Math.max(4, Math.round(Math.sqrt(n / 4.2)));
+    const radii = [...Array(rows)].map((_, i) => r0 + ((r1 - r0) * i) / (rows - 1));
+    const total = radii.reduce((a, b) => a + b, 0);
+    const per = radii.map((r) => Math.max(3, Math.round((n * r) / total)));
+    let diff = n - per.reduce((a, b) => a + b, 0);
+    for (let i = rows - 1; diff !== 0; i = (i + rows - 1) % rows) { per[i] += Math.sign(diff); diff -= Math.sign(diff); }
+    const d = dot || Math.max(3, ((r1 - r0) / rows) * 0.36);
+    const pts = [];
+    radii.forEach((r, i) => { for (let k = 0; k < per[i]; k++) { const a = Math.PI - (Math.PI * (k + 0.5)) / per[i]; pts.push({ a, x: cx + Math.cos(a) * r, y: cy - Math.sin(a) * r }); } });
+    pts.sort((p, q) => q.a - p.a);   // left to right, so a lit share reads as one block
+    const dots = pts.map((p) => SW.el('circle', { cx: p.x.toFixed(1), cy: p.y.toFixed(1), r: d, fill: colour || T().paper_shade, stroke: T().ink, 'stroke-width': 1.4 }, g));
+    return {
+      g, dots, n,
+      appear(tl, at, dur) { tl.from(dots, { scale: 0, transformOrigin: '50% 50%', duration: M().reveal_s * 0.7, stagger: { amount: dur || M().transition_s } }, at); },
+      light(tl, at, fraction, col, dur) {
+        const k = Math.round(dots.length * fraction);
+        tl.to(dots.slice(0, k), { attr: { fill: col || T().teal }, duration: M().reveal_s * 0.6, stagger: { amount: dur || M().transition_s } }, at);
+      },
+    };
+  };
+
+  // ---- an invented state divided into constituencies: a shape full of people dots, then boundary
+  // lines drawn so each part holds about the same number of people. Never a real place.
+  C.dividedState = function (parent, { x, y, w, h, people = 120, parts = 4, seed = 1 }) {
+    const g = SW.el('g', { class: 'sw-divided', transform: `translate(${x} ${y})` }, parent);
+    const r = SW.rng(seed);
+    const pts = [];
+    for (let i = 0; i < 16; i++) { const a = (i / 16) * Math.PI * 2, k = r.range(0.86, 1.08); pts.push([w / 2 + Math.cos(a) * (w / 2) * k * 0.94, h / 2 + Math.sin(a) * (h / 2) * k * 0.94]); }
+    const outline = SW.el('path', Object.assign({ d: SW.smooth(pts, true), fill: T().paper_shade }, line(5)), g);
+    const clipId = `div-clip-${seed}`;
+    const clip = SW.el('clipPath', { id: clipId }, SW.defs(parent.ownerSVGElement || parent));
+    SW.el('path', { d: SW.smooth(pts, true) }, clip);
+    const inner = SW.el('g', { 'clip-path': `url(#${clipId})` }, g);
+    // people: rejection-sample inside an ellipse, so they spread over the shape
+    const dots = [];
+    while (dots.length < people) {
+      const px = r.range(0.08, 0.92) * w, py = r.range(0.08, 0.92) * h;
+      if (((px - w / 2) / (w * 0.42)) ** 2 + ((py - h / 2) / (h * 0.42)) ** 2 > 1) continue;
+      dots.push(SW.el('circle', { cx: px.toFixed(1), cy: py.toFixed(1), r: 7, fill: r.pick([T().slate, T().teal, T().ink]) }, inner));
+    }
+    // boundaries: split the dots into `parts` equal groups by angle round the centre, then draw the cuts
+    const ang = dots.map((d) => Math.atan2(+d.getAttribute('cy') - h / 2, +d.getAttribute('cx') - w / 2)).sort((a, b) => a - b);
+    const cuts = [];
+    for (let k = 0; k < parts; k++) {
+      const i = Math.floor((k * ang.length) / parts);
+      const a = k === 0 ? ang[0] - 0.02 : (ang[i - 1] + ang[i]) / 2;
+      const ex = w / 2 + Math.cos(a) * w * 0.4, ey = h / 2 + Math.sin(a) * h * 0.4;   // inside the outline
+      const mx = (w / 2 + ex) / 2 + r.range(-18, 18), my = (h / 2 + ey) / 2 + r.range(-18, 18);
+      cuts.push(SW.el('path', Object.assign({ d: `M${w / 2} ${h / 2} Q${mx.toFixed(1)} ${my.toFixed(1)} ${ex.toFixed(1)} ${ey.toFixed(1)}`, fill: 'none' }, line(7), { stroke: T().teal, 'stroke-linecap': 'round' }), g));
+    }
+    return {
+      g, dots, cuts, outline,
+      draw(tl, at) { tl.from(outline, { drawSVG: '0%', duration: M().transition_s, ease: 'power2.inOut' }, at); },
+      fill(tl, at, dur) { tl.from(dots, { scale: 0, transformOrigin: '50% 50%', duration: M().reveal_s * 0.6, stagger: { amount: dur || 1.5, from: 'random' } }, at); },
+      divide(tl, at, dur) { cuts.forEach((c, i) => tl.from(c, { drawSVG: '0%', duration: (dur || 1.6) / parts * 1.4, ease: 'power1.inOut' }, at + (i * (dur || 1.6)) / parts)); },
+    };
+  };
+
+  // ---- cake: a round cake seen from above, cut into slices (shares). grow() bakes a bigger cake:
+  // every slice grows and keeps its share. The script's comparison, never data.
+  C.cake = function (parent, { x, y, r = 200, shares = [0.3, 0.25, 0.2, 0.15, 0.1], seed = 1 }) {
+    const g = SW.el('g', { class: 'sw-cake', transform: `translate(${x} ${y})` }, parent);
+    const body = SW.el('g', {}, g);
+    const rr = SW.rng(seed);
+    const cols = [T().ochre, T().paper_shade, T().teal, T().paper, T().slate];
+    SW.el('circle', Object.assign({ cx: 0, cy: r * 0.08, r: r * 1.02, fill: T().ink, opacity: 0.12 }), body);   // shadow
+    let a0 = -Math.PI / 2;
+    const slices = shares.map((sh, i) => {
+      const a1 = a0 + sh * Math.PI * 2;
+      const big = a1 - a0 > Math.PI ? 1 : 0;
+      const d = `M0 0 L${(Math.cos(a0) * r).toFixed(1)} ${(Math.sin(a0) * r).toFixed(1)} A${r} ${r} 0 ${big} 1 ${(Math.cos(a1) * r).toFixed(1)} ${(Math.sin(a1) * r).toFixed(1)} Z`;
+      const el = SW.el('path', Object.assign({ d, fill: cols[i % cols.length], opacity: 0.85 }, line(3)), body);
+      a0 = a1;
+      return el;
+    });
+    // icing: a wavy rim and a few sprinkles
+    const pts = [];
+    for (let i = 0; i < 48; i++) { const a = (i / 48) * Math.PI * 2, k = i % 2 ? 0.93 : 0.97; pts.push([Math.cos(a) * r * k, Math.sin(a) * r * k]); }
+    SW.el('path', Object.assign({ d: SW.smooth(pts, true), fill: 'none', opacity: 0.55 }, line(2.2), { stroke: T().paper }), body);
+    for (let i = 0; i < 14; i++) {
+      const a = rr.range(0, Math.PI * 2), d = rr.range(0.2, 0.8) * r, l = r * 0.05, t = rr.range(0, Math.PI);
+      SW.el('line', { x1: Math.cos(a) * d - Math.cos(t) * l, y1: Math.sin(a) * d - Math.sin(t) * l, x2: Math.cos(a) * d + Math.cos(t) * l, y2: Math.sin(a) * d + Math.sin(t) * l, stroke: T().ink, 'stroke-width': 4, 'stroke-linecap': 'round', opacity: 0.6 }, body);
+    }
+    return {
+      g, slices,
+      show(tl, at) { tl.from(body, { scale: 0.6, opacity: 0, transformOrigin: '50% 50%', svgOrigin: '0 0', duration: M().reveal_s, ease: 'back.out(1.6)' }, at); },
+      // bake a bigger cake: the whole cake scales by `factor`; each slice keeps its share
+      grow(tl, at, factor, dur) { tl.to(body, { scale: factor || 1.5, svgOrigin: '0 0', duration: dur || M().transition_s * 1.5, ease: 'power2.inOut' }, at); },
+      // point at one slice (a teal outline pulse) to show its share stays the same
+      mark(tl, at, i) { tl.fromTo(slices[i || 0], { strokeWidth: 3 }, { strokeWidth: 10, stroke: T().teal, duration: M().reveal_s, yoyo: true, repeat: 1 }, at); },
+    };
+  };
+
   // ---- two invented states (never real ones), each holding a population of dots that can grow
   C.abstractStates = function (parent, { x, y, w, h, seed = 1 }) {
     const g = SW.el('g', { class: 'sw-abstract-states', transform: `translate(${x} ${y})` }, parent);

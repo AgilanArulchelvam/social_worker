@@ -28,50 +28,50 @@
       "configs": {},
       "tools": {},
       "outputs": {
-        "research": "937890ec6faa6166d628fd842183bc4a44a662cb7f880af93f1bc27730b6d862"
+        "research": "d45f2b04aa484e7074e77e84ee02d6437e6e5e7f3bdebdebd589053151d29a71"
       },
-      "started": "2026-12-03T12:36:14+00:00",
-      "finished": "2026-12-03T12:36:14+00:00",
+      "started": "2026-12-03T17:01:58+00:00",
+      "finished": "2026-12-03T17:01:58+00:00",
       "error": null,
-      "attempts": 2,
+      "attempts": 3,
       "failures": 0,
       "provider": null,
       "cost": null
     },
     "script:youtube": {
       "status": "done",
-      "key": "264e2b30b849a0a2b0a35a9ee1df168ab565010f2f049096383c2abbd6716814",
+      "key": "c9376bab9216b798bc465d5a9b7bfc05c93baa2f522f710760d423870b1ce4d6",
       "inputs": {
-        "research": "937890ec6faa6166d628fd842183bc4a44a662cb7f880af93f1bc27730b6d862"
+        "research": "d45f2b04aa484e7074e77e84ee02d6437e6e5e7f3bdebdebd589053151d29a71"
       },
       "configs": {},
       "tools": {},
       "outputs": {
-        "script/youtube": "bff81f0c81c80f24710f109fdd7acd9fc5a16c454d7413688fdaaf8e04c7adef"
+        "script/youtube": "0b1cf62cd6d71fbcfdab2090e4351a020ae3e90cbdeae79fe72138d96b82ed7a"
       },
-      "started": "2026-12-03T12:43:10+00:00",
-      "finished": "2026-12-03T12:43:10+00:00",
+      "started": "2026-12-03T17:01:59+00:00",
+      "finished": "2026-12-03T17:01:59+00:00",
       "error": null,
-      "attempts": 3,
+      "attempts": 4,
       "failures": 0,
       "provider": null,
       "cost": null
     },
     "script:reel": {
       "status": "done",
-      "key": "be327c3659b54efd38a171b5e85a2de2eb6aad6efcb5840493c67742c3836fc3",
+      "key": "267a194341f6965d820e23e939eee334d797dc76ee10ad44787678f67df2425f",
       "inputs": {
-        "research": "937890ec6faa6166d628fd842183bc4a44a662cb7f880af93f1bc27730b6d862"
+        "research": "d45f2b04aa484e7074e77e84ee02d6437e6e5e7f3bdebdebd589053151d29a71"
       },
       "configs": {},
       "tools": {},
       "outputs": {
         "script/reel": "8b690d9673a67139a6c50c932f9f8a9ce76b28398a8fe13103cf4d796acd9142"
       },
-      "started": "2026-12-03T16:06:44+00:00",
-      "finished": "2026-12-03T16:06:44+00:00",
+      "started": "2026-12-03T17:02:03+00:00",
+      "finished": "2026-12-03T17:02:03+00:00",
       "error": null,
-      "attempts": 3,
+      "attempts": 4,
       "failures": 0,
       "provider": null,
       "cost": null
@@ -101,9 +101,9 @@
     },
     "storyboard:reel": {
       "status": "done",
-      "key": "16ef7dcfc7e9d94462ab10a8357e240e05380abc7d2e8ab92b4069c3879f4f72",
+      "key": "6c4c0638bccca5b274393b2478e9cf913feaf400521fc1e8ff218825b05c24a6",
       "inputs": {
-        "script/reel": "510616f7147f2a4e098a4413ce8b9db923e5ebca1f9505325c8c455e9606e334",
+        "script/reel": "8b690d9673a67139a6c50c932f9f8a9ce76b28398a8fe13103cf4d796acd9142",
         "research": "937890ec6faa6166d628fd842183bc4a44a662cb7f880af93f1bc27730b6d862"
       },
       "configs": {
@@ -112,12 +112,12 @@
       },
       "tools": {},
       "outputs": {
-        "storyboard/reel.json": "bc2e40980b4ace13508b5964392e8f881c519ce40f357fcdfe6b562b1af01178"
+        "storyboard/reel.json": "b8526136541b77cbf92f2a16540bdeba13d3bf4e4daf04ba0f908a04d908c44f"
       },
-      "started": "2026-12-03T15:41:19+00:00",
-      "finished": "2026-12-03T15:41:19+00:00",
+      "started": "2026-12-03T16:08:16+00:00",
+      "finished": "2026-12-03T16:08:16+00:00",
       "error": null,
-      "attempts": 2,
+      "attempts": 3,
       "failures": 0,
       "provider": null,
       "cost": null
@@ -134,8 +134,8 @@
     },
     "script:youtube": {
       "subject": {
-        "research": "937890ec6faa6166d628fd842183bc4a44a662cb7f880af93f1bc27730b6d862",
-        "script/youtube": "bff81f0c81c80f24710f109fdd7acd9fc5a16c454d7413688fdaaf8e04c7adef"
+        "research": "d45f2b04aa484e7074e77e84ee02d6437e6e5e7f3bdebdebd589053151d29a71",
+        "script/youtube": "0b1cf62cd6d71fbcfdab2090e4351a020ae3e90cbdeae79fe72138d96b82ed7a"
       },
       "files": {
         "research/archive/assam.txt": "38d5b05525ef1de73f001db60b62e9081d247041a9e7a7ca6da1ad34f9a041b6",
@@ -155,15 +155,17 @@
         "research/archive/wiki_131.txt": "0e92da6bf56417792e518251b9c504f999c47e1ad29e1285471ad3fa5f31a508",
         "research/archive/wiki_amend.txt": "ba70a9dee37c3174cfcf846580c17630e8f6dc649860991a75ffef3e2210c385",
         "research/archive/wiki_dc.txt": "8847c29ffcdf43d4fc8b6ebf195b90cd768a4ce1683368a63f485996577865a8",
-        "research/claims.json": "f48d9c1e11cac01f1bb49ccd39980ead5e4caac108b35f45ecf7f5c34c767bd9",
+        "research/claims.json": "9709c2bfbde6f0771b5ab8f5a1d5ed905534b4528a934b1415c21f99a5eba37b",
         "research/research.md": "7806412433b94e52f55509d6a78df0f16f449360847b68d927b03f2c32af2d23",
-        "research/sources.json": "7b85b7ac7c3c96b3196be340794798e98d52ae4a9b14a65b5f5d1d19b70e7b2c",
+        "research/sources.json": "a2c24541681302cfe845c89023f193359a2a6fcaa3de4d0e740ead478bd969a9",
         "script/youtube/v1.md": "486049da211728e3538262bf4fdebfa422ca9ea074563b717c905eb4ea6918b9",
-        "script/youtube/v2.md": "826efa16639ca3e747c1f9d7fb7341cb8dbccc9a0bac25ac919cdd76fb56f654"
+        "script/youtube/v2.md": "826efa16639ca3e747c1f9d7fb7341cb8dbccc9a0bac25ac919cdd76fb56f654",
+        "script/youtube/v3.md": "a8c76e1c1322a4601d0a8690765bcdc399edca8e9e2cd56d2037a1a9136296ca",
+        "script/youtube/v4.md": "39c960023bc8fd3c71aa5f82f05b2509c53028f60949c76370dc6d3e038282a5"
       },
-      "at": "2026-12-03T12:44:26+00:00",
+      "at": "2026-12-03T17:02:02+00:00",
       "by": "creator",
-      "note": "Creator approved YouTube script v2 (with research) with the message 'Approved' in the Claude Code session, 3 Dec 2026"
+      "note": "Creator approved YouTube script v4 in the Claude Code session on 3 Dec 2026: 'Yes approved now'"
     },
     "script:reel": {
       "subject": {
@@ -444,6 +446,61 @@
       "stage": "script:reel",
       "by": "creator",
       "note": "Reel script v3 (simple explainer, 255 words): the creator said \"Now it's ok\" after reviewing the draft, Claude Code session, 3 Dec"
+    },
+    {
+      "at": "2026-12-03T16:08:16+00:00",
+      "event": "started",
+      "stage": "storyboard:reel",
+      "attempt": 3
+    },
+    {
+      "at": "2026-12-03T16:08:16+00:00",
+      "event": "done",
+      "stage": "storyboard:reel",
+      "cost": null
+    },
+    {
+      "at": "2026-12-03T17:01:58+00:00",
+      "event": "started",
+      "stage": "research",
+      "attempt": 3
+    },
+    {
+      "at": "2026-12-03T17:01:58+00:00",
+      "event": "done",
+      "stage": "research",
+      "cost": null
+    },
+    {
+      "at": "2026-12-03T17:01:59+00:00",
+      "event": "started",
+      "stage": "script:youtube",
+      "attempt": 4
+    },
+    {
+      "at": "2026-12-03T17:01:59+00:00",
+      "event": "done",
+      "stage": "script:youtube",
+      "cost": null
+    },
+    {
+      "at": "2026-12-03T17:02:02+00:00",
+      "event": "approved",
+      "stage": "script:youtube",
+      "by": "creator",
+      "note": "Creator approved YouTube script v4 in the Claude Code session on 3 Dec 2026: 'Yes approved now'"
+    },
+    {
+      "at": "2026-12-03T17:02:03+00:00",
+      "event": "started",
+      "stage": "script:reel",
+      "attempt": 4
+    },
+    {
+      "at": "2026-12-03T17:02:03+00:00",
+      "event": "done",
+      "stage": "script:reel",
+      "cost": null
     }
   ]
 }

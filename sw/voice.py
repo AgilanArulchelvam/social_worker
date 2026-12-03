@@ -79,7 +79,8 @@ def take_key(text: str, voice: dict) -> str:
 
 
 def split(script_path: Path, voice: dict, directions: dict | None = None) -> list[Section]:
-    """Group whole scenes into sections between section_seconds min and max (at words_per_minute).
+    """Group whole scenes into sections of up to section_seconds max (at words_per_minute), filling
+    each before starting the next; a short last section joins the one before if it fits.
     A scene longer than max is split at paragraph boundaries. `directions` maps paragraph numbers
     to tone tags, put in front of that paragraph's voiced text."""
     s = scripts.parse(script_path)
@@ -109,7 +110,7 @@ def split(script_path: Path, voice: dict, directions: dict | None = None) -> lis
     groups: list[list[tuple[str, list[tuple[int, str]]]]] = []
     for u in units:
         words = lambda g: sum(len(t.split()) for _, ps in g for _, t in ps)
-        if groups and secs(words(groups[-1])) < lo and secs(words(groups[-1]) + words([u])) <= hi:
+        if groups and secs(words(groups[-1]) + words([u])) <= hi:     # fill each take up to max: fewer joins
             groups[-1].append(u)
         else:
             groups.append([u])
@@ -212,6 +213,35 @@ def import_take(ep, fmt, section_id: str, *, file: Path | None = None, url: str 
     rec["takes"].append(entry)
     write_json_atomic(p["record"], rec)
     return entry
+
+
+def align_takes(ep, fmt) -> dict:
+    """Paragraph and scene times for the chosen takes, joined end to end (audio/<f>/timing.json)."""
+    from . import align
+    secs, use, problems = chosen(ep, fmt)
+    if problems:
+        raise VoiceError("; ".join(problems))
+    path = scripts.latest(ep.dir / "script" / fmt)
+    paras = scripts.parse(path).paragraphs
+    takes_dir = paths(ep, fmt)["takes"]
+    out, offset, files = [], 0.0, []
+    for s in secs:
+        t = use[s.id]
+        lens = [len(p.text) for p in paras[s.first - 1:s.last]]
+        try:
+            times = align.paragraph_times(lens, takes_dir / t["file"], t["seconds"])
+        except align.AlignError as e:
+            raise VoiceError(f"{s.id}: {e}") from None
+        for p in times:
+            out.append({"n": s.first + p["n"] - 1, "start": round(p["start"] + offset, 3), "end": round(p["end"] + offset, 3)})
+        files.append({"section": s.id, "file": t["file"], "offset": round(offset, 3), "seconds": t["seconds"]})
+        offset += t["seconds"]
+    board = read_json(ep.dir / "storyboard" / f"{fmt}.json")
+    timing = {"_about": "Derived by `sw voice align` from the chosen takes (sw/align.py). Seconds from the start.",
+              "script": path.stem, "duration": round(offset, 3), "takes": files, "paragraphs": out,
+              "scenes": align.scene_times(board, out, offset)}
+    write_json_atomic(ep.dir / "audio" / fmt / "timing.json", timing)
+    return timing
 
 
 def chosen(ep, fmt) -> tuple[list[Section], dict[str, dict], list[str]]:

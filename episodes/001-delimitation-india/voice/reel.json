@@ -52,6 +52,23 @@
       "credits": 940.0,
       "imported": "2026-12-03T15:41:47+00:00",
       "note": "generation Us7YAZkY8kddqZrAyGGR, Christian, eleven_v4, tone directions"
+    },
+    {
+      "section": "s01",
+      "take": 1,
+      "key": "7f88b315e4208b158e7eef2d2029d7d7e8f8fdf30285a5cd75aee5029818cf9a",
+      "file": "s01-7f88b315e420-t1.mp3",
+      "sha256": "7389df85bb3b5659c460cc1bc4d5d5a0d010f10756c1e3d6842fffbbd8dfcb65",
+      "seconds": 95.948,
+      "chars": 1522,
+      "voice_id": "KMLpM4tgKxYUlv81Ue0p",
+      "model": "eleven_v4",
+      "provider": "elevenlabs-mcp",
+      "flow_id": "YIkxyVHUp0zM0oDGkd8P",
+      "url": "https://elevenlabsusercontent.com/database/workspace/6cdc38c7358b47c7950cbaaa78c12fb9/content_generation/9eJk0KghpJ6HSIuD2fE6/XnvCSE9gZaYuT9jVnSbI/content.mp3",
+      "credits": 1522.0,
+      "imported": "2026-12-03T16:13:40+00:00",
+      "note": "generation XnvCSE9gZaYuT9jVnSbI, Christian, eleven_v4, script v3 with directions"
     }
   ]
 }

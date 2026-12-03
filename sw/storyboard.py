@@ -22,11 +22,12 @@ from . import script as scripts
 from .jsonio import read_json
 from .research import Report
 
-COMPONENT_DEF = re.compile(r"SW\.components\.([A-Za-z_][A-Za-z0-9_]*)\s*=")
+# SW.components.<name> = function, or C.<name> = function where C aliases SW.components
+COMPONENT_DEF = re.compile(r"^\s*(?:SW\.components|C)\.([A-Za-z_][A-Za-z0-9_]*)\s*=\s*function", re.M)
 
 
 def components(root: Path) -> set[str]:
-    """Component names defined in visuals/components/*.js (SW.components.<name> = ...)."""
+    """Component names defined in visuals/components/*.js."""
     found = set()
     for f in (Path(root) / "visuals" / "components").glob("*.js"):
         found.update(COMPONENT_DEF.findall(f.read_text(encoding="utf-8")))

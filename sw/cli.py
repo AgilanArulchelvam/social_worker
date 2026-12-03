@@ -16,6 +16,7 @@
   sw voice plan <episode> --format youtube            split the script into sections; what to generate
   sw voice import <episode> --format youtube --section s01 (--file F | --url U) [--flow ID] [--credits N]
   sw voice check <episode> --format youtube           every section has a take for its current text
+  sw voice align <episode> --format youtube           paragraph and scene times from the takes (timing.json)
   (topic shortlists: copy docs/templates/shortlist.md to episodes/_shortlist/<date>.md)
   sw doctor
 """
@@ -176,6 +177,12 @@ def cmd_voice(a, root):
                                    credits=a.credits, note=a.note or "")
             print(f"imported {e['file']}: {e['seconds']:.1f} s, {e['chars']} characters")
             return 0
+        if a.action == "align":
+            t = voices.align_takes(ep, a.format)
+            for s in t["scenes"]:
+                print(f"  {s['id']:28} {s['start']:7.2f} - {s['end']:7.2f} s")
+            print(f"{len(t['paragraphs'])} paragraphs, {t['duration']:.1f} s -> episodes/{ep.id}/audio/{a.format}/timing.json")
+            return 0
         secs, use, problems = voices.chosen(ep, a.format)
     except voices.VoiceError as e:
         raise StateError(str(e)) from None
@@ -263,7 +270,7 @@ def parser() -> argparse.ArgumentParser:
     s.set_defaults(fn=cmd_storyboard)
 
     s = sub.add_parser("voice", help="plan, import and check narration takes")
-    s.add_argument("action", choices=["plan", "import", "check"])
+    s.add_argument("action", choices=["plan", "import", "check", "align"])
     s.add_argument("episode")
     s.add_argument("--format", required=True, choices=FORMATS)
     s.add_argument("--section")

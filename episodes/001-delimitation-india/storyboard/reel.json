@@ -2,35 +2,40 @@
   "_about": "Storyboard (docs/VISUAL_STANDARD.md). Paragraph numbers: `sw script text <episode> --format reel --numbered`.",
   "episode": "001-delimitation-india",
   "format": "reel",
-  "script_version": "v2",
+  "script_version": "v3",
   "scenes": [
     {
-      "id": "s01_hook",
-      "title": "Parliament just passed this",
+      "id": "s01_the_news",
+      "title": "The news",
       "paragraphs": {
         "from": 1,
         "to": 2
       },
-      "purpose": "Stop the scroll in two seconds.",
+      "purpose": "Stop the scroll: Parliament voted on MPs per state; promise a simple explanation.",
       "setting": "Parliament (generic civic building)",
-      "visual": "The generic Parliament building; PASSED stamps for the Lok Sabha, then the Rajya Sabha. Cover text: PARLIAMENT JUST PASSED THIS.",
+      "visual": "The generic civic building; two PASSED stamps land, one per House. Cover text: MORE MPs FOR EVERY STATE?",
       "layout": "Portrait: building in the middle band; stamps above it, inside the safe zone.",
       "camera": "fast push-in, then hold",
       "beats": [
         {
           "at": "p1",
-          "action": "Two stamps land."
+          "action": "Two PASSED stamps land."
         },
         {
           "at": "p2",
-          "action": "A one-minute timer chip appears."
+          "action": "Title card: 'Simply explained'."
         }
       ],
       "on_screen_text": [
         {
-          "text": "PARLIAMENT JUST PASSED THIS",
+          "text": "MORE MPs FOR EVERY STATE?",
           "claims": [],
           "role": "title"
+        },
+        {
+          "text": "Simply explained",
+          "claims": [],
+          "role": "caption"
         }
       ],
       "source_cards": [],
@@ -50,57 +55,54 @@
       "illustration": false
     },
     {
-      "id": "s02_more_seats",
-      "title": "More seats",
+      "id": "s02_the_basics",
+      "title": "The basics",
       "paragraphs": {
         "from": 3,
         "to": 4
       },
-      "purpose": "Change one: seats grow by half.",
+      "purpose": "Teach the rule: more people, more MPs; a census counts people; delimitation redraws the map.",
       "setting": "India map",
-      "visual": "India map; every state's seat count grows by half. Counter 550 → 850, then a smaller '≈ 824 (PRS)' label.",
-      "layout": "Portrait: map top half; counter below it.",
-      "camera": "static",
+      "visual": "India map; people dots fill each state; seat chairs appear in proportion. Then the census: a tally counts the dots, and constituency lines redraw inside a state (labelled illustrative).",
+      "layout": "Portrait: map top half; one-line captions below.",
+      "camera": "slow push-in",
       "beats": [
         {
           "at": "p3",
-          "action": "Seat counts grow."
+          "action": "Dots fill states; seats appear in proportion."
         },
         {
           "at": "p4",
-          "action": "Counter 550 → 850; '≈ 824 (PRS)'."
+          "action": "Tally counts; lines redraw: 'Delimitation = redrawing the map'."
         }
       ],
       "on_screen_text": [
         {
-          "text": "+50% seats",
-          "claims": [
-            "C20"
-          ],
-          "role": "figure"
+          "text": "More people → more MPs",
+          "claims": [],
+          "role": "caption"
         },
         {
-          "text": "Cap: 550 → 850",
-          "claims": [
-            "C21"
-          ],
-          "role": "figure"
+          "text": "Census = counting everyone",
+          "claims": [],
+          "role": "label"
         },
         {
-          "text": "≈ 824 (PRS)",
-          "claims": [
-            "C22"
-          ],
-          "role": "figure"
+          "text": "Delimitation = redrawing the map",
+          "claims": [],
+          "role": "label"
+        },
+        {
+          "text": "Illustrative boundaries",
+          "claims": [],
+          "role": "caption"
         }
       ],
       "source_cards": [
         {
           "text": "Source: PRS Legislative Research",
           "claims": [
-            "C20",
-            "C21",
-            "C22"
+            "C3"
           ]
         }
       ],
@@ -108,21 +110,28 @@
       "assets": [
         {
           "id": "india_states_map",
-          "kind": "map_data",
-          "status": "to_build",
-          "describes": "India with state boundaries from Natural Earth; de facto control with dashed disputed areas, convention named on screen (D7)."
+          "kind": "component",
+          "status": "exists",
+          "component": "indiaMap",
+          "describes": "India's states from Natural Earth, borders as administered, disputed areas hatched, convention on screen (D7)."
         },
         {
-          "id": "seat_counter",
+          "id": "constituency_mesh",
           "kind": "component",
-          "status": "to_build",
-          "describes": "Rolling number counter in IBM Plex Mono."
+          "status": "exists",
+          "component": "constituencyMesh"
+        },
+        {
+          "id": "crowd",
+          "kind": "component",
+          "status": "exists",
+          "component": "crowd"
         },
         {
           "id": "source_card",
           "kind": "component",
-          "status": "to_build",
-          "describes": "Index-card lower third naming the source."
+          "status": "exists",
+          "component": "sourceCard"
         }
       ],
       "transition_in": "push",
@@ -130,35 +139,47 @@
       "illustration": false
     },
     {
-      "id": "s03_same_shares",
-      "title": "Same shares",
+      "id": "s03_the_pause",
+      "title": "The pause",
       "paragraphs": {
         "from": 5,
-        "to": 5
+        "to": 6
       },
-      "purpose": "Change two: shares stay frozen.",
-      "setting": "Share bars",
-      "visual": "Share bars stay the same height while totals grow; a lock labelled 1971 → 2051.",
-      "layout": "Portrait: bars stacked vertically; lock beside them.",
+      "purpose": "1976: seats frozen on 1971 numbers, to encourage slower population growth.",
+      "setting": "India map",
+      "visual": "A calendar flips to 1976; the freeze lock settles over the map with '1971' on it. Then a small family icon for 'slow population growth'.",
+      "layout": "Portrait: map and lock in the middle band; date chip above.",
       "camera": "static",
       "beats": [
         {
           "at": "p5",
-          "action": "Totals grow; bars don't; lock snaps."
+          "action": "Calendar 1976; lock settles: 'Frozen at 1971 numbers'."
+        },
+        {
+          "at": "p6",
+          "action": "Caption: 'Goal: slower population growth'."
         }
       ],
       "on_screen_text": [
         {
-          "text": "Shares frozen until 2051",
+          "text": "1976",
           "claims": [
-            "C23"
+            "C6"
           ],
           "role": "date"
         },
         {
-          "text": "Based on the 1971 Census",
+          "text": "Frozen at 1971 numbers",
           "claims": [
-            "C23"
+            "C6",
+            "C11"
+          ],
+          "role": "caption"
+        },
+        {
+          "text": "Goal: slower population growth",
+          "claims": [
+            "C7"
           ],
           "role": "caption"
         }
@@ -167,29 +188,32 @@
         {
           "text": "Source: PRS Legislative Research",
           "claims": [
-            "C23"
+            "C6",
+            "C11",
+            "C7"
           ]
         }
       ],
       "characters": [],
       "assets": [
         {
-          "id": "share_bars",
+          "id": "india_states_map",
           "kind": "component",
-          "status": "to_build",
-          "describes": "Paired horizontal bars: seat share vs population share."
+          "status": "exists",
+          "component": "indiaMap",
+          "describes": "India's states from Natural Earth, borders as administered, disputed areas hatched, convention on screen (D7)."
         },
         {
           "id": "freeze_lock",
           "kind": "component",
-          "status": "to_build",
-          "describes": "Frost/lock motif that settles over the seat map."
+          "status": "exists",
+          "component": "freezeLock"
         },
         {
           "id": "source_card",
           "kind": "component",
-          "status": "to_build",
-          "describes": "Index-card lower third naming the source."
+          "status": "exists",
+          "component": "sourceCard"
         }
       ],
       "transition_in": "push",
@@ -197,26 +221,139 @@
       "illustration": false
     },
     {
-      "id": "s04_women",
-      "title": "Women's reservation",
+      "id": "s04_the_problem",
+      "title": "The problem",
       "paragraphs": {
-        "from": 6,
-        "to": 6
+        "from": 7,
+        "to": 7
       },
-      "purpose": "Change three: one-third for women.",
-      "setting": "Seat grid",
-      "visual": "One-third of the seat grid lights ochre; '15 years' label.",
-      "layout": "Portrait: grid fills the middle band.",
+      "purpose": "Show why the freeze matters now: by population, states that slowed down would lose out.",
+      "setting": "Share bars",
+      "visual": "Two invented states grow different numbers of people; then one real comparison: Tamil Nadu 43 by population vs 59 under the plan (PRS).",
+      "layout": "Portrait: invented states top; comparison bars below.",
       "camera": "static",
       "beats": [
         {
-          "at": "p6",
-          "action": "One-third lights up."
+          "at": "p7",
+          "action": "Invented states grow; then bars: 43 vs 59."
         }
       ],
       "on_screen_text": [
         {
-          "text": "One-third for women · 15 years",
+          "text": "Two invented states",
+          "claims": [],
+          "role": "caption",
+          "hypothetical": true
+        },
+        {
+          "text": "Tamil Nadu by population: 43",
+          "claims": [
+            "C12"
+          ],
+          "role": "figure"
+        },
+        {
+          "text": "Tamil Nadu under the plan: 59",
+          "claims": [
+            "C12"
+          ],
+          "role": "figure"
+        }
+      ],
+      "source_cards": [
+        {
+          "text": "Source: PRS Legislative Research",
+          "claims": [
+            "C12"
+          ]
+        }
+      ],
+      "characters": [],
+      "assets": [
+        {
+          "id": "two_abstract_states",
+          "kind": "component",
+          "status": "exists",
+          "component": "abstractStates"
+        },
+        {
+          "id": "share_bars",
+          "kind": "component",
+          "status": "exists",
+          "component": "shareBars"
+        },
+        {
+          "id": "source_card",
+          "kind": "component",
+          "status": "exists",
+          "component": "sourceCard"
+        }
+      ],
+      "transition_in": "push",
+      "hold_after": 0.6,
+      "illustration": false
+    },
+    {
+      "id": "s05_the_new_plan",
+      "title": "The new plan",
+      "paragraphs": {
+        "from": 8,
+        "to": 11
+      },
+      "purpose": "The answer: every state +50%; a bigger cake, same slices; 543 → about 824; shares fixed to 2051; one in three seats for women.",
+      "setting": "Cake, then seat counter",
+      "visual": "A cake grows bigger and every slice grows with it. Then the counter climbs 543 → about 824, share bars stay level with '2051', and one-third of the seat grid lights up.",
+      "layout": "Portrait: cake centred; counter above, bars and grid below as each comes in.",
+      "camera": "slow push-in",
+      "beats": [
+        {
+          "at": "p8",
+          "action": "Every state +50%."
+        },
+        {
+          "at": "p9",
+          "action": "Cake grows; slices keep their shares."
+        },
+        {
+          "at": "p10",
+          "action": "Counter 543 → about 824; bars level; '2051'."
+        },
+        {
+          "at": "p11",
+          "action": "One-third of seat grid lights up."
+        }
+      ],
+      "on_screen_text": [
+        {
+          "text": "+50% for every state",
+          "claims": [
+            "C20"
+          ],
+          "role": "figure"
+        },
+        {
+          "text": "A bigger cake",
+          "claims": [],
+          "role": "caption",
+          "hypothetical": true
+        },
+        {
+          "text": "543 → about 824 (PRS)",
+          "claims": [
+            "C39",
+            "C22"
+          ],
+          "role": "figure"
+        },
+        {
+          "text": "Shares fixed until 2051",
+          "claims": [
+            "C23"
+          ],
+          "role": "date"
+        },
+        {
+          "text": "1 in 3 seats for women · 15 years",
           "claims": [
             "C13",
             "C24"
@@ -225,6 +362,15 @@
         }
       ],
       "source_cards": [
+        {
+          "text": "Source: PRS Legislative Research; Wikipedia",
+          "claims": [
+            "C20",
+            "C22",
+            "C23",
+            "C39"
+          ]
+        },
         {
           "text": "Source: PRS Legislative Research; LawStreet Journal",
           "claims": [
@@ -236,88 +382,109 @@
       "characters": [],
       "assets": [
         {
-          "id": "seat_grid",
+          "id": "cake_motif",
           "kind": "component",
           "status": "to_build",
-          "describes": "Grid of seat dots; a share can light up."
+          "describes": "A drawn cake that grows; its slices grow with it and keep their shares (the script's invented comparison)."
+        },
+        {
+          "id": "seat_counter",
+          "kind": "component",
+          "status": "exists",
+          "component": "counter"
+        },
+        {
+          "id": "share_bars",
+          "kind": "component",
+          "status": "exists",
+          "component": "shareBars"
+        },
+        {
+          "id": "seat_grid",
+          "kind": "component",
+          "status": "exists",
+          "component": "seatGrid"
         },
         {
           "id": "source_card",
           "kind": "component",
-          "status": "to_build",
-          "describes": "Index-card lower third naming the source."
+          "status": "exists",
+          "component": "sourceCard"
         }
       ],
       "transition_in": "push",
       "hold_after": 0.6,
-      "illustration": false
+      "illustration": true
     },
     {
-      "id": "s05_not_law_yet",
-      "title": "Not law yet",
+      "id": "s06_not_yet",
+      "title": "Not yet",
       "paragraphs": {
-        "from": 7,
-        "to": 9
+        "from": 12,
+        "to": 13
       },
-      "purpose": "Keep the caveat in the same video.",
+      "purpose": "Keep the caveat: 14 of 28 state assemblies, then the President; nothing changes until then.",
       "setting": "Checklist",
-      "visual": "Two ticks (Lok Sabha 1 Dec, Rajya Sabha 3 Dec), then empty boxes: 14 of 28 states, President's assent.",
+      "visual": "Two ticks (Lok Sabha, Rajya Sabha), then two empty boxes: '14 of 28 states agree' and 'President approves'. Boxes pulse.",
       "layout": "Portrait: checklist in the middle band.",
       "camera": "slow push-in",
       "beats": [
         {
-          "at": "p7",
-          "action": "Two ticks."
+          "at": "p12",
+          "action": "Two ticks, then two empty boxes."
         },
         {
-          "at": "p8",
-          "action": "Two empty boxes."
-        },
-        {
-          "at": "p9",
-          "action": "Boxes pulse once."
+          "at": "p13",
+          "action": "Boxes pulse: 'Nothing changes yet'."
         }
       ],
       "on_screen_text": [
         {
-          "text": "Lok Sabha · 1 Dec",
+          "text": "Lok Sabha ✓",
           "claims": [
             "C26"
           ],
-          "role": "date"
+          "role": "label"
         },
         {
-          "text": "Rajya Sabha · 3 Dec",
+          "text": "Rajya Sabha ✓",
           "claims": [
             "C27"
           ],
-          "role": "date"
+          "role": "label"
         },
         {
-          "text": "14 of 28 states",
+          "text": "14 of 28 states agree",
           "claims": [
             "C28"
           ],
           "role": "figure"
         },
         {
-          "text": "President's assent",
+          "text": "President approves",
           "claims": [
             "C29"
           ],
           "role": "label"
+        },
+        {
+          "text": "Nothing changes yet",
+          "claims": [
+            "C28"
+          ],
+          "role": "caption"
         }
       ],
       "source_cards": [
         {
-          "text": "Source: PRS Legislative Research; The Hindu; Hindustan Times",
+          "text": "Source: The Hindu; Hindustan Times; LiveLaw; The Pioneer; PRS Legislative Research; The Assam Tribune",
           "claims": [
             "C26",
             "C27"
           ]
         },
         {
-          "text": "Source: Hindustan Times; Times Now; The Assam Tribune",
+          "text": "Source: Wikipedia; Times Now; Hindustan Times; The Assam Tribune",
           "claims": [
             "C28",
             "C29"
@@ -329,14 +496,14 @@
         {
           "id": "checklist",
           "kind": "component",
-          "status": "to_build",
-          "describes": "Ticks and empty boxes for remaining steps."
+          "status": "exists",
+          "component": "checklist"
         },
         {
           "id": "source_card",
           "kind": "component",
-          "status": "to_build",
-          "describes": "Index-card lower third naming the source."
+          "status": "exists",
+          "component": "sourceCard"
         }
       ],
       "transition_in": "fade",
@@ -344,24 +511,29 @@
       "illustration": false
     },
     {
-      "id": "s06_cta",
-      "title": "Full story on YouTube",
+      "id": "s07_your_turn",
+      "title": "Your turn",
       "paragraphs": {
-        "from": 10,
-        "to": 10
+        "from": 14,
+        "to": 14
       },
-      "purpose": "Send viewers to the full explainer.",
-      "setting": "End card",
-      "visual": "Channel name and 'Full story on YouTube' on the paper ground.",
-      "layout": "Portrait: centred in the safe zone.",
+      "purpose": "Leave the open question and send viewers to the full story.",
+      "setting": "Balance scale, then end card",
+      "visual": "The balance scale tips one way, then the other; then the end card: channel name and 'Full story on YouTube'.",
+      "layout": "Portrait: scale centred; end card in the safe zone.",
       "camera": "static",
       "beats": [
         {
-          "at": "p10",
-          "action": "End card."
+          "at": "p14",
+          "action": "Scale tips both ways; end card."
         }
       ],
       "on_screen_text": [
+        {
+          "text": "Is this fair?",
+          "claims": [],
+          "role": "title"
+        },
         {
           "text": "Full story on YouTube",
           "claims": [],
@@ -372,10 +544,16 @@
       "characters": [],
       "assets": [
         {
+          "id": "balance_scale",
+          "kind": "component",
+          "status": "exists",
+          "component": "balanceScale"
+        },
+        {
           "id": "end_card",
           "kind": "component",
-          "status": "to_build",
-          "describes": "Channel end card."
+          "status": "exists",
+          "component": "endCard"
         }
       ],
       "transition_in": "cut",
