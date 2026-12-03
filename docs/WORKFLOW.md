@@ -40,7 +40,7 @@ Neither Instagram's nor YouTube's API can set a profile picture or banner, so th
 | Create | Claude, when the creator gives or picks a topic | `sw new "<title>" --category <category> [--formats youtube,reel]` |
 | Topic brief | Claude fills `episodes/<id>/topic.md` | `sw record <id> topic` (fails while any FILL is left) |
 | Topic approval | **The creator** says yes; then Claude records it | `sw approve <id> topic --note "<where the creator said yes>"` |
-| Research | Claude writes `research/` | `sw record <id> research` (full checks arrive in WP2) |
+| Research | Claude writes `research/` (`sw research init <id>` makes the templates; rules in `docs/RESEARCH_STANDARD.md`) | `sw research check <id>`, then `sw record <id> research` |
 | Script per format | Claude writes `script/<format>/v1.md` (never edits an approved version: adds v2) | `sw record <id> script --format <format>` |
 | Script approval | **The creator** | `sw approve <id> script:<format> --note "..."` (covers the research too) |
 | Storyboard | Claude | `sw record <id> storyboard --format <format>`, then `sw approve <id> storyboard:<format> --note "..."` |

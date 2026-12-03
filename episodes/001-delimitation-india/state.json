@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "episode": "001-delimitation-india",
+  "stages": {
+    "topic": {
+      "status": "done",
+      "key": "99d7611e18e715e73f0e445fb81e4869f9770429bab8c5e5c9def03832306574",
+      "inputs": {},
+      "configs": {},
+      "tools": {},
+      "outputs": {
+        "topic.md": "0261cfe953071d1688b9b91f01dd67ad7639cda6ec17a05df3973d09e3827dbd"
+      },
+      "started": "2026-12-03T12:11:25+00:00",
+      "finished": "2026-12-03T12:11:25+00:00",
+      "error": null,
+      "attempts": 1,
+      "failures": 0,
+      "provider": null,
+      "cost": null
+    },
+    "research": {
+      "status": "done",
+      "key": "7da7f32e665db80705d14559cdf3679607c1c81f710b321027459bf989f66811",
+      "inputs": {
+        "topic.md": "0261cfe953071d1688b9b91f01dd67ad7639cda6ec17a05df3973d09e3827dbd"
+      },
+      "configs": {},
+      "tools": {},
+      "outputs": {
+        "research": "1cd09d0aab4bc8021fe7f8d7e846be4c00243219c63ade180481d97f9f8efc84"
+      },
+      "started": "2026-12-03T12:27:29+00:00",
+      "finished": "2026-12-03T12:27:30+00:00",
+      "error": null,
+      "attempts": 1,
+      "failures": 0,
+      "provider": null,
+      "cost": null
+    },
+    "script:youtube": {
+      "status": "done",
+      "key": "efbdc046a1ced8df6475bb2672cc641a5fab413ffef1e962ecaa99eb03e6f908",
+      "inputs": {
+        "research": "1cd09d0aab4bc8021fe7f8d7e846be4c00243219c63ade180481d97f9f8efc84"
+      },
+      "configs": {},
+      "tools": {},
+      "outputs": {
+        "script/youtube": "c877c6c74a97f5115fa0186a145eab1386a67a20f3d7ee67adb68152f98a1f60"
+      },
+      "started": "2026-12-03T12:28:11+00:00",
+      "finished": "2026-12-03T12:28:11+00:00",
+      "error": null,
+      "attempts": 1,
+      "failures": 0,
+      "provider": null,
+      "cost": null
+    }
+  },
+  "approvals": {
+    "topic": {
+      "subject": {
+        "topic.md": "0261cfe953071d1688b9b91f01dd67ad7639cda6ec17a05df3973d09e3827dbd"
+      },
+      "at": "2026-12-03T12:11:25+00:00",
+      "by": "creator",
+      "note": "Creator supplied the topic and its script on 3 Dec 2026 in the Claude Code session, then chose 'Start the process' and approved script v2 (AskUserQuestion answer, 3 Dec 2026)"
+    }
+  },
+  "history": [
+    {
+      "at": "2026-12-03T12:11:00+00:00",
+      "event": "created",
+      "stage": "-",
+      "title": "Delimitation in India: The Complete Story",
+      "formats": [
+        "youtube",
+        "reel"
+      ]
+    },
+    {
+      "at": "2026-12-03T12:11:25+00:00",
+      "event": "started",
+      "stage": "topic",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-03T12:11:25+00:00",
+      "event": "done",
+      "stage": "topic",
+      "cost": null
+    },
+    {
+      "at": "2026-12-03T12:11:25+00:00",
+      "event": "approved",
+      "stage": "topic",
+      "by": "creator",
+      "note": "Creator supplied the topic and its script on 3 Dec 2026 in the Claude Code session, then chose 'Start the process' and approved script v2 (AskUserQuestion answer, 3 Dec 2026)"
+    },
+    {
+      "at": "2026-12-03T12:27:29+00:00",
+      "event": "started",
+      "stage": "research",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-03T12:27:30+00:00",
+      "event": "done",
+      "stage": "research",
+      "cost": null
+    },
+    {
+      "at": "2026-12-03T12:28:11+00:00",
+      "event": "started",
+      "stage": "script:youtube",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-03T12:28:11+00:00",
+      "event": "done",
+      "stage": "script:youtube",
+      "cost": null
+    }
+  ]
+}

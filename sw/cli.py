@@ -6,6 +6,9 @@
   sw approve <episode> <gate> --note "..."            only after the creator has approved
   sw revoke <episode> <gate> --reason "..."
   sw unlock <episode>
+  sw research init <episode>                          create research/ from the templates
+  sw research check <episode>                         check sources and claims (docs/RESEARCH_STANDARD.md)
+  (topic shortlists: copy docs/templates/shortlist.md to episodes/_shortlist/<date>.md)
   sw doctor
 """
 from __future__ import annotations
@@ -15,7 +18,7 @@ import sys
 from pathlib import Path
 
 from . import config as cfg
-from . import doctor, episodes, validators
+from . import doctor, episodes, research, validators
 from .state import FORMATS, Episode, StageFailed, StateError, find_episode, stage_key
 
 
@@ -81,6 +84,22 @@ def cmd_unlock(a, root):
     print("unlocked" if ep.unlock() else "wasn't locked")
 
 
+def cmd_research(a, root):
+    ep = find_episode(root, a.episode)
+    d = ep.dir / "research"
+    if a.action == "init":
+        made = research.init(d, title=ep.info["title"], ep_id=ep.id)
+        print("\n".join(f"created {p.relative_to(root).as_posix()}" for p in made) or "research/ already set up")
+        return 0
+    r = research.check(d)
+    for w in r.warnings:
+        print(f"warn  {w}")
+    for e in r.errors:
+        print(f"FAIL  {e}")
+    print(f"\n{len(r.errors)} error(s), {len(r.warnings)} warning(s)")
+    return 0 if r.ok else 1
+
+
 def cmd_doctor(a, root):
     results = doctor.run(root)
     for level, name, detail in results:
@@ -130,6 +149,11 @@ def parser() -> argparse.ArgumentParser:
     s = sub.add_parser("unlock", help="remove a lock left by a crashed run")
     s.add_argument("episode")
     s.set_defaults(fn=cmd_unlock)
+
+    s = sub.add_parser("research", help="set up or check an episode's research")
+    s.add_argument("action", choices=["init", "check"])
+    s.add_argument("episode")
+    s.set_defaults(fn=cmd_research)
 
     s = sub.add_parser("doctor", help="check tools, configs, vendored files and readiness")
     s.set_defaults(fn=cmd_doctor)

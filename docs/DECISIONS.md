@@ -8,7 +8,9 @@ rules" table and the one file that defines the rule. Other docs must not restate
 
 | Topic | Rule | Defined in |
 |---|---|---|
-| Project stage | **WP1b (visual spike) built 3 Dec, waiting for the creator to approve the look.** WP2 starts only after that approval. Work packages in order, each finished only with evidence. | `docs/IMPLEMENTATION_PLAN.md` |
+| Project stage | **WP2 done 3 Dec. Pilot `001-delimitation-india` is waiting at gate G2 (research + YouTube script v1). WP3 (script engine) is next.** Work packages in order, each finished only with evidence. | `docs/IMPLEMENTATION_PLAN.md` |
+| Research | Every claim traces to an archived, word-for-word excerpt; high-stakes claims have two independent sources or are attributed to their one source in the script. | `docs/RESEARCH_STANDARD.md` |
+| Pilot | Episode `001-delimitation-india` (YouTube + Reels) is the pilot (D12). It is made with the pipeline as each work package lands, not by hand. | `docs/IMPLEMENTATION_PLAN.md` |
 | Architecture | `docs/ARCHITECTURE.md` is approved as written, with D2 to D10 and D13 decided as recommended (below). | `docs/ARCHITECTURE.md` |
 | Independence | Social Worker never reads or writes The Coding Mechanic's config, content or accounts. Useful code is copied and adapted, crediting the source (D3). | `docs/ARCHITECTURE.md` §2, §4 |
 | Visual approach | HTML/CSS/SVG + GSAP, rendered with HyperFrames, finished with ffmpeg. No photorealistic AI video, no per-scene video-generation services. Vendored GSAP and fonts; no network during render. | `docs/ARCHITECTURE.md` §8 |
@@ -32,16 +34,18 @@ rules" table and the one file that defines the rule. Other docs must not restate
 | D1 | Narration voice and model (choose from a shortlist after a 30 s test) | WP6 |
 | D4b | The backup location for media | First real voice take (WP6) |
 | D11 | Posting cadence | After the pilot (WP10) |
-| D12 | Pilot topic | WP2 |
 
 ## Decision history (newest first)
 
 | Date | Decision | Status | Why |
 |---|---|---|---|
+| 3 Dec 2026 | WP2 done: `sw research init/check`, source and claim schemas, `docs/RESEARCH_STANDARD.md`, shortlist template. The pilot's research is recorded. Its YouTube script v1 is script v2 plus six wording changes the check required (the Ambedkar quote corrected; PRS calculations attributed) | **current** | Evidence: `pytest` 56 passed (14 new research tests, mutation-checked); `sw research check 001-delimitation-india`: 0 errors, 0 warnings |
+| 3 Dec 2026 | D12 decided: the pilot is "Delimitation in India: The Complete Story" (`001-delimitation-india`), made through the pipeline (WP2 to WP10) rather than by hand. Topic approved; script v2 (`drafts/delimitation/script_v2.md`) approved by the creator, to be recorded at gate G2 once the research is in WP2's format | **current** | The creator chose "Build pipeline, pilot on it" and "Approve script v2" (answers in the Claude Code session, 3 Dec) |
+| 3 Dec 2026 | WP1b look approved; WP2 started | **current** | The creator: "Approve the look" (answer in the Claude Code session, 3 Dec) |
 | 3 Dec 2026 | Profile picture changed to a flat world map with every continent and no country marked (`brand/socialworker_avatar_world_*`); the first globe singled out India | **current** | The creator: "why not we point all the continent", then "go ahead" |
 | 3 Dec 2026 | Profile kit v3 approved: tagline "Understanding the world, and the people it affects.", YouTube handle `@thesocial_worker01` (same as Instagram; `@socialworker` was taken), description and bio wording, brand colours as a foundation rather than a limit on episodes. No business email or country (creator, 3 Dec) | **current** | The creator's review of `docs/PROFILE_KIT.md` v2: "Approve the brand direction, make the minor description changes, and then update Instagram and YouTube" |
 | 3 Dec 2026 | Accounts: Instagram `@thesocial_worker01`; YouTube channel `UCbU4w4gtrXClFg8IoYhGoKA` (the creator's own channel, rebranded as Social Worker). The Coding Mechanic's Instagram connection was removed from Composio | **current** | The creator: "we can use my account and establish it as the social worker"; "Can you remove the the coding mechanic account" |
-| 3 Dec 2026 | WP1b built: tokens, `visuals/core`, map / building / figure components, a 10 s spike scene in both ratios | **current, waiting for approval** | Evidence: `pytest` 42 passed; `hyperframes check` passes for both ratios; `npm run spike` renders both MP4s and contact sheets |
+| 3 Dec 2026 | WP1b built: tokens, `visuals/core`, map / building / figure components, a 10 s spike scene in both ratios | done (approved 3 Dec) | Evidence: `pytest` 42 passed; `hyperframes check` passes for both ratios; `npm run spike` renders both MP4s and contact sheets |
 | 3 Dec 2026 | Portrait safe zone changed from 110 / 330 / 60 / 60 px to 288 / 672 / 120 / 192 px (top / bottom / left / right) | **current** | The old values let the apps' own buttons and captions cover text; the new ones are the area HyperFrames 0.10.2 checks (`outside_safe_zone`) |
 | 3 Dec 2026 | WP1 done: `sw` CLI, state engine, configs with schemas, pinned dependencies, vendored GSAP 3.15.0 and fonts | **current** | Evidence: `pytest` 33 passed; `sw doctor` 0 failing |
 | 3 Dec 2026 | Architecture approved; recommendations taken for D2 to D10 and D13; WP1 started | done | The creator: "approved, go with your recommendations and start WP1" |
