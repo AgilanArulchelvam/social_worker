@@ -2,12 +2,16 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "config/visual_style.json",
   "type": "object",
-  "required": ["colours", "fonts", "type_min_px", "motion", "rules"],
+  "required": ["colours", "fonts", "type_min_px", "motion", "regression", "rules"],
   "properties": {
     "colours": {"type": "object", "minProperties": 1, "additionalProperties": {"type": "string", "pattern": "^#[0-9A-Fa-f]{6}$"}},
     "fonts": {"type": "object", "required": ["display", "text", "data"], "additionalProperties": {"type": "string"}},
     "type_min_px": {"type": "object", "required": ["landscape", "portrait"], "additionalProperties": {"type": "integer", "minimum": 12}},
     "motion": {"type": "object"},
+    "regression": {
+      "type": "object", "required": ["thumb_px", "max_mean_diff"],
+      "properties": {"thumb_px": {"type": "integer", "minimum": 32, "maximum": 256}, "max_mean_diff": {"type": "number", "exclusiveMinimum": 0, "maximum": 0.1}}
+    },
     "rules": {"type": "object"}
   }
 }

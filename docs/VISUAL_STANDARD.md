@@ -59,3 +59,22 @@ the approved architecture (§5, §7, §8, §9, §10), and each one is required b
 - Visual quality, red-focus count, text size and safe zones are checked on rendered frames (WP7,
   WP8), not here.
 - Maps come from map data (Natural Earth), not from photos. Disputed borders follow D7.
+
+## Component library (WP5)
+- Components live in `visuals/components/`, each a plain script that registers
+  `SW.components.<name>`. They take a `ctx` (from `SW.context`) so text never drops below the
+  format's minimum, read colours and timings from the tokens, and expose methods that add tweens to a
+  timeline at a time the scene gives (a cue), never at a fixed second.
+- **Maps:** `indiaMap` and `constituencyMesh` use `visuals/data/india.js`, built by
+  `python scripts/mapdata.py` from Natural Earth (public domain) at a pinned commit; the input and
+  output hashes are in `visuals/data/manifest.json`. Borders are shown as administered, every
+  disputed area involving India is hatched with a dashed edge, and scenes show the map's
+  `convention` line on screen (D7). The constituency mesh is illustrative and is labelled so.
+- **Gallery:** `visuals/gallery/demos.js` holds one demo per component; `frame.html` shows one at
+  full size (`frame.html?demo=india_map&format=portrait`).
+- **Visual regression:** `node scripts/gallery.mjs` renders every demo in both formats at the middle
+  and the end of its run and compares each frame with `visuals/gallery/reference.json` (greyscale
+  thumbnails; tolerance `regression.max_mean_diff` in `config/visual_style.json`). It also fails on a
+  script error, text under the minimum size, or text outside the platform's safe zone.
+  `--update` re-records the reference, and is run only after the creator approves the look;
+  `--sheet` writes contact sheets to `output/gallery/`.

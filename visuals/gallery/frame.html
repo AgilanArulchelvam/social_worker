@@ -1,0 +1,45 @@
+<!doctype html>
+<!-- One gallery demo at full size: frame.html?demo=india_map&format=landscape[&t=1.5]
+     Used by the gallery page and by scripts/gallery.mjs (visual regression). -->
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../vendor/fonts/fonts.css">
+<link rel="stylesheet" href="../core/tokens.css">
+<link rel="stylesheet" href="../core/base.css">
+</head>
+<body>
+<div id="root" class="sw-root"></div>
+<script src="../vendor/gsap/gsap.min.js"></script>
+<script src="../vendor/gsap/DrawSVGPlugin.min.js"></script>
+<script src="../core/tokens.js"></script>
+<script src="../core/core.js"></script>
+<script src="../data/india.js"></script>
+<script src="../components/map.js"></script>
+<script src="../components/building.js"></script>
+<script src="../components/figure.js"></script>
+<script src="../components/india.js"></script>
+<script src="../components/infographics.js"></script>
+<script src="../components/motifs.js"></script>
+<script src="demos.js"></script>
+<script>
+  gsap.registerPlugin(DrawSVGPlugin);
+  const q = new URLSearchParams(location.search);
+  const name = q.get('demo'), format = q.get('format') || 'landscape';
+  const demo = SW.DEMOS[name];
+  if (!demo) throw new Error(`no gallery demo called "${name}"`);
+  const root = document.getElementById('root');
+  const ctx = SW.context(format, demo.dur);
+  Object.assign(root.style, { width: ctx.w + 'px', height: ctx.h + 'px' });
+  const tl = gsap.timeline({ paused: true });
+  window.__tl = tl;
+  SW.fontsReady().then(() => {
+    demo.build(tl, ctx, root);
+    tl.set({}, {}, demo.dur);
+    SW.assertTypeSizes(root, ctx.minPx);
+    tl.seek(q.has('t') ? +q.get('t') : demo.dur, false);
+    window.__swReady = true;
+  });
+</script>
+</body>
+</html>

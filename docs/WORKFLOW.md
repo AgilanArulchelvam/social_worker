@@ -27,6 +27,16 @@ The scene is `visuals/spike/scene.js`; its cue times are in `visuals/spike/timin
 `visuals/spike/build.mjs` writes `visuals/index.html` (the one root composition HyperFrames
 renders) for one format at a time; that file is generated and git-ignored.
 
+## Component library and gallery (WP5)
+```powershell
+node scripts/gallery.mjs                # every component in both formats vs the approved frames (about 15 s)
+node scripts/gallery.mjs --sheet        # also writes output/gallery/landscape.png and portrait.png
+node scripts/gallery.mjs --update       # re-record the approved frames: only after the creator approves the look
+.venv\Scripts\python scripts/mapdata.py  # rebuild visuals/data/india.js from Natural Earth (pinned commit)
+```
+One component at full size: open `visuals/gallery/frame.html?demo=india_map&format=portrait` in a browser.
+Rules: `docs/VISUAL_STANDARD.md` "Component library".
+
 ## Brand images
 ```powershell
 npm run brand                           # output/brand/avatar.png (1080x1080) and banner.png (2560x1440)

@@ -25,7 +25,7 @@
   window.__timelines = window.__timelines || {};
   window.__timelines["{{ID}}"] = tl;
   // Build after the fonts load, so text is measured in the real typeface.
-  document.fonts.ready.then(() => {
+  SW.fontsReady().then(() => {
     const ctx = SW.context("{{FORMAT}}", TIMING.duration);
     window.SW_SCENE(tl, SW.cues(TIMING.cues), ctx, document.getElementById("root"));
     tl.set({}, {}, TIMING.duration);   // the timeline spans the whole scene

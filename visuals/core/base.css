@@ -13,3 +13,26 @@ html, body { margin: 0; padding: 0; background: var(--paper); }
 .card::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 10px; background: var(--teal); }
 .card-kicker { font-family: var(--font-data); font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--teal); margin-top: 8px; }
 .card-text { font-family: var(--font-text); font-weight: 500; color: var(--ink); line-height: 1.15; white-space: pre; }
+
+/* ---- WP5 components (visuals/components/*.js). Sizes are set by the components from ctx.minPx. ---- */
+.sw-label { position: absolute; white-space: pre; font-family: var(--font-text); font-weight: 600; color: var(--ink); line-height: 1.1; }
+.sw-data { position: absolute; white-space: pre; font-family: var(--font-data); font-weight: 600; color: var(--ink); line-height: 1; font-variant-numeric: tabular-nums; }
+.sw-kicker { font-family: var(--font-data); font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--teal); }
+.sw-source { position: absolute; box-sizing: border-box; background: var(--paper); border: 3px solid var(--ink); padding: 14px 26px 18px; box-shadow: 8px 8px 0 rgba(28, 27, 26, 0.16); }
+.sw-source::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 8px; background: var(--teal); }
+.sw-source .sw-source-text { font-family: var(--font-text); font-weight: 500; color: var(--ink); white-space: pre; margin-top: 6px; line-height: 1.12; }
+.sw-doc { position: absolute; background: var(--paper); border: 3px solid var(--ink); box-shadow: 12px 12px 0 rgba(28, 27, 26, 0.14); padding: 34px 40px 40px; }
+.sw-doc .sw-doc-title { font-family: var(--font-display); font-weight: 650; color: var(--ink); line-height: 1.08; margin-top: 10px; white-space: normal; }
+.sw-doc .sw-doc-line { height: 10px; background: var(--paper-shade); margin-top: 18px; border-radius: 5px; }
+.sw-doc .sw-doc-clause { position: relative; font-family: var(--font-text); font-weight: 600; color: var(--ink); margin-top: 22px; white-space: normal; line-height: 1.15; }
+.sw-underline { position: absolute; left: 0; right: 0; bottom: -10px; height: 7px; background: var(--signal-red); border-radius: 4px; transform-origin: 0 50%; }
+.sw-bars-row { position: absolute; }
+.sw-bar { position: absolute; height: 100%; transform-origin: 0 50%; border: 2px solid var(--ink); box-sizing: border-box; }
+.sw-check-row { position: absolute; display: flex; align-items: center; white-space: pre; }
+.sw-check-box { flex: none; border: 4px solid var(--ink); background: var(--paper); position: relative; box-sizing: border-box; }
+.sw-name { position: absolute; border-left: 10px solid var(--teal); padding: 6px 0 10px 28px; }
+.sw-name .sw-name-name { font-family: var(--font-display); font-weight: 650; color: var(--ink); white-space: pre; line-height: 1.05; }
+.sw-name .sw-name-role { font-family: var(--font-data); font-weight: 500; color: var(--slate); text-transform: uppercase; letter-spacing: 0.05em; white-space: pre; margin-top: 8px; }
+.sw-tl-item { position: absolute; transform: translateX(-50%); text-align: center; }
+.sw-tl-card { background: var(--paper); border: 3px solid var(--ink); padding: 10px 18px 14px; box-shadow: 6px 6px 0 rgba(28, 27, 26, 0.14); }
+.sw-bars, .sw-vote, .sw-checklist, .sw-timeline, .sw-end { position: absolute; }

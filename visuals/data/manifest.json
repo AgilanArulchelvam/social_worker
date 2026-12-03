@@ -1,0 +1,19 @@
+{
+  "_about": "Map data built by scripts/mapdata.py. `python scripts/mapdata.py --check` rebuilds and compares.",
+  "files": [
+    {
+      "path": "india.js",
+      "sha256": "025f289e15e20796a0beb27e817f6951b8b8cc1f60a6d0d36905a45d2886e6fe",
+      "licence": "Public domain (Natural Earth, https://www.naturalearthdata.com/about/terms-of-use/)",
+      "source": {
+        "repository": "https://github.com/nvkelso/natural-earth-vector",
+        "commit": "ca96624a56bd078437bca8184e78163e5039ad19",
+        "inputs": {
+          "ne_50m_admin_1_states_provinces.geojson": "69a0e06e640b2d505858ae1cb63034e4677f3000b35a98e16312932b98c426b9",
+          "ne_50m_admin_0_countries.geojson": "3e458fc036ad0a66411f2c1e6cac49c5d7bfb81cb1123bc513b22511a2b7fdeb",
+          "ne_10m_admin_0_disputed_areas.geojson": "9cafef8b7dfb6b164dc58f218f981f4ace9f716f6c03795d4c62d1ac9f3d50f5"
+        }
+      }
+    }
+  ]
+}
