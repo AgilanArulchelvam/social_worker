@@ -440,6 +440,92 @@
       "kind": "research",
       "excerpt": "Further, constituencies within each state should have roughly the same population.",
       "archive": "archive/prs132.txt"
+    },
+    {
+      "id": "S44",
+      "url": "https://www.thehindu.com/news/national/delimitation-bill-2026-how-lok-sabha-voted-in-december-vs-april/article71767886.ece",
+      "title": "Delimitation Bill 2026: how Lok Sabha voted in December vs April",
+      "publisher": "The Hindu",
+      "accessed": "2026-12-03",
+      "kind": "news",
+      "excerpt": "As many as 363 MPs voted in favour of it, while 166 voted against it while one member abstained",
+      "archive": "archive/th_ls.txt"
+    },
+    {
+      "id": "S45",
+      "url": "https://www.thehindu.com/news/national/delimitation-bill-women-quota-rajya-sabha-voting-parliament-special-session/article71772502.ece",
+      "title": "Delimitation Bill, women's quota: Rajya Sabha voting",
+      "publisher": "The Hindu",
+      "accessed": "2026-12-03",
+      "kind": "news",
+      "excerpt": "The Rajya Sabha cleared the landmark Bill with 177 members voting in favour and 65 against it",
+      "archive": "archive/th_rs.txt"
+    },
+    {
+      "id": "S46",
+      "url": "https://www.hindustantimes.com/india-news/lok-sabha-passes-delimitation-constitution-amendment-bills-bjp-congress-dmk-vote-results-101796121206202.html",
+      "title": "363-166: Lok Sabha passes Constitution amendment bill to implement delimitation-linked women's quota",
+      "publisher": "Hindustan Times",
+      "published": "2026-12-01",
+      "accessed": "2026-12-03",
+      "kind": "news",
+      "excerpt": "The final tally in the Lok Sabha for the 132nd Constitution amendment bill stood at 363-166 with one abstention",
+      "archive": "archive/ht_ls.txt"
+    },
+    {
+      "id": "S47",
+      "url": "https://www.hindustantimes.com/india-news/delimitation-bill-passed-rajya-sabha-womens-reservation-constitutional-amendment-parliament-pm-modi-mallikarjun-kharge-amit-shah-rahul-gandhi-101796289371731.html",
+      "title": "Delimitation bill passed in Rajya Sabha",
+      "publisher": "Hindustan Times",
+      "published": "2026-12-03",
+      "accessed": "2026-12-03",
+      "kind": "news",
+      "excerpt": "with 177 votes polled in favour and 65 against it",
+      "archive": "archive/ht_rs.txt"
+    },
+    {
+      "id": "S48",
+      "url": "https://www.hindustantimes.com/india-news/delimitation-bill-clears-parliament-months-after-setback-what-happens-next-101796288676143.html",
+      "title": "Delimitation bill clears Parliament months after setback: what happens next",
+      "publisher": "Hindustan Times",
+      "published": "2026-12-03",
+      "accessed": "2026-12-03",
+      "kind": "news",
+      "excerpt": "The Constitution (131st Amendment) Bill had secured 298 votes in favour and 230 against on April 17, falling 54 votes short of the 352 required among the 528 members present and voting",
+      "archive": "archive/ht_next.txt"
+    },
+    {
+      "id": "S49",
+      "url": "https://www.hindustantimes.com/india-news/delimitation-bill-clears-parliament-months-after-setback-what-happens-next-101796288676143.html",
+      "title": "Delimitation bill clears Parliament months after setback: what happens next",
+      "publisher": "Hindustan Times",
+      "published": "2026-12-03",
+      "accessed": "2026-12-03",
+      "kind": "news",
+      "excerpt": "it will head to state assemblies and would require ratification by at least more than 50% of the states under Article 368(2) of the Constitution",
+      "archive": "archive/ht_next.txt"
+    },
+    {
+      "id": "S50",
+      "url": "https://www.timesnownews.com/india/delimitation-bill-clears-lok-sabha-rajya-sabha-test-what-next-article-156605391",
+      "title": "Delimitation bill clears Lok Sabha, Rajya Sabha test: what next",
+      "publisher": "Times Now",
+      "published": "2026-12-03",
+      "accessed": "2026-12-03",
+      "kind": "news",
+      "excerpt": "Under Article 368(2), a Constitution Amendment Bill affecting the representation of states in Parliament must be ratified by resolutions passed by at least half of the state legislative assemblies (at least 14 states)",
+      "archive": "archive/tn_next.txt"
+    },
+    {
+      "id": "S51",
+      "url": "https://www.timesnownews.com/india/delimitation-bill-clears-lok-sabha-rajya-sabha-test-what-next-article-156605391",
+      "title": "Delimitation bill clears Lok Sabha, Rajya Sabha test: what next",
+      "publisher": "Times Now",
+      "published": "2026-12-03",
+      "accessed": "2026-12-03",
+      "kind": "news",
+      "excerpt": "goes to President Droupadi Murmu for assent before a Delimitation Commission is constituted",
+      "archive": "archive/tn_next.txt"
     }
   ]
 }

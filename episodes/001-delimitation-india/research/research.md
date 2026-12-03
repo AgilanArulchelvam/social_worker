@@ -53,7 +53,7 @@ The script names no other individuals.
 
 ## Conflicting accounts
 - **Commission years.** Wikipedia's prose gives 1952, 1962, 1972 and 2002 (the years of the Acts). Its table gives 1952, 1963, 1973 and 2002 (the commissions). The script uses the commission years (C5).
-- **Rajya Sabha vote method.** PTI-based reports (for example ThePrint) said "voice vote". LiveLaw and The Assam Tribune report a recorded 177–65. The voice vote may refer to the other Bills in the package. The script uses 177–65 (C27).
+- **Rajya Sabha vote method.** PTI-based reports (for example ThePrint) said "voice vote". The Hindu, Hindustan Times, LiveLaw and The Assam Tribune report a recorded 177–65. The voice vote may refer to the other Bills in the package. The script uses 177–65 (C27).
 - **Ambedkar's words.** Script v2 said "one man, one vote, one value". PRS quotes "one man, one vote and one vote, one value". The script must use PRS's wording and attribute it (C33).
 
 ## Context
@@ -62,8 +62,11 @@ The script names no other individuals.
 - **What the Bill decouples:** it separates women's reservation from the new census (C24), but keeps the 1971-based shares (C23).
 
 ## Unresolved questions and limits
-- **Vote counts.** None comes from the official Parliament record, because sansad.in only works in a browser. Each count is reported by two independent outlets (C16, C26, C27). PRS confirms the dates.
-- **Article 368.** The text comes from Wikipedia's quotation of it, not from the official Constitution text (legislative.gov.in was not reachable). The Assam Tribune report agrees on the 14-state ratification (C28).
+- **Vote counts.** None comes from the official Parliament record, because sansad.in only works in a browser. They are reported by major outlets, so they don't rest on smaller sites alone. PRS confirms the dates.
+  - 363–166 (C26): The Hindu, Hindustan Times, LiveLaw and The Pioneer.
+  - 177–65 (C27): The Hindu, Hindustan Times, LiveLaw and The Assam Tribune.
+  - 298–230 (C16): Hindustan Times, LawStreet and Wikipedia.
+- **Article 368.** The text comes from Wikipedia's quotation of it, not from the official Constitution text (legislative.gov.in was not reachable). Times Now, Hindustan Times and The Assam Tribune all report that ratification by at least half the states (14) is needed (C28).
 - **Ambedkar quotation.** The primary source, the Constituent Assembly Debates, was not read, so the quotation is used as PRS reports it.
 - **ANI.** Its article could not be fetched and is not used.
 - **Ratification so far.** The number of states that have ratified is not yet reported.

@@ -28,31 +28,31 @@
       "configs": {},
       "tools": {},
       "outputs": {
-        "research": "1cd09d0aab4bc8021fe7f8d7e846be4c00243219c63ade180481d97f9f8efc84"
+        "research": "937890ec6faa6166d628fd842183bc4a44a662cb7f880af93f1bc27730b6d862"
       },
-      "started": "2026-12-03T12:27:29+00:00",
-      "finished": "2026-12-03T12:27:30+00:00",
+      "started": "2026-12-03T12:36:14+00:00",
+      "finished": "2026-12-03T12:36:14+00:00",
       "error": null,
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
       "provider": null,
       "cost": null
     },
     "script:youtube": {
       "status": "done",
-      "key": "efbdc046a1ced8df6475bb2672cc641a5fab413ffef1e962ecaa99eb03e6f908",
+      "key": "264e2b30b849a0a2b0a35a9ee1df168ab565010f2f049096383c2abbd6716814",
       "inputs": {
-        "research": "1cd09d0aab4bc8021fe7f8d7e846be4c00243219c63ade180481d97f9f8efc84"
+        "research": "937890ec6faa6166d628fd842183bc4a44a662cb7f880af93f1bc27730b6d862"
       },
       "configs": {},
       "tools": {},
       "outputs": {
         "script/youtube": "c877c6c74a97f5115fa0186a145eab1386a67a20f3d7ee67adb68152f98a1f60"
       },
-      "started": "2026-12-03T12:28:11+00:00",
-      "finished": "2026-12-03T12:28:11+00:00",
+      "started": "2026-12-03T12:36:17+00:00",
+      "finished": "2026-12-03T12:36:17+00:00",
       "error": null,
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
       "provider": null,
       "cost": null
@@ -118,6 +118,30 @@
     },
     {
       "at": "2026-12-03T12:28:11+00:00",
+      "event": "done",
+      "stage": "script:youtube",
+      "cost": null
+    },
+    {
+      "at": "2026-12-03T12:36:14+00:00",
+      "event": "started",
+      "stage": "research",
+      "attempt": 2
+    },
+    {
+      "at": "2026-12-03T12:36:14+00:00",
+      "event": "done",
+      "stage": "research",
+      "cost": null
+    },
+    {
+      "at": "2026-12-03T12:36:17+00:00",
+      "event": "started",
+      "stage": "script:youtube",
+      "attempt": 2
+    },
+    {
+      "at": "2026-12-03T12:36:17+00:00",
       "event": "done",
       "stage": "script:youtube",
       "cost": null

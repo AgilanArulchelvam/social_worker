@@ -156,13 +156,14 @@
       "type": "statistic",
       "status": "verified",
       "sources": [
+        "S48",
         "S33",
         "S34",
         "S35",
         "S15"
       ],
       "event_date": "2026-04-17",
-      "notes": "PRS confirms the defeat (S15); the count is from LawStreet and Wikipedia. Official Lok Sabha record not read (sansad.in needs a browser)."
+      "notes": "PRS confirms the defeat (S15); the count is from Hindustan Times, LawStreet and Wikipedia. Official Lok Sabha record not read (sansad.in needs a browser)."
     },
     {
       "id": "C17",
@@ -259,12 +260,14 @@
       "type": "statistic",
       "status": "verified",
       "sources": [
+        "S44",
+        "S46",
         "S36",
         "S37",
         "S21"
       ],
       "event_date": "2026-12-01",
-      "notes": "Date from PRS (S21); count from LiveLaw and The Pioneer. Official record not read."
+      "notes": "Date from PRS (S21); count from The Hindu, Hindustan Times, LiveLaw and The Pioneer. Official record not read."
     },
     {
       "id": "C27",
@@ -272,12 +275,14 @@
       "type": "statistic",
       "status": "verified",
       "sources": [
+        "S45",
+        "S47",
         "S38",
         "S39",
         "S21"
       ],
       "event_date": "2026-12-03",
-      "conflicts": "Some PTI-based reports (e.g. ThePrint) said the Rajya Sabha approved the bills by voice vote; LiveLaw and The Assam Tribune report a recorded 177-65. The two may describe different bills of the package. The script uses 177-65 for the Constitution Amendment Bill.",
+      "conflicts": "Some PTI-based reports (e.g. ThePrint) said the Rajya Sabha approved the bills by voice vote; LiveLaw and The Assam Tribune report a recorded 177-65. The two may describe different bills of the package. The Hindu, Hindustan Times, LiveLaw and The Assam Tribune all report 177-65; the script uses it.",
       "notes": "Official record not read."
     },
     {
@@ -287,6 +292,8 @@
       "status": "verified",
       "sources": [
         "S31",
+        "S50",
+        "S49",
         "S40"
       ]
     },
@@ -297,6 +304,7 @@
       "status": "verified",
       "sources": [
         "S32",
+        "S51",
         "S40"
       ]
     },
