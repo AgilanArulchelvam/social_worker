@@ -111,3 +111,31 @@ def test_a_non_audio_file_is_refused(ep, tmp_path):
     with pytest.raises(voice.VoiceError, match="not a readable audio file"):
         voice.import_take(ep, "youtube", "s01", file=bad)
     assert not list((ep.dir / "audio" / "youtube" / "takes").iterdir())
+
+
+# ---------- tone directions ----------
+V4 = {**VOICE, "model": "eleven_v4"}
+
+
+def test_directions_go_before_their_paragraph_and_change_only_that_key(tmp_path):
+    p = script(tmp_path / "v1.md", scene(1, words(20)), scene(2, words(20)))
+    plain = voice.split(p, V4)
+    tagged = voice.split(p, V4, {"2": "[curious]"})
+    assert tagged[1].text.startswith("[curious] word") and tagged[0].key == plain[0].key and tagged[1].key != plain[1].key
+
+
+@pytest.mark.parametrize("directions,model,msg", [
+    ({"1": "[serious]"}, "eleven_multilingual_v2", "need a model that performs them"),
+    ({"9": "[serious]"}, "eleven_v4", "the script has paragraphs 1-2"),
+    ({"1": "serious"}, "eleven_v4", "must be tags like"),
+    ({"1": "[serious] and more words"}, "eleven_v4", "must be tags like")])
+def test_bad_directions_are_refused(tmp_path, directions, model, msg):
+    p = script(tmp_path / "v1.md", scene(1, words(20)), scene(2, words(20)))
+    with pytest.raises(voice.VoiceError, match=msg):
+        voice.split(p, {**VOICE, "model": model}, directions)
+
+
+def test_directions_for_an_older_script_are_refused(ep):
+    write(ep.dir / "voice" / "youtube.directions.json", '{"script": "v0", "paragraphs": {}}')
+    with pytest.raises(voice.VoiceError, match="written for script v0"):
+        voice.plan(ep, "youtube")

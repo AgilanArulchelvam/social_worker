@@ -9,6 +9,10 @@ section through the connector, then imports it:
     sw voice import <ep> --format youtube --section s01 (--file F | --url U) [--flow ID] [--credits N]
     sw voice check  <ep> --format youtube           every section has a take for its current key
 
+Tone directions (eleven_v3/v4 audio tags such as "[serious]") live in voice/<f>.directions.json,
+keyed by paragraph number, never in the approved script: they shape delivery, not words, so the
+script, its claim checks and the captions stay as approved. A direction changes only its section's key.
+
 Take files live in audio/<f>/takes/ (git-ignored media, D4). Their record, voice/<f>.json, is in git:
 for every take, its section, key, file hash, duration, and where it came from (flow id, url), so a
 lost file can be fetched again instead of paid for twice. Editing one section's text changes only
@@ -16,6 +20,7 @@ that section's key: the other takes are kept and reused. Takes are never deleted
 """
 from __future__ import annotations
 
+import re
 import shutil
 import subprocess
 import urllib.request
@@ -29,6 +34,22 @@ from .jsonio import hash_obj, now, read_json, sha256_file, write_json_atomic
 
 class VoiceError(Exception):
     pass
+
+
+TAG_MODELS = {"eleven_v3", "eleven_v4"}            # models that perform audio tags instead of reading them
+DIRECTION = re.compile(r"^(\[[a-z][a-z ]{0,30}\] ?)+$")
+
+
+def check_directions(directions: dict, n_paragraphs: int, model: str) -> list[str]:
+    errs = []
+    if directions and model not in TAG_MODELS:
+        errs.append(f"tone directions need a model that performs them ({', '.join(sorted(TAG_MODELS))}), not {model}")
+    for k, v in directions.items():
+        if not k.isdigit() or not 1 <= int(k) <= n_paragraphs:
+            errs.append(f"direction for paragraph {k}: the script has paragraphs 1-{n_paragraphs}")
+        if not DIRECTION.match(v.strip()):
+            errs.append(f'direction for paragraph {k} must be tags like "[serious]" or "[curious] [softly]", not {v!r}')
+    return errs
 
 
 @dataclass
@@ -57,10 +78,15 @@ def take_key(text: str, voice: dict) -> str:
                      "settings": voice["settings"]})
 
 
-def split(script_path: Path, voice: dict) -> list[Section]:
+def split(script_path: Path, voice: dict, directions: dict | None = None) -> list[Section]:
     """Group whole scenes into sections between section_seconds min and max (at words_per_minute).
-    A scene longer than max is split at paragraph boundaries."""
+    A scene longer than max is split at paragraph boundaries. `directions` maps paragraph numbers
+    to tone tags, put in front of that paragraph's voiced text."""
     s = scripts.parse(script_path)
+    directions = directions or {}
+    errs = check_directions(directions, len(s.paragraphs), voice["model"])
+    if errs:
+        raise VoiceError("; ".join(errs))
     wpm = voice["words_per_minute"]
     lo, hi = voice["section_seconds"]["min"], voice["section_seconds"]["max"]
     secs = lambda words: words / wpm * 60
@@ -95,7 +121,8 @@ def split(script_path: Path, voice: dict) -> list[Section]:
     out = []
     for k, g in enumerate(groups, 1):
         paras = [(n, t) for _, ps in g for n, t in ps]
-        text = voiced_text([t for _, t in paras], voice["pronunciations"])
+        text = voiced_text([(directions[str(n)].strip() + " " + t) if str(n) in directions else t
+                            for n, t in paras], voice["pronunciations"])
         names = list(dict.fromkeys(name for name, _ in g))
         out.append(Section(f"s{k:02d}", names, paras[0][0], paras[-1][0], text, take_key(text, voice)))
     return out
@@ -104,7 +131,17 @@ def split(script_path: Path, voice: dict) -> list[Section]:
 # ---------- files ----------
 def paths(ep, fmt):
     return {"takes": ep.dir / "audio" / fmt / "takes", "sections": ep.dir / "audio" / fmt / "sections.json",
-            "record": ep.dir / "voice" / f"{fmt}.json"}
+            "record": ep.dir / "voice" / f"{fmt}.json", "directions": ep.dir / "voice" / f"{fmt}.directions.json"}
+
+
+def load_directions(ep, fmt, script_name: str) -> dict:
+    p = paths(ep, fmt)["directions"]
+    if not p.exists():
+        return {}
+    d = read_json(p)
+    if d.get("script") != script_name:
+        raise VoiceError(f"{p.name} was written for script {d.get('script')}, but the latest is {script_name}: update it")
+    return d["paragraphs"]
 
 
 def load_record(ep, fmt) -> dict:
@@ -120,7 +157,7 @@ def plan(ep, fmt) -> list[Section]:
     path = scripts.latest(ep.dir / "script" / fmt)
     if path is None:
         raise VoiceError(f"no {fmt} script")
-    secs = split(path, voice)
+    secs = split(path, voice, load_directions(ep, fmt, path.stem))
     write_json_atomic(paths(ep, fmt)["sections"], {
         "script": path.name, "voice_id": voice["voice_id"], "model": voice["model"],
         "sections": [{"id": s.id, "scenes": s.scenes, "paragraphs": {"from": s.first, "to": s.last},

@@ -2,7 +2,7 @@
   "_about": "Storyboard (docs/VISUAL_STANDARD.md). Paragraph numbers: `sw script text <episode> --format reel --numbered`.",
   "episode": "001-delimitation-india",
   "format": "reel",
-  "script_version": "v1",
+  "script_version": "v2",
   "scenes": [
     {
       "id": "s01_hook",

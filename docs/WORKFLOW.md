@@ -54,6 +54,7 @@ Neither Instagram's nor YouTube's API can set a profile picture or banner, so th
 | Script per format | Claude runs `sw script new <id> --format <format>` and writes the version it creates (never edits an approved version) | `sw script check <id> --format <format>`, then `sw record <id> script --format <format>` |
 | Script approval | **The creator** | `sw approve <id> script:<format> --note "..."` (covers the research too) |
 | Storyboard | Claude writes `storyboard/<format>.json` (paragraph numbers from `sw script text <id> --format <format> --numbered`) | `sw storyboard check <id> --format <format>`, then `sw record <id> storyboard --format <format>`; `sw storyboard assets` lists what to build |
+| Narration | Claude writes tone directions in `voice/<format>.directions.json` (eleven_v4 tags by paragraph number, never in the script), runs `sw voice plan <id> --format <format>`, generates one take per section through the ElevenLabs connector (`generations_count` 1, never retried), and imports it with `sw voice import <id> --format <format> --section sNN --url URL --flow ID --credits N` | `sw voice check <id> --format <format>`, then `sw record <id> voice --format <format>` |
 | Storyboard approval | **The creator** | `sw approve <id> storyboard:<format> --note "..."` |
 | Later stages | `sw` itself | Added in WP6 to WP9 |
 

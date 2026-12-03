@@ -5,7 +5,7 @@
   "api_key_env": "ELEVENLABS_API_KEY",
   "voice_id": "KMLpM4tgKxYUlv81Ue0p",
   "voice_name": "Christian - Warm Documentary Narrator (ElevenLabs library, American English, male)",
-  "model": "eleven_multilingual_v2",
+  "model": "eleven_v4",
   "settings": {},
   "section_seconds": {
     "min": 45,
