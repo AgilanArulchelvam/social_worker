@@ -1,0 +1,18 @@
+{
+  "_about": "What was posted, where and when. Written by hand until `sw publish` exists (WP9).",
+  "format": "reel",
+  "platform": "instagram",
+  "handle": "@thesocial_worker01",
+  "ig_user_id": "17841447394845088",
+  "media_id": "18495260443106663",
+  "url": "https://www.instagram.com/reel/Dgfv61UTI94/",
+  "posted_at": "2026-12-03T18:15:12Z",
+  "shared_to_feed": true,
+  "video_file": "output/renders/001-delimitation-india/reel.mp4",
+  "video_sha256": "b234d230d4383a0925228327041b0d7be9e790e359655bf5031b2bf8abfdc027",
+  "subtitles": "none (the creator: \"No need subtitles\")",
+  "caption": "review/reel/package/caption.txt: the YouTube title and description text, the YouTube link and a line pointing to its sources",
+  "links_to": "https://www.youtube.com/watch?v=jW_VjcwFd7U",
+  "requested_by": "creator: \"post the reel with the same title and captions in the youtube and paste youtube link as well\" (Claude Code session, 3 Dec 2026)",
+  "via": "Composio INSTAGRAM_POST_IG_USER_MEDIA + _PUBLISH"
+}

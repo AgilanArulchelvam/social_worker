@@ -6,7 +6,7 @@
   "handle": "@thesocial_worker01",
   "video_id": "jW_VjcwFd7U",
   "url": "https://www.youtube.com/watch?v=jW_VjcwFd7U",
-  "privacy": "private",
+  "privacy": "public",
   "uploaded_at": "2026-12-03T17:55:06Z",
   "title": "India’s Delimitation Explained: Why Is the North–South Debate Heating Up?",
   "script": "v4",
@@ -30,6 +30,11 @@
       "at": "2026-12-03",
       "what": "title and description replaced with the creator's text; chapters, sources and the AI-voice line kept below it",
       "by": "creator, in the Claude Code session"
+    },
+    {
+      "at": "2026-12-03T18:09:23Z",
+      "what": "made public",
+      "by": "the creator, in YouTube"
     }
   ]
 }
