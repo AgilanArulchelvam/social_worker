@@ -75,6 +75,52 @@
       "failures": 0,
       "provider": null,
       "cost": null
+    },
+    "storyboard:youtube": {
+      "status": "done",
+      "key": "c8cb98b129f24271fe725c12c3a42e78d93515bbeff9fd580a79978ab5c1c7cd",
+      "inputs": {
+        "script/youtube": "bff81f0c81c80f24710f109fdd7acd9fc5a16c454d7413688fdaaf8e04c7adef",
+        "research": "937890ec6faa6166d628fd842183bc4a44a662cb7f880af93f1bc27730b6d862"
+      },
+      "configs": {
+        "visual_style": "d3879e073a0d7363e46e9ab2762448f107635aaf3afe68905811e253b496c6be",
+        "platforms": "3be3673d4b6d5af03e69dbc82be29fbb850ee6f3758bef2500350ffb46fd0751"
+      },
+      "tools": {},
+      "outputs": {
+        "storyboard/youtube.json": "cd6dc4931a5a730b7e2ee31c88cf2899059a6909e0310fb0b73fb77295a64599"
+      },
+      "started": "2026-12-03T12:53:39+00:00",
+      "finished": "2026-12-03T12:53:39+00:00",
+      "error": null,
+      "attempts": 1,
+      "failures": 0,
+      "provider": null,
+      "cost": null
+    },
+    "storyboard:reel": {
+      "status": "done",
+      "key": "9cb027b8bc32c1881e4da9c4815ad35fe72bef8e3a902a51aabebc559a1fd3f5",
+      "inputs": {
+        "script/reel": "7ec0c71c22baa7864f948fed18cd3f7d4477cb463d91cd65d41cdd2d7fab9af8",
+        "research": "937890ec6faa6166d628fd842183bc4a44a662cb7f880af93f1bc27730b6d862"
+      },
+      "configs": {
+        "visual_style": "d3879e073a0d7363e46e9ab2762448f107635aaf3afe68905811e253b496c6be",
+        "platforms": "3be3673d4b6d5af03e69dbc82be29fbb850ee6f3758bef2500350ffb46fd0751"
+      },
+      "tools": {},
+      "outputs": {
+        "storyboard/reel.json": "8cea08f2ed6f3d0941ae67c4115f09a7f5f6844968b5a48a3a2c7a525957b30a"
+      },
+      "started": "2026-12-03T12:53:39+00:00",
+      "finished": "2026-12-03T12:53:39+00:00",
+      "error": null,
+      "attempts": 1,
+      "failures": 0,
+      "provider": null,
+      "cost": null
     }
   },
   "approvals": {
@@ -150,6 +196,28 @@
       "at": "2026-12-03T12:44:26+00:00",
       "by": "creator",
       "note": "Creator approved Reel script v1 (R4, with research) with the message 'Approved' in the Claude Code session, 3 Dec 2026"
+    },
+    "storyboard:youtube": {
+      "subject": {
+        "storyboard/youtube.json": "cd6dc4931a5a730b7e2ee31c88cf2899059a6909e0310fb0b73fb77295a64599"
+      },
+      "files": {
+        "storyboard/youtube.json": "cd6dc4931a5a730b7e2ee31c88cf2899059a6909e0310fb0b73fb77295a64599"
+      },
+      "at": "2026-12-03T13:00:25+00:00",
+      "by": "creator",
+      "note": "Creator approved the YouTube storyboard (22 scenes, generic Parliament building) with the message 'Approved' in the Claude Code session, 3 Dec 2026"
+    },
+    "storyboard:reel": {
+      "subject": {
+        "storyboard/reel.json": "8cea08f2ed6f3d0941ae67c4115f09a7f5f6844968b5a48a3a2c7a525957b30a"
+      },
+      "files": {
+        "storyboard/reel.json": "8cea08f2ed6f3d0941ae67c4115f09a7f5f6844968b5a48a3a2c7a525957b30a"
+      },
+      "at": "2026-12-03T13:00:25+00:00",
+      "by": "creator",
+      "note": "Creator approved the Reel storyboard (6 scenes) with the message 'Approved' in the Claude Code session, 3 Dec 2026"
     }
   },
   "history": [
@@ -274,6 +342,44 @@
       "stage": "script:reel",
       "by": "creator",
       "note": "Creator approved Reel script v1 (R4, with research) with the message 'Approved' in the Claude Code session, 3 Dec 2026"
+    },
+    {
+      "at": "2026-12-03T12:53:39+00:00",
+      "event": "started",
+      "stage": "storyboard:youtube",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-03T12:53:39+00:00",
+      "event": "done",
+      "stage": "storyboard:youtube",
+      "cost": null
+    },
+    {
+      "at": "2026-12-03T12:53:39+00:00",
+      "event": "started",
+      "stage": "storyboard:reel",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-03T12:53:39+00:00",
+      "event": "done",
+      "stage": "storyboard:reel",
+      "cost": null
+    },
+    {
+      "at": "2026-12-03T13:00:25+00:00",
+      "event": "approved",
+      "stage": "storyboard:youtube",
+      "by": "creator",
+      "note": "Creator approved the YouTube storyboard (22 scenes, generic Parliament building) with the message 'Approved' in the Claude Code session, 3 Dec 2026"
+    },
+    {
+      "at": "2026-12-03T13:00:25+00:00",
+      "event": "approved",
+      "stage": "storyboard:reel",
+      "by": "creator",
+      "note": "Creator approved the Reel storyboard (6 scenes) with the message 'Approved' in the Claude Code session, 3 Dec 2026"
     }
   ]
 }

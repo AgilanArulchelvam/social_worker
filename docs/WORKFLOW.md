@@ -43,7 +43,8 @@ Neither Instagram's nor YouTube's API can set a profile picture or banner, so th
 | Research | Claude writes `research/` (`sw research init <id>` makes the templates; rules in `docs/RESEARCH_STANDARD.md`) | `sw research check <id>`, then `sw record <id> research` |
 | Script per format | Claude runs `sw script new <id> --format <format>` and writes the version it creates (never edits an approved version) | `sw script check <id> --format <format>`, then `sw record <id> script --format <format>` |
 | Script approval | **The creator** | `sw approve <id> script:<format> --note "..."` (covers the research too) |
-| Storyboard | Claude | `sw record <id> storyboard --format <format>`, then `sw approve <id> storyboard:<format> --note "..."` |
+| Storyboard | Claude writes `storyboard/<format>.json` (paragraph numbers from `sw script text <id> --format <format> --numbered`) | `sw storyboard check <id> --format <format>`, then `sw record <id> storyboard --format <format>`; `sw storyboard assets` lists what to build |
+| Storyboard approval | **The creator** | `sw approve <id> storyboard:<format> --note "..."` |
 | Later stages | `sw` itself | Added in WP6 to WP9 |
 
 At any time: `sw status` (all episodes) or `sw status <id>` (stages, approvals, costs).

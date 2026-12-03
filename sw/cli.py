@@ -10,7 +10,9 @@
   sw research check <episode>                         check sources and claims (docs/RESEARCH_STANDARD.md)
   sw script new <episode> --format youtube            create the next version (v1 from the template)
   sw script check <episode> --format youtube          check the latest version (docs/SCRIPT_STANDARD.md)
-  sw script text <episode> --format youtube           print the narration as it will be voiced
+  sw script text <episode> --format youtube [--numbered]   print the narration as it will be voiced
+  sw storyboard check <episode> --format youtube      check storyboard/<format>.json (docs/VISUAL_STANDARD.md)
+  sw storyboard assets <episode> --format youtube     list the assets the storyboard needs
   (topic shortlists: copy docs/templates/shortlist.md to episodes/_shortlist/<date>.md)
   sw doctor
 """
@@ -23,6 +25,7 @@ from pathlib import Path
 from . import config as cfg
 from . import doctor, episodes, research, validators
 from . import script as scripts
+from . import storyboard as boards
 from .state import FORMATS, Episode, StageFailed, StateError, find_episode, stage_key
 
 
@@ -118,7 +121,7 @@ def cmd_script(a, root):
     if a.action == "text":
         if path is None:
             raise StateError(f"no script for {a.format} yet: sw script new {ep.id} --format {a.format}")
-        print(scripts.parse(path).narration(), end="")
+        print(scripts.parse(path).narration(numbered=a.numbered), end="")
         return 0
     r, s = scripts.check_episode(ep, a.format)
     for w in r.warnings:
@@ -128,6 +131,32 @@ def cmd_script(a, root):
     if s is not None:
         wpm = cfg.load(root, "voice")["words_per_minute"]
         print(f"\n{path.relative_to(root).as_posix()}: {s.words} words, about {s.words / wpm:.1f} min at {wpm:g} words a minute")
+    print(f"{len(r.errors)} error(s), {len(r.warnings)} warning(s)")
+    return 0 if r.ok else 1
+
+
+def cmd_storyboard(a, root):
+    ep = find_episode(root, a.episode)
+    ep.check_format("storyboard", a.format)
+    r, b = boards.check_episode(ep, a.format)
+    if a.action == "assets":
+        if b is None:
+            raise StateError("\n".join(r.errors))
+        for x in boards.asset_list(b):
+            what = x.get("component") or x.get("path") or x.get("describes", "")
+            print(f"{x['status']:8}  {x['id']:28} {x['kind']:10} {what}   ({', '.join(x['scenes'])})")
+        return 0
+    for w in r.warnings:
+        print(f"warn  {w}")
+    for e in r.errors:
+        print(f"FAIL  {e}")
+    path = scripts.latest(ep.dir / "script" / a.format)
+    if b is not None and path is not None and r.ok:
+        wpm = cfg.load(root, "voice")["words_per_minute"]
+        secs = boards.scene_seconds(b, path, wpm)
+        for sid, t in secs.items():
+            print(f"      {sid:32} ~{t:5.1f} s")
+        print(f"      {'total':32} ~{sum(secs.values()) / 60:5.1f} min")
     print(f"{len(r.errors)} error(s), {len(r.warnings)} warning(s)")
     return 0 if r.ok else 1
 
@@ -191,7 +220,14 @@ def parser() -> argparse.ArgumentParser:
     s.add_argument("action", choices=["new", "check", "text"])
     s.add_argument("episode")
     s.add_argument("--format", required=True, choices=FORMATS)
+    s.add_argument("--numbered", action="store_true", help="number the paragraphs, as storyboards refer to them")
     s.set_defaults(fn=cmd_script)
+
+    s = sub.add_parser("storyboard", help="check a storyboard or list its assets")
+    s.add_argument("action", choices=["check", "assets"])
+    s.add_argument("episode")
+    s.add_argument("--format", required=True, choices=FORMATS)
+    s.set_defaults(fn=cmd_storyboard)
 
     s = sub.add_parser("doctor", help="check tools, configs, vendored files and readiness")
     s.set_defaults(fn=cmd_doctor)

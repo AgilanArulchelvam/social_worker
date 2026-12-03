@@ -8,9 +8,10 @@ rules" table and the one file that defines the rule. Other docs must not restate
 
 | Topic | Rule | Defined in |
 |---|---|---|
-| Project stage | **WP3 done 3 Dec. Pilot `001-delimitation-india` passed gate G2 (YouTube script v2, Reel script v1). WP4 (storyboard engine) is next.** Work packages in order, each finished only with evidence. | `docs/IMPLEMENTATION_PLAN.md` |
+| Project stage | **WP4 done 3 Dec. Pilot `001-delimitation-india` passed gate G3 (YouTube and Reel storyboards). WP5 (visual design system) is next: it builds the 15 components the storyboards list as to_build.** Work packages in order, each finished only with evidence. | `docs/IMPLEMENTATION_PLAN.md` |
 | Research | Every claim traces to an archived, word-for-word excerpt; high-stakes claims have two independent sources or are attributed to their one source in the script. | `docs/RESEARCH_STANDARD.md` |
 | Scripts | One folder per format, one file per version; an approved version is never edited. Every factual paragraph is claim-tagged; quotations exact; one-source claims attributed; disputed claims worded as reports. | `docs/SCRIPT_STANDARD.md` |
+| Storyboards | One JSON per format, made from the latest script; covers every narration paragraph once; on-screen figures cite claims and carry a source card; real places need visual references or an openly generic drawing. | `docs/VISUAL_STANDARD.md` |
 | Pilot | Episode `001-delimitation-india` (YouTube + Reels) is the pilot (D12). It is made with the pipeline as each work package lands, not by hand. | `docs/IMPLEMENTATION_PLAN.md` |
 | Architecture | `docs/ARCHITECTURE.md` is approved as written, with D2 to D10 and D13 decided as recommended (below). | `docs/ARCHITECTURE.md` |
 | Independence | Social Worker never reads or writes The Coding Mechanic's config, content or accounts. Useful code is copied and adapted, crediting the source (D3). | `docs/ARCHITECTURE.md` §2, §4 |
@@ -40,6 +41,8 @@ rules" table and the one file that defines the rule. Other docs must not restate
 
 | Date | Decision | Status | Why |
 |---|---|---|---|
+| 3 Dec 2026 | G3 approved for the pilot: YouTube storyboard (22 scenes) and Reel storyboard (6 scenes), with the Parliament building drawn as the generic civic building | **current** | The creator: "Approved" (Claude Code session, 3 Dec) |
+| 3 Dec 2026 | WP4 done: `sw storyboard check/assets`, `sw/storyboard.py`, storyboard schema, `docs/VISUAL_STANDARD.md`, `sw script text --numbered`. Pilot storyboards: YouTube 22 scenes (~9.6 min), Reel 6 scenes (~1.1 min); the Parliament building is drawn as the generic civic building because no reference photos are recorded | **current** | Evidence: `pytest` 86 passed (12 new storyboard tests, mutation-checked); `sw storyboard check` 0 errors on both |
 | 3 Dec 2026 | Git rule: every creator approval is committed and pushed straight away, without waiting to be asked | **current** | The creator: "whatever things is approved commit it make it as a rule" (Claude Code session, 3 Dec) |
 | 3 Dec 2026 | G2 approved for the pilot: YouTube script v2 and Reel script v1 (R4), with the research | **current** | The creator: "Approved" (Claude Code session, 3 Dec) |
 | 3 Dec 2026 | WP3 done: `sw script new/check/text`, `sw/script.py`, `docs/SCRIPT_STANDARD.md`; approvals store each file's hash. The check found six untagged lines in the approved YouTube v1, fixed in v2 (tags and two paragraph joins; spoken words unchanged). Reel v1 written from R4 | **current** | Evidence: `pytest` 74 passed (18 new script tests, mutation-checked); `sw script check` 0 errors on YouTube v2 and Reel v1 |

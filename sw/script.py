@@ -132,14 +132,15 @@ class Script:
     def words(self) -> int:
         return sum(len(p.text.split()) for p in self.paragraphs)
 
-    def narration(self) -> str:
-        """The narration, scene by scene, as the voice will read it."""
+    def narration(self, numbered: bool = False) -> str:
+        """The narration, scene by scene, as the voice will read it. numbered: prefix each paragraph
+        with [p<n>], the numbers storyboards use."""
         out, last = [], None
-        for p in self.paragraphs:
+        for i, p in enumerate(self.paragraphs, 1):
             if p.scene != last:
                 out.append(f"## {p.scene}")
                 last = p.scene
-            out.append(p.text)
+            out.append(f"[p{i}] {p.text}" if numbered else p.text)
         return "\n\n".join(out) + "\n"
 
 

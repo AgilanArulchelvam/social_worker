@@ -1,5 +1,5 @@
 """Checks run when Claude records a stage it wrote by hand (`sw record`). WP1 has the generic ones,
-WP2 the research check, WP3 the script check; the storyboard check arrives in WP4 and registers here."""
+WP2 the research check, WP3 the script check, WP4 the storyboard check."""
 from __future__ import annotations
 
 import re
@@ -30,6 +30,13 @@ def script_check(ctx: Context) -> None:
         raise StageFailed("script check failed:\n  " + "\n  ".join(r.errors))
 
 
+def storyboard_check(ctx: Context) -> None:
+    from . import storyboard
+    r, _ = storyboard.check_episode(ctx.episode, ctx.fmt)
+    if not r.ok:
+        raise StageFailed("storyboard check failed:\n  " + "\n  ".join(r.errors))
+
+
 def outputs_only(ctx: Context) -> None:
     """No content check yet: the stage runner itself fails if the outputs are missing or empty."""
 
@@ -38,6 +45,6 @@ RECORDABLE = {
     "topic": topic,
     "research": research_check,
     "script": script_check,
-    "storyboard": outputs_only,
+    "storyboard": storyboard_check,
     "scenes": outputs_only,
 }

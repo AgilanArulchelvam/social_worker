@@ -1,0 +1,386 @@
+{
+  "_about": "Storyboard (docs/VISUAL_STANDARD.md). Paragraph numbers: `sw script text <episode> --format reel --numbered`.",
+  "episode": "001-delimitation-india",
+  "format": "reel",
+  "script_version": "v1",
+  "scenes": [
+    {
+      "id": "s01_hook",
+      "title": "Parliament just passed this",
+      "paragraphs": {
+        "from": 1,
+        "to": 2
+      },
+      "purpose": "Stop the scroll in two seconds.",
+      "setting": "Parliament (generic civic building)",
+      "visual": "The generic Parliament building; PASSED stamps for the Lok Sabha, then the Rajya Sabha. Cover text: PARLIAMENT JUST PASSED THIS.",
+      "layout": "Portrait: building in the middle band; stamps above it, inside the safe zone.",
+      "camera": "fast push-in, then hold",
+      "beats": [
+        {
+          "at": "p1",
+          "action": "Two stamps land."
+        },
+        {
+          "at": "p2",
+          "action": "A one-minute timer chip appears."
+        }
+      ],
+      "on_screen_text": [
+        {
+          "text": "PARLIAMENT JUST PASSED THIS",
+          "claims": [],
+          "role": "title"
+        }
+      ],
+      "source_cards": [],
+      "characters": [],
+      "assets": [
+        {
+          "id": "parliament_generic",
+          "kind": "component",
+          "status": "exists",
+          "component": "civicBuilding",
+          "real_place": true,
+          "generic_reason": "No reference photos of the Parliament building are recorded yet; shown as the openly generic civic building, never labelled as the real one."
+        }
+      ],
+      "transition_in": "cut",
+      "hold_after": 0.2,
+      "illustration": false
+    },
+    {
+      "id": "s02_more_seats",
+      "title": "More seats",
+      "paragraphs": {
+        "from": 3,
+        "to": 4
+      },
+      "purpose": "Change one: seats grow by half.",
+      "setting": "India map",
+      "visual": "India map; every state's seat count grows by half. Counter 550 → 850, then a smaller '≈ 824 (PRS)' label.",
+      "layout": "Portrait: map top half; counter below it.",
+      "camera": "static",
+      "beats": [
+        {
+          "at": "p3",
+          "action": "Seat counts grow."
+        },
+        {
+          "at": "p4",
+          "action": "Counter 550 → 850; '≈ 824 (PRS)'."
+        }
+      ],
+      "on_screen_text": [
+        {
+          "text": "+50% seats",
+          "claims": [
+            "C20"
+          ],
+          "role": "figure"
+        },
+        {
+          "text": "Cap: 550 → 850",
+          "claims": [
+            "C21"
+          ],
+          "role": "figure"
+        },
+        {
+          "text": "≈ 824 (PRS)",
+          "claims": [
+            "C22"
+          ],
+          "role": "figure"
+        }
+      ],
+      "source_cards": [
+        {
+          "text": "Source: PRS Legislative Research",
+          "claims": [
+            "C20",
+            "C21",
+            "C22"
+          ]
+        }
+      ],
+      "characters": [],
+      "assets": [
+        {
+          "id": "india_states_map",
+          "kind": "map_data",
+          "status": "to_build",
+          "describes": "India with state boundaries from Natural Earth; de facto control with dashed disputed areas, convention named on screen (D7)."
+        },
+        {
+          "id": "seat_counter",
+          "kind": "component",
+          "status": "to_build",
+          "describes": "Rolling number counter in IBM Plex Mono."
+        },
+        {
+          "id": "source_card",
+          "kind": "component",
+          "status": "to_build",
+          "describes": "Index-card lower third naming the source."
+        }
+      ],
+      "transition_in": "push",
+      "hold_after": 0.6,
+      "illustration": false
+    },
+    {
+      "id": "s03_same_shares",
+      "title": "Same shares",
+      "paragraphs": {
+        "from": 5,
+        "to": 5
+      },
+      "purpose": "Change two: shares stay frozen.",
+      "setting": "Share bars",
+      "visual": "Share bars stay the same height while totals grow; a lock labelled 1971 → 2051.",
+      "layout": "Portrait: bars stacked vertically; lock beside them.",
+      "camera": "static",
+      "beats": [
+        {
+          "at": "p5",
+          "action": "Totals grow; bars don't; lock snaps."
+        }
+      ],
+      "on_screen_text": [
+        {
+          "text": "Shares frozen until 2051",
+          "claims": [
+            "C23"
+          ],
+          "role": "date"
+        },
+        {
+          "text": "Based on the 1971 Census",
+          "claims": [
+            "C23"
+          ],
+          "role": "caption"
+        }
+      ],
+      "source_cards": [
+        {
+          "text": "Source: PRS Legislative Research",
+          "claims": [
+            "C23"
+          ]
+        }
+      ],
+      "characters": [],
+      "assets": [
+        {
+          "id": "share_bars",
+          "kind": "component",
+          "status": "to_build",
+          "describes": "Paired horizontal bars: seat share vs population share."
+        },
+        {
+          "id": "freeze_lock",
+          "kind": "component",
+          "status": "to_build",
+          "describes": "Frost/lock motif that settles over the seat map."
+        },
+        {
+          "id": "source_card",
+          "kind": "component",
+          "status": "to_build",
+          "describes": "Index-card lower third naming the source."
+        }
+      ],
+      "transition_in": "push",
+      "hold_after": 0.6,
+      "illustration": false
+    },
+    {
+      "id": "s04_women",
+      "title": "Women's reservation",
+      "paragraphs": {
+        "from": 6,
+        "to": 6
+      },
+      "purpose": "Change three: one-third for women.",
+      "setting": "Seat grid",
+      "visual": "One-third of the seat grid lights ochre; '15 years' label.",
+      "layout": "Portrait: grid fills the middle band.",
+      "camera": "static",
+      "beats": [
+        {
+          "at": "p6",
+          "action": "One-third lights up."
+        }
+      ],
+      "on_screen_text": [
+        {
+          "text": "One-third for women · 15 years",
+          "claims": [
+            "C13",
+            "C24"
+          ],
+          "role": "figure"
+        }
+      ],
+      "source_cards": [
+        {
+          "text": "Source: PRS Legislative Research; LawStreet Journal",
+          "claims": [
+            "C13",
+            "C24"
+          ]
+        }
+      ],
+      "characters": [],
+      "assets": [
+        {
+          "id": "seat_grid",
+          "kind": "component",
+          "status": "to_build",
+          "describes": "Grid of seat dots; a share can light up."
+        },
+        {
+          "id": "source_card",
+          "kind": "component",
+          "status": "to_build",
+          "describes": "Index-card lower third naming the source."
+        }
+      ],
+      "transition_in": "push",
+      "hold_after": 0.6,
+      "illustration": false
+    },
+    {
+      "id": "s05_not_law_yet",
+      "title": "Not law yet",
+      "paragraphs": {
+        "from": 7,
+        "to": 9
+      },
+      "purpose": "Keep the caveat in the same video.",
+      "setting": "Checklist",
+      "visual": "Two ticks (Lok Sabha 1 Dec, Rajya Sabha 3 Dec), then empty boxes: 14 of 28 states, President's assent.",
+      "layout": "Portrait: checklist in the middle band.",
+      "camera": "slow push-in",
+      "beats": [
+        {
+          "at": "p7",
+          "action": "Two ticks."
+        },
+        {
+          "at": "p8",
+          "action": "Two empty boxes."
+        },
+        {
+          "at": "p9",
+          "action": "Boxes pulse once."
+        }
+      ],
+      "on_screen_text": [
+        {
+          "text": "Lok Sabha · 1 Dec",
+          "claims": [
+            "C26"
+          ],
+          "role": "date"
+        },
+        {
+          "text": "Rajya Sabha · 3 Dec",
+          "claims": [
+            "C27"
+          ],
+          "role": "date"
+        },
+        {
+          "text": "14 of 28 states",
+          "claims": [
+            "C28"
+          ],
+          "role": "figure"
+        },
+        {
+          "text": "President's assent",
+          "claims": [
+            "C29"
+          ],
+          "role": "label"
+        }
+      ],
+      "source_cards": [
+        {
+          "text": "Source: PRS Legislative Research; The Hindu; Hindustan Times",
+          "claims": [
+            "C26",
+            "C27"
+          ]
+        },
+        {
+          "text": "Source: Hindustan Times; Times Now; The Assam Tribune",
+          "claims": [
+            "C28",
+            "C29"
+          ]
+        }
+      ],
+      "characters": [],
+      "assets": [
+        {
+          "id": "checklist",
+          "kind": "component",
+          "status": "to_build",
+          "describes": "Ticks and empty boxes for remaining steps."
+        },
+        {
+          "id": "source_card",
+          "kind": "component",
+          "status": "to_build",
+          "describes": "Index-card lower third naming the source."
+        }
+      ],
+      "transition_in": "fade",
+      "hold_after": 0.6,
+      "illustration": false
+    },
+    {
+      "id": "s06_cta",
+      "title": "Full story on YouTube",
+      "paragraphs": {
+        "from": 10,
+        "to": 10
+      },
+      "purpose": "Send viewers to the full explainer.",
+      "setting": "End card",
+      "visual": "Channel name and 'Full story on YouTube' on the paper ground.",
+      "layout": "Portrait: centred in the safe zone.",
+      "camera": "static",
+      "beats": [
+        {
+          "at": "p10",
+          "action": "End card."
+        }
+      ],
+      "on_screen_text": [
+        {
+          "text": "Full story on YouTube",
+          "claims": [],
+          "role": "cta"
+        }
+      ],
+      "source_cards": [],
+      "characters": [],
+      "assets": [
+        {
+          "id": "end_card",
+          "kind": "component",
+          "status": "to_build",
+          "describes": "Channel end card."
+        }
+      ],
+      "transition_in": "cut",
+      "hold_after": 1.5,
+      "illustration": false
+    }
+  ]
+}

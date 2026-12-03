@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "storyboard/<format>.json",
+  "type": "object",
+  "required": ["episode", "format", "script_version", "scenes"],
+  "additionalProperties": false,
+  "properties": {
+    "_about": {"type": "string"},
+    "episode": {"type": "string", "pattern": "^[0-9]{3}-[a-z0-9-]+$"},
+    "format": {"enum": ["youtube", "reel", "short"]},
+    "script_version": {"type": "string", "pattern": "^v[1-9][0-9]*$"},
+    "notes": {"type": "string"},
+    "scenes": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "paragraphs", "purpose", "setting", "visual", "layout", "camera",
+                     "beats", "on_screen_text", "source_cards", "characters", "assets", "transition_in",
+                     "hold_after", "illustration"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"type": "string", "pattern": "^s[0-9]{2}_[a-z0-9_]+$"},
+          "title": {"type": "string", "minLength": 2},
+          "paragraphs": {
+            "type": "object", "required": ["from", "to"], "additionalProperties": false,
+            "properties": {"from": {"type": "integer", "minimum": 1}, "to": {"type": "integer", "minimum": 1}}
+          },
+          "purpose": {"type": "string", "minLength": 10},
+          "setting": {"type": "string", "minLength": 3},
+          "visual": {"type": "string", "minLength": 20},
+          "layout": {"type": "string", "minLength": 10},
+          "camera": {"type": "string", "minLength": 3},
+          "beats": {
+            "type": "array", "minItems": 1,
+            "items": {
+              "type": "object", "required": ["at", "action"], "additionalProperties": false,
+              "properties": {
+                "at": {"type": "string", "pattern": "^(start|end|p[0-9]+|cue:[a-z][a-z0-9_]*)$"},
+                "action": {"type": "string", "minLength": 5}
+              }
+            }
+          },
+          "on_screen_text": {
+            "type": "array",
+            "items": {
+              "type": "object", "required": ["text", "claims"], "additionalProperties": false,
+              "properties": {
+                "text": {"type": "string", "minLength": 1},
+                "claims": {"type": "array", "items": {"type": "string", "pattern": "^C[0-9]+$"}},
+                "role": {"enum": ["title", "label", "figure", "quote", "date", "caption", "cta"]},
+                "hypothetical": {"type": "boolean"}
+              }
+            }
+          },
+          "source_cards": {
+            "type": "array",
+            "items": {
+              "type": "object", "required": ["text", "claims"], "additionalProperties": false,
+              "properties": {
+                "text": {"type": "string", "pattern": "^Source: .{3,}"},
+                "claims": {"type": "array", "minItems": 1, "items": {"type": "string", "pattern": "^C[0-9]+$"}}
+              }
+            }
+          },
+          "characters": {
+            "type": "array",
+            "items": {
+              "type": "object", "required": ["who", "depiction"], "additionalProperties": false,
+              "properties": {
+                "who": {"type": "string", "minLength": 2},
+                "real_person": {"type": "boolean"},
+                "depiction": {"enum": ["neutral_figure", "silhouette", "name_card", "crowd"]}
+              }
+            }
+          },
+          "assets": {
+            "type": "array",
+            "items": {
+              "type": "object", "required": ["id", "kind", "status"], "additionalProperties": false,
+              "properties": {
+                "id": {"type": "string", "pattern": "^[a-z][a-z0-9_]*$"},
+                "kind": {"enum": ["component", "svg", "map_data", "font", "image", "sfx", "music"]},
+                "status": {"enum": ["exists", "to_build"]},
+                "component": {"type": "string"},
+                "path": {"type": "string"},
+                "describes": {"type": "string"},
+                "real_place": {"type": "boolean"},
+                "references": {"type": "array", "items": {"type": "string", "pattern": "^S[0-9]+$"}},
+                "generic_reason": {"type": "string", "minLength": 10},
+                "licence": {"type": "string"}
+              }
+            }
+          },
+          "transition_in": {"enum": ["cut", "fade", "match_cut", "wipe", "push"]},
+          "hold_after": {"type": "number", "minimum": 0, "maximum": 6},
+          "illustration": {"type": "boolean"},
+          "repeat_reason": {"type": "string"},
+          "sfx": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    }
+  }
+}
