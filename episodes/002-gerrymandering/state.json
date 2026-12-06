@@ -1,0 +1,129 @@
+{
+  "schema": 1,
+  "episode": "002-gerrymandering",
+  "stages": {
+    "topic": {
+      "status": "done",
+      "key": "99d7611e18e715e73f0e445fb81e4869f9770429bab8c5e5c9def03832306574",
+      "inputs": {},
+      "configs": {},
+      "tools": {},
+      "outputs": {
+        "topic.md": "e20de3bba92fdfc69806297acc55c79676164e9d3d1b20a8a9f1df1d5a37741e"
+      },
+      "started": "2026-12-06T10:12:37+00:00",
+      "finished": "2026-12-06T10:12:37+00:00",
+      "error": null,
+      "attempts": 1,
+      "failures": 0,
+      "provider": null,
+      "cost": null
+    },
+    "research": {
+      "status": "done",
+      "key": "c82a2995eb1746c26a512ebf0078bb729e09fc0020ac0e8a2ab506dec790e346",
+      "inputs": {
+        "topic.md": "e20de3bba92fdfc69806297acc55c79676164e9d3d1b20a8a9f1df1d5a37741e"
+      },
+      "configs": {},
+      "tools": {},
+      "outputs": {
+        "research": "62309339392067b9529c4c403ad4cacc61478cadb10b634518db2bc111df72dd"
+      },
+      "started": "2026-12-06T10:26:04+00:00",
+      "finished": "2026-12-06T10:26:04+00:00",
+      "error": null,
+      "attempts": 1,
+      "failures": 0,
+      "provider": null,
+      "cost": null
+    },
+    "script:youtube": {
+      "status": "done",
+      "key": "887a190e6e42726f49e825cf87596bf36da31e249058b10a13f708dbd7aabc9f",
+      "inputs": {
+        "research": "62309339392067b9529c4c403ad4cacc61478cadb10b634518db2bc111df72dd"
+      },
+      "configs": {},
+      "tools": {},
+      "outputs": {
+        "script/youtube": "af2d290f7a6321fa63c20e4d132925ce0204947923654e788a52c64d66bb5b24"
+      },
+      "started": "2026-12-06T10:26:55+00:00",
+      "finished": "2026-12-06T10:26:55+00:00",
+      "error": null,
+      "attempts": 1,
+      "failures": 0,
+      "provider": null,
+      "cost": null
+    }
+  },
+  "approvals": {
+    "topic": {
+      "subject": {
+        "topic.md": "e20de3bba92fdfc69806297acc55c79676164e9d3d1b20a8a9f1df1d5a37741e"
+      },
+      "files": {
+        "topic.md": "e20de3bba92fdfc69806297acc55c79676164e9d3d1b20a8a9f1df1d5a37741e"
+      },
+      "at": "2026-12-06T10:21:14+00:00",
+      "by": "creator",
+      "note": "Creator: \"Build the script with facts\" after reading the topic and fact check (Claude Code session, 6 Dec 2026)"
+    }
+  },
+  "history": [
+    {
+      "at": "2026-12-06T10:11:53+00:00",
+      "event": "created",
+      "stage": "-",
+      "title": "Gerrymandering: How Election Boundaries Can Decide Who Wins",
+      "formats": [
+        "youtube",
+        "reel"
+      ]
+    },
+    {
+      "at": "2026-12-06T10:12:37+00:00",
+      "event": "started",
+      "stage": "topic",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-06T10:12:37+00:00",
+      "event": "done",
+      "stage": "topic",
+      "cost": null
+    },
+    {
+      "at": "2026-12-06T10:21:14+00:00",
+      "event": "approved",
+      "stage": "topic",
+      "by": "creator",
+      "note": "Creator: \"Build the script with facts\" after reading the topic and fact check (Claude Code session, 6 Dec 2026)"
+    },
+    {
+      "at": "2026-12-06T10:26:04+00:00",
+      "event": "started",
+      "stage": "research",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-06T10:26:04+00:00",
+      "event": "done",
+      "stage": "research",
+      "cost": null
+    },
+    {
+      "at": "2026-12-06T10:26:55+00:00",
+      "event": "started",
+      "stage": "script:youtube",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-06T10:26:55+00:00",
+      "event": "done",
+      "stage": "script:youtube",
+      "cost": null
+    }
+  ]
+}
