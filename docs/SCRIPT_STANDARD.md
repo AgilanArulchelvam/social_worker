@@ -20,6 +20,9 @@ Every script explains; it doesn't just narrate. Write for a viewer who has never
 topic (the creator, 3 Dec 2026):
 - Open on the news or a puzzle, then explain: what it is, why it happened, what the problem is,
   what is being done about it, what happens next, and the open question.
+- **Only the simplest words, easy to say and easy to understand** (the creator, 6 Dec 2026), in
+  the narration and on screen: "Yellow party", not "ochre"; "areas of unequal size", not
+  "malapportionment". A technical term appears only when the viewer needs it, explained at once.
 - Short sentences and everyday words. Explain every term the first time it comes up ("a census,
   the count of everyone in the country"); prefer plain words to legal ones ("agree" for "ratify").
 - One idea per scene. A comparison from daily life helps, marked `[hypothetical]`.
