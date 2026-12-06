@@ -69,6 +69,42 @@
       "at": "2026-12-06T10:21:14+00:00",
       "by": "creator",
       "note": "Creator: \"Build the script with facts\" after reading the topic and fact check (Claude Code session, 6 Dec 2026)"
+    },
+    "script:youtube": {
+      "subject": {
+        "research": "62309339392067b9529c4c403ad4cacc61478cadb10b634518db2bc111df72dd",
+        "script/youtube": "af2d290f7a6321fa63c20e4d132925ce0204947923654e788a52c64d66bb5b24"
+      },
+      "files": {
+        "research/archive/cooper.txt": "cebfeb1635fce7cea243659230133511f5c81d0ce44a546b631aed2ed98abde1",
+        "research/archive/covington_order.txt": "39047b790472e252560aa228e4a8c111f69d6b9da2ae4e90d4d6b8de8cd4c4c0",
+        "research/archive/dh_multi.txt": "d5809cdae044a3da20c79b7bf4ef030bc085854937f1b59956abb2fd8468799d",
+        "research/archive/elb_cov.txt": "c87e2e31c1efa496e3c8d38286732dc0c7be33635698b6d395e2a9ee02b4c525",
+        "research/archive/history.txt": "8a97a491aa7627ab28941734700d08e81670693ef024c921cdee65df34852b5b",
+        "research/archive/ht_ls.txt": "275fff2b5f777e4af30360fb20ce5ab4da8d1fc8223787e97191c62bb01e9527",
+        "research/archive/ht_rs.txt": "902225cf02dd136cbb27b3cbbe44f07dc62d88259877db9c822352f97b6eabb5",
+        "research/archive/khoo.txt": "9d913f016d377871e619df5969c9c46ba26e0c2fef94bf80a5e838c683bd903c",
+        "research/archive/lawstreet.txt": "06d9172fffdeaa2994fe85fa0d44a2c659a5744f6ddc828341c8bb03dcd99f35",
+        "research/archive/loc2017.txt": "df59dde44664a3d686d59b54dbb024fa2270c0d9d5ede495bc8fd1cacc4b7977",
+        "research/archive/loc2024.txt": "28574f723ca678dd704caf15355fb0b2af00959ba1cd93c3433d1e8f8fbd65e2",
+        "research/archive/loyar.txt": "abe6af43e94ce4bc1fa13f74b3a318cca3a89a0fd809e5a7572df70cf2782486",
+        "research/archive/nm_siddu.txt": "4518a0cac5a5085b14b0d5dab0aae41d82b4ea8508275c7bec0609f820120be1",
+        "research/archive/prs132.txt": "a0cd01bc59dc7b8a372de3ff1138670953ab1d868051a263303bf1212b4ba000",
+        "research/archive/scotus_cov.txt": "d6d700474207ad865c5b13939f78c8fda9085044174db3e5665710c54855b3f9",
+        "research/archive/scroll_ka.txt": "717aa20efd90d67ea3f98dc17d1d4367eb830ba037555d77408c3defd59707fc",
+        "research/archive/th_ls.txt": "9407c85eac9e86419b3107ae47888301857c6605a759837360cdff83545b634e",
+        "research/archive/th_rs.txt": "a944735ca3eb7eb3910ec15d2ca3776e7aa99ec96e3a820271bbb6e6a4960b6b",
+        "research/archive/wiki_dc.txt": "8847c29ffcdf43d4fc8b6ebf195b90cd768a4ce1683368a63f485996577865a8",
+        "research/archive/wiki_gerry.txt": "fa287a85dcf5e837cad6a03b8138d1a3f11404868ec648896466ddee56fead05",
+        "research/archive/wiki_my2013.txt": "904ed4ae7e9fa83661e2743bf78ad5cb2f89ffb097f157305183a9083c9f2bb0",
+        "research/claims.json": "b8c22dac5ce00e59f761db004093f2c017c2d9b9338fc173a9891930948bdf1e",
+        "research/research.md": "676dac2e8b61728803e5245c1ea4b2222b16b3925102a6e669c2ee37779b7d59",
+        "research/sources.json": "acacb41a311c8bd33b57737766e8cd17648ce4decd4ecf28cd9c9b246195d392",
+        "script/youtube/v1.md": "497264a4e8f7b02643c392521b8e1bd85000b1430dbdde111e0233cdd060a839"
+      },
+      "at": "2026-12-06T10:49:23+00:00",
+      "by": "creator",
+      "note": "Creator: \"Approved\" in reply to the request to approve YouTube script v1 as is, with the optional lines kept (Claude Code session, 6 Dec 2026)"
     }
   },
   "history": [
@@ -124,6 +160,13 @@
       "event": "done",
       "stage": "script:youtube",
       "cost": null
+    },
+    {
+      "at": "2026-12-06T10:49:23+00:00",
+      "event": "approved",
+      "stage": "script:youtube",
+      "by": "creator",
+      "note": "Creator: \"Approved\" in reply to the request to approve YouTube script v1 as is, with the optional lines kept (Claude Code session, 6 Dec 2026)"
     }
   ]
 }
