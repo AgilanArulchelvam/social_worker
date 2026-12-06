@@ -56,6 +56,29 @@
       "failures": 0,
       "provider": null,
       "cost": null
+    },
+    "storyboard:youtube": {
+      "status": "done",
+      "key": "ba27cb3fa4c0e755d4f87b9f985a3eb9760b777e1aedcaf2642036e4f5c3214f",
+      "inputs": {
+        "script/youtube": "af2d290f7a6321fa63c20e4d132925ce0204947923654e788a52c64d66bb5b24",
+        "research": "62309339392067b9529c4c403ad4cacc61478cadb10b634518db2bc111df72dd"
+      },
+      "configs": {
+        "visual_style": "638db72737672a9d39ee14f89a039710e02af2bdfec29bfa562bbd4a348d74d9",
+        "platforms": "33c2cd8ed561e0351955633c465013de4e76cd6c61c7ccf88ebe7e5188d826d1"
+      },
+      "tools": {},
+      "outputs": {
+        "storyboard/youtube.json": "eb181d952fe1abc8ba5f53421cb93c329a435b9d628ecbec293f5bd08e42109d"
+      },
+      "started": "2026-12-06T10:51:45+00:00",
+      "finished": "2026-12-06T10:51:45+00:00",
+      "error": null,
+      "attempts": 1,
+      "failures": 0,
+      "provider": null,
+      "cost": null
     }
   },
   "approvals": {
@@ -105,6 +128,17 @@
       "at": "2026-12-06T10:49:23+00:00",
       "by": "creator",
       "note": "Creator: \"Approved\" in reply to the request to approve YouTube script v1 as is, with the optional lines kept (Claude Code session, 6 Dec 2026)"
+    },
+    "storyboard:youtube": {
+      "subject": {
+        "storyboard/youtube.json": "eb181d952fe1abc8ba5f53421cb93c329a435b9d628ecbec293f5bd08e42109d"
+      },
+      "files": {
+        "storyboard/youtube.json": "eb181d952fe1abc8ba5f53421cb93c329a435b9d628ecbec293f5bd08e42109d"
+      },
+      "at": "2026-12-06T11:33:05+00:00",
+      "by": "creator",
+      "note": "Creator: \"Approved\" in reply to the request to approve the YouTube storyboard (Madhya Pradesh outline for the example; 1812 public-domain cartoon) (Claude Code session, 6 Dec 2026)"
     }
   },
   "history": [
@@ -167,6 +201,25 @@
       "stage": "script:youtube",
       "by": "creator",
       "note": "Creator: \"Approved\" in reply to the request to approve YouTube script v1 as is, with the optional lines kept (Claude Code session, 6 Dec 2026)"
+    },
+    {
+      "at": "2026-12-06T10:51:45+00:00",
+      "event": "started",
+      "stage": "storyboard:youtube",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-06T10:51:45+00:00",
+      "event": "done",
+      "stage": "storyboard:youtube",
+      "cost": null
+    },
+    {
+      "at": "2026-12-06T11:33:05+00:00",
+      "event": "approved",
+      "stage": "storyboard:youtube",
+      "by": "creator",
+      "note": "Creator: \"Approved\" in reply to the request to approve the YouTube storyboard (Madhya Pradesh outline for the example; 1812 public-domain cartoon) (Claude Code session, 6 Dec 2026)"
     }
   ]
 }
