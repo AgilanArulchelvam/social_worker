@@ -1,0 +1,19 @@
+{
+  "_about": "What was posted, where and when. Written by hand until `sw publish` exists (WP9).",
+  "format": "reel (posted as a YouTube Short)",
+  "platform": "youtube",
+  "channel_id": "UCbU4w4gtrXClFg8IoYhGoKA",
+  "handle": "@thesocial_worker01",
+  "video_id": "LF0RcMvQYiw",
+  "url": "https://www.youtube.com/shorts/LF0RcMvQYiw",
+  "privacy": "public",
+  "uploaded_at": "2026-12-06T10:10:26Z",
+  "title": "India’s Delimitation Explained: Why Is the North–South Debate Heating Up? #Shorts",
+  "video_file": "output/renders/001-delimitation-india/reel.mp4",
+  "video_sha256": "b234d230d4383a0925228327041b0d7be9e790e359655bf5031b2bf8abfdc027",
+  "same_file_as": "publish/reel.json (Instagram)",
+  "subtitles": "none",
+  "links_to": "https://www.youtube.com/watch?v=jW_VjcwFd7U",
+  "requested_by": "creator: \"Post the reel as shorts in youtube\" (Claude Code session, 6 Dec 2026)",
+  "via": "Composio YOUTUBE_MULTIPART_UPLOAD_VIDEO"
+}
