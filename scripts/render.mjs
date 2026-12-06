@@ -19,8 +19,8 @@ const args = process.argv.slice(4);
 const opt = (f) => (args.includes(f) ? args[args.indexOf(f) + 1] : null);
 const EP = path.resolve(ROOT, epArg || '');
 const FORMATS = { youtube: ['landscape', 1920, 1080], reel: ['portrait', 1080, 1920], short: ['portrait', 1080, 1920] };
-// a variant ("reel-r5") renders like its base format ("reel")
-const baseFmt = /^(reel|short)-[a-z0-9]{1,12}$/.test(fmt || '') ? fmt.split('-')[0] : fmt;
+// a variant ("reel-r5", "youtube-look") renders like its base format
+const baseFmt = /^(youtube|reel|short)-[a-z0-9]{1,12}$/.test(fmt || '') ? fmt.split('-')[0] : fmt;
 if (!fs.existsSync(EP) || !FORMATS[baseFmt]) {
   console.error('usage: node scripts/render.mjs <episode-dir> <youtube|reel|short> [--stills t,...] [--draft]');
   process.exit(2);
@@ -125,6 +125,15 @@ if (!(args.includes('--audio-only') && fs.existsSync(picture))) {   // --audio-o
   run('npx', ['--no-install', 'hyperframes', 'render', 'visuals', '-o', picture, '-q', args.includes('--draft') ? 'draft' : 'delivery', '--strict', '--quiet']);
 }
 const renderS = (Date.now() - t0) / 1000;
+
+// a look sample (no takes in its timing): the picture alone is the result
+if (!timing.takes || !timing.takes.length) {
+  const final = path.join(OUT, `${fmt}.mp4`);
+  run('ffmpeg', ['-loglevel', 'error', '-y', '-i', picture, '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo', '-map', '0:v', '-map', '1:a',
+    '-c:v', 'copy', '-c:a', 'aac', '-t', String(duration), final]);
+  console.log(JSON.stringify({ ok: true, video: path.relative(ROOT, final), duration, render_seconds: renderS, silent: true }));
+  process.exit(0);
+}
 
 // narration: the takes end to end, padded to the video's length, loudness-normalised in two passes
 const takes = timing.takes.map((t) => path.join(EP, 'audio', fmt, 'takes', t.file));

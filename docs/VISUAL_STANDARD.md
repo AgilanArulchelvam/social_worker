@@ -55,6 +55,23 @@ the approved architecture (§5, §7, §8, §9, §10), and each one is required b
 9. **Licences.** An existing image, sound effect or music file has its licence recorded.
 10. **Warning:** a scene with no assets.
 
+## Production standard: hybrid documentary (6 Dec 2026)
+The creator approved this look from the episode 002 look samples (`storyboard/youtube-look.json`,
+`scenes/youtube-look.js`) and made it the standard for the whole channel:
+- **Palette:** Midnight `#101E27`, Paper `#E8DFCC`, Terracotta `#C85C43`, Ochre `#D1A957`. Ochre
+  text on paper uses the darker `#7E611A` (contrast AA). Until the tokens in
+  `config/visual_style.json` move to this palette, a scene defines it locally.
+- **Dark and light alternate:** cinematic Midnight scenes for hooks and revelations; editorial
+  Paper scenes for explanations and history.
+- **2D and 2.5D:** maps and diagrams on tilted planes, extruded bars, depth for emphasis.
+- **Animate the transformation, not the result:** lines draw themselves, are erased and redrawn;
+  numbers count; labels appear only when they are relevant.
+- **Never a still frame:** a slow camera move or a parallax field is always running; movement
+  explains something or directs attention.
+- **Each section its own composition:** no repeated slide layout across a video.
+- **Kinetic type** for headlines; serif display headings.
+- **Sound:** effects that reinforce key movements, from licensed sources only (D5).
+
 ## Limits
 - Visual quality, red-focus count, text size and safe zones are checked on rendered frames (WP7,
   WP8), not here.

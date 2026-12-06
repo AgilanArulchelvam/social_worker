@@ -24,6 +24,10 @@ topic (the creator, 3 Dec 2026):
   the count of everyone in the country"); prefer plain words to legal ones ("agree" for "ratify").
 - One idea per scene. A comparison from daily life helps, marked `[hypothetical]`.
 - Simple never means loose: every fact keeps its claim tag and its caveats.
+- **Don't tell viewers what to think** (the creator, 6 Dec 2026): show how something works, present
+  the evidence, explain the competing arguments, and let viewers think for themselves. Where two
+  readings of the same numbers are both true (a bigger gap in seats, an unchanged ratio), say both
+  and say why they differ.
 This is reviewed by the creator at gate G2; the check can't judge it.
 
 ## Layout
