@@ -112,4 +112,43 @@
       },
     };
   };
+
+  // SW.components.placeMap: one real place outside India (visuals/data/places.js, from Natural Earth,
+  // built by scripts/mapdata.py), fitted into w x h with its neighbours in paper shade for context.
+  // Only the outline is real; scenes never draw invented districts on it (VISUAL_STANDARD.md).
+  SW.components.placeMap = function (parent, opts) {
+    const D = SW.data && SW.data.places;
+    if (!D) throw new Error('placeMap needs visuals/data/places.js loaded first');
+    const { name, x = 0, y = 0, w, h, id = 'place', water = true } = opts || {};
+    const P = D.places[name];
+    if (!P) throw new Error(`placeMap: no place called "${name}" in data/places.js`);
+    const T = SW.tokens.colours;
+    const svg = parent.ownerSVGElement || parent;
+    const [bw, bh] = P.box;
+    const scale = Math.min(w / bw, h / bh);
+    const ox = x + (w - bw * scale) / 2, oy = y + (h - bh * scale) / 2;
+    const clipId = `${id}-frame`;
+    const cp = SW.el('clipPath', { id: clipId }, SW.defs(svg));
+    SW.el('rect', { x, y, width: w, height: h }, cp);
+    const outer = SW.el('g', { class: 'sw-place', 'clip-path': `url(#${clipId})` }, parent);
+    const g = SW.el('g', { transform: `translate(${ox.toFixed(1)} ${oy.toFixed(1)}) scale(${scale.toFixed(4)})` }, outer);
+    if (water) {
+      SW.hatch(svg, `${id}-water`, T.teal, 10, 0, 1.1);
+      SW.el('rect', { x: -bw, y: -bh, width: bw * 3, height: bh * 3, fill: T.teal, opacity: 0.1 }, g);
+      SW.el('rect', { x: -bw, y: -bh, width: bw * 3, height: bh * 3, fill: `url(#${id}-water)`, opacity: 0.16 }, g);
+    }
+    const hair = 1.4 / scale;
+    for (const d of Object.values(P.neighbours)) {
+      SW.el('path', { d, fill: T.paper_shade, stroke: T.slate, 'stroke-width': hair, 'stroke-linejoin': 'round', opacity: 0.85 }, g);
+    }
+    const outline = SW.el('path', { d: P.d, fill: T.paper, stroke: T.ink, 'stroke-width': hair * 2, 'stroke-linejoin': 'round', 'data-place': name }, g);
+    return {
+      g: outer, outline, convention: D.convention, source: D.source,
+      centroid: () => ({ x: ox + P.c[0] * scale, y: oy + P.c[1] * scale }),
+      draw(tl, at) { tl.from(outline, { drawSVG: '0%', duration: SW.tokens.motion.transition_s, ease: 'power2.inOut' }, at); },
+      fill(tl, at, colour, dur) {
+        tl.to(outline, { attr: { fill: colour || T.teal }, duration: dur == null ? SW.tokens.motion.reveal_s : dur, ease: 'power1.inOut' }, at);
+      },
+    };
+  };
 })();

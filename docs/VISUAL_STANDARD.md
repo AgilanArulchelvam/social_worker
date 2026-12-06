@@ -70,6 +70,9 @@ the approved architecture (§5, §7, §8, §9, §10), and each one is required b
   output hashes are in `visuals/data/manifest.json`. Borders are shown as administered, every
   disputed area involving India is hatched with a dashed edge, and scenes show the map's
   `convention` line on screen (D7). The constituency mesh is illustrative and is labelled so.
+- **Places outside India:** `placeMap` uses `visuals/data/places.js` (same build, same Natural Earth
+  commit): one real place fitted to a box, neighbours in paper shade, "Borders as administered" on
+  screen. Only the outline is real; districts or constituencies are never drawn on it.
 - **No invented states** (the creator, 3 Dec 2026): every state on screen is a real one. An example
   ("imagine a state with 10 constituencies") is drawn on a real state's outline with `realState`,
   labelled as an example with imagined lines and numbers. `abstractStates` and `dividedState` are

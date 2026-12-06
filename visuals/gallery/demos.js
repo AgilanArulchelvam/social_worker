@@ -34,6 +34,16 @@
     tl.from(t, { opacity: 0, duration: 0.5 }, 0.3);
   } };
 
+  D.place_map = { dur: 3, build(tl, ctx, root) {
+    const s = safe(ctx), svg = svgLayer(root, ctx);
+    const map = C.placeMap(svg, ctx.portrait ? { name: 'Malaysia', x: s.l, y: s.t, w: s.r - s.l, h: (s.b - s.t) * 0.8, id: 'demo-place' }
+                                              : { name: 'North Carolina', x: 760, y: 120, w: 1060, h: 840, id: 'demo-place' });
+    map.draw(tl, 0.2);
+    map.fill(tl, 1.4);
+    const t = tag(root, ctx, map.convention, s.l, 'bottom');
+    tl.from(t, { opacity: 0, duration: 0.5 }, 0.3);
+  } };
+
   D.constituency_mesh = { dur: 3, build(tl, ctx, root) {
     const s = safe(ctx), svg = svgLayer(root, ctx);
     // zoom on Uttar Pradesh: place the map so the state fills the frame
