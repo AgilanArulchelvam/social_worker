@@ -49,6 +49,10 @@ const scenes = timing.scenes.map((s, i) => ({ ...s, transition: board.scenes[i].
 const id = `${epId}-${fmt}`;
 fs.mkdirSync(path.join(ROOT, 'visuals', 'episode'), { recursive: true });
 fs.copyFileSync(path.join(EP, 'scenes', `${fmt}.js`), path.join(ROOT, 'visuals', 'episode', 'scenes.js'));
+// the episode's images (scenes/assets, licences in scenes/assets/licences.json) are served from episode/assets/
+const assetsDir = path.join(EP, 'scenes', 'assets');
+fs.rmSync(path.join(ROOT, 'visuals', 'episode', 'assets'), { recursive: true, force: true });
+if (fs.existsSync(assetsDir)) fs.cpSync(assetsDir, path.join(ROOT, 'visuals', 'episode', 'assets'), { recursive: true });
 const tpl = fs.readFileSync(path.join(ROOT, 'visuals', 'render', 'template.html'), 'utf8');
 const page = tpl.replaceAll('{{ID}}', id).replaceAll('{{W}}', W).replaceAll('{{H}}', H).replaceAll('{{DUR}}', duration)
   .replaceAll('{{FORMAT}}', format).replaceAll('{{TIMING}}', JSON.stringify({ duration, paragraphs: timing.paragraphs, scenes }));

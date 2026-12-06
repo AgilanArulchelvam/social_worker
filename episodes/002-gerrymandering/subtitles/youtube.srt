@@ -1,0 +1,949 @@
+1
+00:00:00,000 --> 00:00:03,319
+Imagine two political parties
+contesting an election.
+
+2
+00:00:03,506 --> 00:00:07,023
+Party A receives 55% of all votes.
+
+3
+00:00:07,098 --> 00:00:10,019
+Party B receives only 45%.
+
+4
+00:00:10,186 --> 00:00:10,725
+Naturally,
+
+5
+00:00:10,725 --> 00:00:15,172
+you would expect Party A to win more
+constituencies and form the government.
+
+6
+00:00:15,288 --> 00:00:17,758
+But what if I told you that Party B
+could actually win more constituencies,
+
+7
+00:00:17,758 --> 00:00:22,151
+despite receiving fewer votes?
+
+8
+00:00:22,311 --> 00:00:23,557
+How is that possible?
+
+9
+00:00:23,655 --> 00:00:25,464
+Did people change their votes?
+
+10
+00:00:25,480 --> 00:00:27,178
+Were the votes counted differently?
+
+11
+00:00:27,312 --> 00:00:27,921
+No.
+
+12
+00:00:28,069 --> 00:00:29,704
+Something else changed.
+
+13
+00:00:29,846 --> 00:00:32,623
+The boundaries of the constituencies.
+
+14
+00:00:32,955 --> 00:00:36,179
+By changing how voters are
+grouped into electoral districts,
+
+15
+00:00:36,179 --> 00:00:39,306
+it is possible to influence
+who wins an election.
+
+16
+00:00:39,527 --> 00:00:41,287
+This practice has a name.
+
+17
+00:00:41,398 --> 00:00:42,557
+Gerrymandering.
+
+18
+00:00:42,730 --> 00:00:45,280
+And it raises a very important question.
+
+19
+00:00:45,518 --> 00:00:47,895
+Are politicians competing to win voters,
+
+20
+00:00:47,895 --> 00:00:52,094
+or are they changing the electoral
+map to decide which voters matter?
+
+21
+00:00:52,397 --> 00:00:55,210
+First, let's understand
+how elections work.
+
+22
+00:00:55,424 --> 00:00:57,924
+Imagine a state with 100 voters.
+
+23
+00:00:58,045 --> 00:01:02,453
+These voters are divided into five
+constituencies of 20 voters each.
+
+24
+00:01:02,568 --> 00:01:05,306
+Each constituency elects
+one representative.
+
+25
+00:01:05,602 --> 00:01:10,743
+Normally, electoral boundaries are
+drawn using factors such as population,
+
+26
+00:01:10,743 --> 00:01:13,292
+geography, administrative
+boundaries and accessibility.
+
+27
+00:01:13,455 --> 00:01:18,588
+But imagine a political
+party gets an opportunity
+
+28
+00:01:18,588 --> 00:01:21,948
+to influence how those
+boundaries are drawn.
+
+29
+00:01:21,948 --> 00:01:26,486
+Instead of grouping people
+geographically and fairly,
+
+30
+00:01:26,486 --> 00:01:32,684
+the boundaries are deliberately designed
+to benefit a particular political party.
+
+31
+00:01:32,958 --> 00:01:34,729
+Let's go back to our election.
+
+32
+00:01:34,729 --> 00:01:36,028
+Party A has 55 voters.
+
+33
+00:01:36,028 --> 00:01:37,263
+Party B has 45.
+
+34
+00:01:37,283 --> 00:01:38,582
+Now draw two constituencies
+that hold only Party A voters.
+
+35
+00:01:38,582 --> 00:01:40,323
+Twenty to zero.
+
+36
+00:01:40,323 --> 00:01:43,455
+Twenty to zero.
+
+37
+00:01:43,455 --> 00:01:47,237
+That uses up 40 of Party A's voters.
+
+38
+00:01:47,237 --> 00:01:48,200
+The remaining 15 are spread across
+the other three constituencies: 5 in each,
+
+39
+00:01:48,200 --> 00:01:50,383
+against 15 for Party B.
+
+40
+00:01:50,521 --> 00:01:55,561
+So Party A wins two seats by huge
+margins, and loses the other three.
+
+41
+00:01:55,732 --> 00:02:00,799
+Party B wins three seats out of five,
+with only 45% of the votes.
+
+42
+00:02:00,932 --> 00:02:04,120
+The total number of votes has not changed.
+
+43
+00:02:04,171 --> 00:02:06,359
+But the number of seats has.
+
+44
+00:02:06,509 --> 00:02:09,306
+That's the basic idea
+behind gerrymandering.
+
+45
+00:02:09,306 --> 00:02:12,513
+There are two major techniques
+used in gerrymandering.
+
+46
+00:02:12,643 --> 00:02:14,667
+The first is called packing.
+
+47
+00:02:14,827 --> 00:02:18,600
+Imagine an area where a political
+party has many supporters.
+
+48
+00:02:18,600 --> 00:02:21,879
+Instead of spreading these voters
+across several constituencies,
+
+49
+00:02:21,879 --> 00:02:26,798
+the boundaries are drawn to put most of
+them into just one or two constituencies.
+
+50
+00:02:26,867 --> 00:02:31,262
+Let's say the opposition has
+40 supporters in a group of 100 voters.
+
+51
+00:02:31,289 --> 00:02:34,857
+All 40 are concentrated
+into two constituencies.
+
+52
+00:02:34,857 --> 00:02:38,260
+They might win those two seats
+with overwhelming majorities.
+
+53
+00:02:38,261 --> 00:02:40,457
+But their votes are now concentrated.
+
+54
+00:02:40,457 --> 00:02:43,864
+They have very little influence
+in the remaining constituencies.
+
+55
+00:02:43,891 --> 00:02:45,634
+This is called packing.
+
+56
+00:02:45,861 --> 00:02:48,349
+The second technique is called cracking.
+
+57
+00:02:48,507 --> 00:02:53,299
+Here, instead of concentrating opposition
+voters, their communities are divided.
+
+58
+00:02:53,348 --> 00:02:56,213
+Imagine those same
+40 opposition supporters.
+
+59
+00:02:56,232 --> 00:02:57,800
+Rather than keeping them together,
+
+60
+00:02:57,800 --> 00:03:01,913
+the boundaries are drawn to spread
+them across all five constituencies.
+
+61
+00:03:01,913 --> 00:03:03,289
+Eight in each.
+
+62
+00:03:03,313 --> 00:03:06,819
+Eight out of 20 is a minority
+in every constituency.
+
+63
+00:03:06,819 --> 00:03:09,164
+So they cannot win even one seat.
+
+64
+00:03:09,227 --> 00:03:10,431
+That's cracking.
+
+65
+00:03:10,697 --> 00:03:12,094
+Now think about this.
+
+66
+00:03:12,094 --> 00:03:15,249
+In packing, you concentrate
+your opponent's voters.
+
+67
+00:03:15,249 --> 00:03:18,249
+In cracking, you divide
+your opponent's voters.
+
+68
+00:03:18,322 --> 00:03:21,820
+Both techniques can reduce the number
+of seats your opponent wins.
+
+69
+00:03:21,820 --> 00:03:23,520
+And here's the interesting part.
+
+70
+00:03:23,520 --> 00:03:26,857
+You don't necessarily need
+to change a single vote.
+
+71
+00:03:26,857 --> 00:03:29,996
+You only need to change which
+voters are grouped together.
+
+72
+00:03:30,187 --> 00:03:31,133
+Interestingly,
+
+73
+00:03:31,133 --> 00:03:36,294
+the word gerrymandering originated in the
+United States more than 200 years ago.
+
+74
+00:03:36,320 --> 00:03:36,807
+In 1812,
+
+75
+00:03:36,807 --> 00:03:39,608
+Massachusetts Governor
+Elbridge Gerry signed a
+
+76
+00:03:39,608 --> 00:03:42,227
+law redrawing the state's
+senate districts,
+
+77
+00:03:42,227 --> 00:03:45,195
+a plan designed to keep
+his party in power.
+
+78
+00:03:45,288 --> 00:03:48,338
+One of the resulting districts had such
+an unusual shape that a newspaper cartoon
+
+79
+00:03:48,338 --> 00:03:53,872
+in the Boston Gazette turned it into
+a monster that looked like a salamander.
+
+80
+00:03:53,935 --> 00:03:57,094
+The combination of Gerry's
+surname and the word
+
+81
+00:03:57,094 --> 00:03:59,424
+salamander gave birth
+to the term "Gerry-mander",
+
+82
+00:03:59,424 --> 00:04:01,950
+which eventually became "gerrymandering".
+
+83
+00:04:02,163 --> 00:04:05,083
+And this wasn't just
+an unusual drawing on a map.
+
+84
+00:04:05,100 --> 00:04:06,645
+According to History.com,
+
+85
+00:04:06,645 --> 00:04:10,918
+Gerry's party won
+29 of the 40 state Senate
+
+86
+00:04:10,918 --> 00:04:12,828
+seats with roughly 49 percent of the vote.
+
+87
+00:04:12,832 --> 00:04:15,073
+The redrawn boundaries
+helped Gerry's party
+
+88
+00:04:15,073 --> 00:04:17,053
+keep control of the state legislature,
+
+89
+00:04:17,053 --> 00:04:20,843
+even though Gerry himself lost
+the governor's race that same year.
+
+90
+00:04:21,015 --> 00:04:25,822
+That's how a political strategy became
+a permanent part of electoral vocabulary.
+
+91
+00:04:25,822 --> 00:04:28,835
+And this is not just something
+that happened in history.
+
+92
+00:04:28,986 --> 00:04:31,196
+Let's look at some real-world examples.
+
+93
+00:04:31,427 --> 00:04:33,341
+First, the United States.
+
+94
+00:04:33,374 --> 00:04:36,261
+One well-known example
+comes from North Carolina.
+
+95
+00:04:36,340 --> 00:04:36,853
+In 2011,
+
+96
+00:04:36,853 --> 00:04:40,700
+the state's legislature redrew
+electoral districts following
+
+97
+00:04:40,700 --> 00:04:43,486
+population changes in the 2010 census.
+
+98
+00:04:43,516 --> 00:04:47,394
+Some of the newly drawn districts were
+challenged in court because voters
+
+99
+00:04:47,394 --> 00:04:51,676
+argued that race had been used improperly
+to decide where voters belonged.
+
+100
+00:04:51,729 --> 00:04:56,441
+In 2017, the US Supreme Court dealt with
+these disputes in two cases: Cooper v.
+
+101
+00:04:56,441 --> 00:04:59,618
+Harris, about two congressional
+districts, and North Carolina v.
+
+102
+00:04:59,618 --> 00:05:04,089
+Covington, about the state's
+legislative districts.
+
+103
+00:05:04,120 --> 00:05:04,599
+In both,
+
+104
+00:05:04,599 --> 00:05:06,576
+the Court upheld rulings that the
+
+105
+00:05:06,576 --> 00:05:10,701
+challenged districts were
+unconstitutional racial gerrymanders.
+
+106
+00:05:10,824 --> 00:05:15,005
+This shows how electoral boundaries can
+become a serious constitutional issue,
+
+107
+00:05:15,005 --> 00:05:19,653
+particularly when race is used
+improperly to decide where voters belong.
+
+108
+00:05:19,934 --> 00:05:21,575
+Second, Malaysia.
+
+109
+00:05:21,783 --> 00:05:26,185
+In the 2013 general election,
+the governing coalition, Barisan Nasional,
+
+110
+00:05:26,185 --> 00:05:30,247
+won 133 of 222 seats in Parliament.
+
+111
+00:05:30,247 --> 00:05:35,474
+That's about 60% of the seats,
+with only about 47% of the popular vote.
+
+112
+00:05:35,509 --> 00:05:40,357
+The opposition won about
+51% of the votes, but only 89 seats.
+
+113
+00:05:40,419 --> 00:05:42,905
+According to political
+scientist Kai Ostwald,
+
+114
+00:05:42,905 --> 00:05:46,871
+Malaysia has among the highest levels
+of malapportionment in the world.
+
+115
+00:05:46,871 --> 00:05:50,640
+That means constituencies with very
+different numbers of voters.
+
+116
+00:05:50,663 --> 00:05:52,086
+According to his analysis,
+
+117
+00:05:52,086 --> 00:05:55,767
+those distortions turned
+a 4% deficit in the
+
+118
+00:05:55,767 --> 00:05:58,653
+popular vote into
+a 20% advantage in seats.
+
+119
+00:05:58,682 --> 00:06:03,436
+This is an important example
+of how electoral geography and
+
+120
+00:06:03,436 --> 00:06:07,072
+unequal representation can influence
+the relationship between votes and seats.
+
+121
+00:06:07,168 --> 00:06:08,478
+Notice something here.
+
+122
+00:06:08,550 --> 00:06:11,258
+A political party does
+not always need to win the
+
+123
+00:06:11,258 --> 00:06:14,206
+majority of votes to win
+the majority of seats.
+
+124
+00:06:14,209 --> 00:06:18,096
+And electoral boundaries can be one
+factor influencing that difference.
+
+125
+00:06:18,096 --> 00:06:20,798
+Now let's bring this discussion to India.
+
+126
+00:06:20,839 --> 00:06:25,503
+Why has the word gerrymandering become
+relevant in India's delimitation debate?
+
+127
+00:06:25,620 --> 00:06:29,507
+To understand that, we need
+to understand delimitation first.
+
+128
+00:06:29,511 --> 00:06:33,855
+Delimitation is the process of redrawing
+electoral constituency boundaries,
+
+129
+00:06:33,855 --> 00:06:35,013
+based on the census,
+
+130
+00:06:35,013 --> 00:06:39,302
+to reflect population changes
+and organise political representation.
+
+131
+00:06:39,461 --> 00:06:43,678
+India's parliamentary seat
+allocation has a complicated history.
+
+132
+00:06:43,773 --> 00:06:46,768
+The 1971 population census
+became the basis for
+
+133
+00:06:46,768 --> 00:06:50,240
+the distribution of Lok
+Sabha seats among states.
+
+134
+00:06:50,257 --> 00:06:51,515
+In 1976, that allocation was frozen,
+
+135
+00:06:51,515 --> 00:06:53,471
+to encourage states
+to stabilise their population.
+
+136
+00:06:53,471 --> 00:06:56,339
+In 2001, the freeze was extended until
+the first census conducted after 2026.
+
+137
+00:06:56,386 --> 00:07:02,336
+But population has changed
+significantly since 1971.
+
+138
+00:07:02,341 --> 00:07:06,188
+And that created an important question.
+
+139
+00:07:06,273 --> 00:07:08,597
+What should happen when India
+redraws its electoral map?
+
+140
+00:07:08,718 --> 00:07:12,109
+Should states receive seats according
+to their current population?
+
+141
+00:07:12,155 --> 00:07:15,225
+Or should the country protect
+the relative representation
+
+142
+00:07:15,225 --> 00:07:21,616
+of states that successfully
+controlled their population growth?
+
+143
+00:07:21,822 --> 00:07:25,322
+This is particularly important
+for southern states such as Kerala,
+
+144
+00:07:25,322 --> 00:07:27,156
+Tamil Nadu and Karnataka.
+
+145
+00:07:27,193 --> 00:07:29,560
+These states are concerned
+about how changes in
+
+146
+00:07:29,560 --> 00:07:33,334
+parliamentary representation could
+affect their political influence.
+
+147
+00:07:33,375 --> 00:07:36,347
+In March 2025, according to the Deccan
+Herald, Karnataka's then chief minister,
+
+148
+00:07:36,347 --> 00:07:39,126
+Siddaramaiah,
+
+149
+00:07:39,126 --> 00:07:45,160
+agreed to join a coalition
+of states that Tamil Nadu
+
+150
+00:07:45,160 --> 00:07:48,246
+was forming to fight the union
+government on delimitation.
+
+151
+00:07:48,280 --> 00:07:50,561
+Now, there is an important
+recent development.
+
+152
+00:07:50,561 --> 00:07:51,325
+On 30 November 2026,
+
+153
+00:07:51,325 --> 00:07:54,348
+the government introduced a fresh
+legislative package on delimitation.
+
+154
+00:07:54,418 --> 00:07:59,857
+The Constitution (132nd Amendment)
+Bill was passed by the Lok Sabha
+
+155
+00:07:59,857 --> 00:08:02,321
+on 1 December and by the Rajya
+Sabha on 3 December.
+
+156
+00:08:02,321 --> 00:08:06,913
+The proposal provides for a 50% increase
+in the number of seats for each state,
+
+157
+00:08:06,913 --> 00:08:09,470
+while retaining
+the relative share of states
+
+158
+00:08:09,470 --> 00:08:12,087
+in Lok Sabha representation until 2051.
+
+159
+00:08:12,160 --> 00:08:18,959
+It also proposes redrawing
+constituencies within states using the
+
+160
+00:08:18,959 --> 00:08:20,486
+latest census available when
+the law comes into force.
+
+161
+00:08:20,486 --> 00:08:22,634
+If that happens immediately,
+that is the 2011 census.
+
+162
+00:08:22,666 --> 00:08:25,019
+So the debate is not simply about northern
+
+163
+00:08:25,019 --> 00:08:28,354
+states gaining seats
+and southern states losing seats.
+
+164
+00:08:28,354 --> 00:08:33,658
+The new proposal specifically
+seeks to preserve
+
+165
+00:08:33,658 --> 00:08:36,171
+the existing relative
+share between states.
+
+166
+00:08:36,171 --> 00:08:39,080
+But shares are not the whole story.
+
+167
+00:08:39,080 --> 00:08:44,989
+Karnataka's former chief minister
+Siddaramaiah, quoted by The News Minute,
+
+168
+00:08:44,989 --> 00:08:46,408
+pointed out that Karnataka
+would go from 28 seats to 42,
+
+169
+00:08:46,408 --> 00:08:48,351
+and Uttar Pradesh from 80 to 120,
+
+170
+00:08:48,351 --> 00:08:53,158
+so the gap between them
+would widen from 52 seats to 78.
+
+171
+00:08:53,410 --> 00:08:55,937
+And questions remain
+about how constituencies
+
+172
+00:08:55,937 --> 00:08:58,127
+will be drawn within individual states,
+
+173
+00:08:58,127 --> 00:09:00,092
+which population data will be used,
+
+174
+00:09:00,092 --> 00:09:03,250
+and how different communities
+will be represented.
+
+175
+00:09:03,327 --> 00:09:05,107
+This is where concerns about electoral
+
+176
+00:09:05,107 --> 00:09:08,049
+boundary manipulation
+enter the discussion.
+
+177
+00:09:08,049 --> 00:09:10,737
+But let's be very clear about one thing.
+
+178
+00:09:10,907 --> 00:09:14,275
+Delimitation and gerrymandering
+are not the same.
+
+179
+00:09:14,497 --> 00:09:17,764
+Delimitation is a necessary
+democratic process.
+
+180
+00:09:17,774 --> 00:09:20,187
+As populations grow and cities expand,
+
+181
+00:09:20,187 --> 00:09:24,892
+constituency boundaries may need to change
+to maintain reasonable representation.
+
+182
+00:09:24,937 --> 00:09:28,342
+Gerrymandering happens when
+those boundaries are deliberately
+
+183
+00:09:28,342 --> 00:09:31,576
+manipulated to create
+an unfair political advantage.
+
+184
+00:09:31,576 --> 00:09:31,749
+So,
+
+185
+00:09:31,749 --> 00:09:34,638
+just because India
+is conducting delimitation does
+
+186
+00:09:34,638 --> 00:09:37,530
+not mean India is practising
+gerrymandering.
+
+187
+00:09:37,741 --> 00:09:42,184
+The real question is how transparently
+and fairly those boundaries are drawn.
+
+188
+00:09:42,276 --> 00:09:43,042
+Are population,
+
+189
+00:09:43,042 --> 00:09:46,304
+geography and administrative
+boundaries being considered?
+
+190
+00:09:46,332 --> 00:09:48,593
+Are communities being represented fairly?
+
+191
+00:09:48,683 --> 00:09:52,127
+Can the public examine and question
+the proposed boundaries?
+
+192
+00:09:52,136 --> 00:09:56,281
+And most importantly, is the process
+independent of political pressure?
+
+193
+00:09:56,412 --> 00:09:59,830
+Because democracy is supposed
+to work in a very simple way.
+
+194
+00:09:59,952 --> 00:10:02,232
+People choose their representatives.
+
+195
+00:10:02,309 --> 00:10:04,491
+But when electoral
+boundaries are manipulated,
+
+196
+00:10:04,491 --> 00:10:08,417
+the relationship between votes
+and political power can change.
+
+197
+00:10:08,494 --> 00:10:12,290
+A line drawn on a map may look like
+a simple geographical decision.
+
+198
+00:10:12,387 --> 00:10:15,014
+But that line can influence
+who gets represented,
+
+199
+00:10:15,014 --> 00:10:19,604
+which communities have a voice,
+and ultimately who gets political power.
+
+200
+00:10:19,690 --> 00:10:23,847
+So the next time you see a new electoral
+map, don't just look at the boundaries.
+
+201
+00:10:23,890 --> 00:10:24,869
+Ask yourself.
+
+202
+00:10:25,154 --> 00:10:29,552
+Were these boundaries drawn to represent
+the people, or to influence the election?
+
+203
+00:10:29,744 --> 00:10:34,236
+Because sometimes, the biggest political
+battle doesn't happen at the ballot box.
+
+204
+00:10:34,300 --> 00:10:37,597
+It happens before the election,
+when the map is drawn.
+
