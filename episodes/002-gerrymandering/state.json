@@ -28,31 +28,31 @@
       "configs": {},
       "tools": {},
       "outputs": {
-        "research": "62309339392067b9529c4c403ad4cacc61478cadb10b634518db2bc111df72dd"
+        "research": "fea1d47136b9a51c59fa4b0ea9da9422e1c6eb0e99067aa822bf398b591169f2"
       },
-      "started": "2026-12-06T10:26:04+00:00",
-      "finished": "2026-12-06T10:26:04+00:00",
+      "started": "2026-12-06T17:29:01+00:00",
+      "finished": "2026-12-06T17:29:01+00:00",
       "error": null,
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
       "provider": null,
       "cost": null
     },
     "script:youtube": {
       "status": "done",
-      "key": "887a190e6e42726f49e825cf87596bf36da31e249058b10a13f708dbd7aabc9f",
+      "key": "f9d9ea0a72937d488bc28ad6d958d0679a51f8c31de08e1731ebab763756adb4",
       "inputs": {
-        "research": "62309339392067b9529c4c403ad4cacc61478cadb10b634518db2bc111df72dd"
+        "research": "fea1d47136b9a51c59fa4b0ea9da9422e1c6eb0e99067aa822bf398b591169f2"
       },
       "configs": {},
       "tools": {},
       "outputs": {
-        "script/youtube": "af2d290f7a6321fa63c20e4d132925ce0204947923654e788a52c64d66bb5b24"
+        "script/youtube": "09fe7f39f648d4a69e4631aca302f3bbf16cb9f038389eacd6a4e35d8d8775d5"
       },
-      "started": "2026-12-06T10:26:55+00:00",
-      "finished": "2026-12-06T10:26:55+00:00",
+      "started": "2026-12-06T17:29:01+00:00",
+      "finished": "2026-12-06T17:29:01+00:00",
       "error": null,
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
       "provider": null,
       "cost": null
@@ -116,8 +116,8 @@
     },
     "script:youtube": {
       "subject": {
-        "research": "62309339392067b9529c4c403ad4cacc61478cadb10b634518db2bc111df72dd",
-        "script/youtube": "af2d290f7a6321fa63c20e4d132925ce0204947923654e788a52c64d66bb5b24"
+        "research": "fea1d47136b9a51c59fa4b0ea9da9422e1c6eb0e99067aa822bf398b591169f2",
+        "script/youtube": "09fe7f39f648d4a69e4631aca302f3bbf16cb9f038389eacd6a4e35d8d8775d5"
       },
       "files": {
         "research/archive/cooper.txt": "cebfeb1635fce7cea243659230133511f5c81d0ce44a546b631aed2ed98abde1",
@@ -141,14 +141,15 @@
         "research/archive/wiki_dc.txt": "8847c29ffcdf43d4fc8b6ebf195b90cd768a4ce1683368a63f485996577865a8",
         "research/archive/wiki_gerry.txt": "fa287a85dcf5e837cad6a03b8138d1a3f11404868ec648896466ddee56fead05",
         "research/archive/wiki_my2013.txt": "904ed4ae7e9fa83661e2743bf78ad5cb2f89ffb097f157305183a9083c9f2bb0",
-        "research/claims.json": "b8c22dac5ce00e59f761db004093f2c017c2d9b9338fc173a9891930948bdf1e",
+        "research/claims.json": "cc20e692fda9c98c22b2ad57a8cff8c77f56612db12e11cae13ff703ccd8a536",
         "research/research.md": "676dac2e8b61728803e5245c1ea4b2222b16b3925102a6e669c2ee37779b7d59",
-        "research/sources.json": "acacb41a311c8bd33b57737766e8cd17648ce4decd4ecf28cd9c9b246195d392",
-        "script/youtube/v1.md": "497264a4e8f7b02643c392521b8e1bd85000b1430dbdde111e0233cdd060a839"
+        "research/sources.json": "3ba1a485697257f20d7398aeeb6122118c9a90be74d4d957d0bb1b2715ad526e",
+        "script/youtube/v1.md": "497264a4e8f7b02643c392521b8e1bd85000b1430dbdde111e0233cdd060a839",
+        "script/youtube/v2.md": "b3b7930640e1371d6929af7e7dc1f67a3a9b634c80aa88a2596311f4bfa4d2e1"
       },
-      "at": "2026-12-06T10:49:23+00:00",
+      "at": "2026-12-06T17:29:01+00:00",
       "by": "creator",
-      "note": "Creator: \"Approved\" in reply to the request to approve YouTube script v1 as is, with the optional lines kept (Claude Code session, 6 Dec 2026)"
+      "note": "Creator replied \"Approved\" to script v2 (simple-words revision) in the Claude Code session, 6 Dec 2026"
     },
     "storyboard:youtube": {
       "subject": {
@@ -253,6 +254,37 @@
       "event": "done",
       "stage": "voice:youtube",
       "cost": null
+    },
+    {
+      "at": "2026-12-06T17:29:01+00:00",
+      "event": "started",
+      "stage": "research",
+      "attempt": 2
+    },
+    {
+      "at": "2026-12-06T17:29:01+00:00",
+      "event": "done",
+      "stage": "research",
+      "cost": null
+    },
+    {
+      "at": "2026-12-06T17:29:01+00:00",
+      "event": "started",
+      "stage": "script:youtube",
+      "attempt": 2
+    },
+    {
+      "at": "2026-12-06T17:29:01+00:00",
+      "event": "done",
+      "stage": "script:youtube",
+      "cost": null
+    },
+    {
+      "at": "2026-12-06T17:29:01+00:00",
+      "event": "approved",
+      "stage": "script:youtube",
+      "by": "creator",
+      "note": "Creator replied \"Approved\" to script v2 (simple-words revision) in the Claude Code session, 6 Dec 2026"
     }
   ]
 }

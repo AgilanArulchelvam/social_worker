@@ -434,6 +434,28 @@
       "kind": "reference",
       "excerpt": "tasked with redrawing the boundaries of legislative assembly and Lok Sabha constituencies based on the last census",
       "archive": "archive/wiki_dc.txt"
+    },
+    {
+      "id": "S41",
+      "url": "https://loyarburok.com/2014/02/07/malaysian-elections-malapportionment-redelineation/",
+      "title": "Malaysian elections: malapportionment and redelineation",
+      "publisher": "LoyarBurok (republishing New Mandala)",
+      "accessed": "2026-12-06",
+      "kind": "research",
+      "archive": "archive/loyar.txt",
+      "author": "Kai Ostwald",
+      "excerpt": "In Malaysia’s case, the most significant distortions are the result of malapportionment, where constituency size varies substantially across districts. In first-past-the-post (FPTP) parliamentary systems like Malaysia’s, this leads to votes in some districts being dramatically more influential than votes in other districts."
+    },
+    {
+      "id": "S42",
+      "url": "https://loyarburok.com/2014/02/07/malaysian-elections-malapportionment-redelineation/",
+      "title": "Malaysian elections: malapportionment and redelineation",
+      "publisher": "LoyarBurok (republishing New Mandala)",
+      "accessed": "2026-12-06",
+      "kind": "research",
+      "archive": "archive/loyar.txt",
+      "author": "Kai Ostwald",
+      "excerpt": "For example, a vote in Malaysia’s smallest electoral district (Putrajaya with about 15,700 voters) is nearly 10 times as influential as a vote in the largest electoral district (Kapar with about 145,000 voters)."
     }
   ]
 }

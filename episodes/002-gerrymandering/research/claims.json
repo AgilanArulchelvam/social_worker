@@ -241,6 +241,27 @@
       "sources": [
         "S31"
       ]
+    },
+    {
+      "id": "C23",
+      "statement": "Kai Ostwald argues that in Malaysia the most significant distortions come from malapportionment, where constituency size varies substantially, which in a first-past-the-post system makes votes in some districts far more influential than in others.",
+      "type": "interpretation",
+      "status": "interpretation",
+      "sources": [
+        "S41"
+      ],
+      "single_source": true
+    },
+    {
+      "id": "C24",
+      "statement": "According to Kai Ostwald, in the 2013 election Putrajaya had about 15,700 voters and Kapar about 145,000, so a vote in Putrajaya was nearly 10 times as influential.",
+      "type": "statistic",
+      "status": "verified",
+      "sources": [
+        "S42"
+      ],
+      "single_source": true,
+      "event_date": "2013-05-05"
     }
   ]
 }
