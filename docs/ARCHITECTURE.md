@@ -301,6 +301,11 @@ or a time range with `--start/--end`.
 3. **Determinism:** GSAP, fonts and map data come from `visuals/vendor/`. Random values use a
    seeded generator. No network. Versions (HyperFrames, GSAP, Node, Chrome, font and component
    hashes) are recorded in `state.json`. `--docker` is available when strict reproducibility matters.
+   **3D scenes (7 Dec 2026):** three.js (MIT, pinned 0.159.0, the last classic-script build) is
+   vendored like GSAP, for 3D cities and terrain. A 3D scene renders its WebGL canvas synchronously
+   from a GSAP tween's `onUpdate`, and everything in it is a pure function of the scene's time, so
+   any frame renders on its own. Headless Chromium renders WebGL with SwiftShader (about 20 ms a
+   frame with soft shadows at 1080p, measured 7 Dec).
 4. **Two aspect ratios:** the landscape and portrait storyboards are written separately. A scene
    can share drawings (the same building SVG) but has its own layout per format. Portrait is never
    a crop of landscape. QA checks safe zones for each platform from `platforms.json`.
@@ -314,6 +319,8 @@ or a time range with `--start/--end`.
 Render time to expect: TCM reports about 4 minutes per 60 s of portrait video. A 10-minute
 landscape documentary could take 40 minutes or more on this machine **(unverified; measure in the
 WP7 spike)**. Scene caching matters for that reason.
+**Longer renders are accepted** (the creator, 7 Dec 2026): richer 3D scenes (soft shadows, haze,
+textures, more detail) come before render speed.
 
 ---
 
