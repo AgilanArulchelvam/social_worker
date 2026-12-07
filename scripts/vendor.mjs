@@ -29,6 +29,12 @@ for (const f of ['gsap.min.js', 'DrawSVGPlugin.min.js', 'MotionPathPlugin.min.js
   copy(path.join(NM, 'gsap', 'dist', f), path.join('gsap', f), gsapV, 'GSAP Standard "no charge" licence: https://gsap.com/standard-license');
 }
 
+// ---- three.js (MIT): the 3D city and terrain scenes (creator, 7 Dec 2026: "Direction A") ----
+// 0.159.0 is the last release with a classic-script build (three.min.js -> window.THREE).
+const threeV = `three@${pkgVersion('three')}`;
+copy(path.join(NM, 'three', 'build', 'three.min.js'), path.join('three', 'three.min.js'), threeV, 'MIT');
+copy(path.join(NM, 'three', 'LICENSE'), path.join('three', 'LICENSE'), threeV, 'MIT');
+
 // ---- Fonts (SIL OFL 1.1): latin + latin-ext only (place names need diacritics) ----
 const FONTS = [
   { pkg: '@fontsource-variable/fraunces', css: ['full.css', 'full-italic.css'] },
@@ -59,6 +65,13 @@ for (const { pkg, css: sheets } of FONTS) {
 fs.mkdirSync(path.join(OUT, 'fonts'), { recursive: true });
 fs.writeFileSync(path.join(OUT, 'fonts', 'fonts.css'), css);
 files.push({ path: 'fonts/fonts.css', source: 'scripts/vendor.mjs', licence: 'generated' });
+
+// ---- CC0 3D assets (creator, 7 Dec 2026: "3D assets"): fetched by scripts/fetch_assets.py, not copied ----
+const PH = path.join(OUT, 'polyhaven', 'sources.json');
+if (fs.existsSync(PH)) {
+  for (const f of JSON.parse(fs.readFileSync(PH, 'utf8')).files) files.push({ path: f.path, source: f.source, licence: f.licence });
+  files.push({ path: 'polyhaven/sources.json', source: 'scripts/fetch_assets.py', licence: 'generated' });
+}
 
 // ---- manifest ----
 const manifest = {

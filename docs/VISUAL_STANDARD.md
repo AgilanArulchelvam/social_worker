@@ -126,6 +126,37 @@ animated presentation". The palette and type above stay; the way scenes are made
   - **Vary the camera:** alternate top-down, close and angled views, each chosen for what it shows.
   - **Light for clarity:** keep the mood, but no detail the story needs may sit in shadow.
 
+### Directing a scene: score, stills, six cues (7 Dec 2026)
+Adopted from the Animation Director skill the creator supplied (its method only; its files are not
+in this repository). Every scene is directed before it is built.
+- **The score first:** one page per scene: the shots (one idea per shot; if it needs "and then",
+  it is two shots), each shot's single camera move and why, the key frame to render as a still,
+  and the hit times (where an action lands and a sound goes with it). Plus the six cues below.
+- **Stills before motion:** 3–4 stills per scene, approved by the creator, before any animation is
+  polished. A change of light changes everything else, so light is approved first.
+- **The six cues,** each scored 0 (missing), 1 (weak) or 2 (directed) on every still; anything
+  under 2 on light or clarity is fixed before the creator sees it:
+  - **Light:** one key light from the side (never from the camera), a weak fill, a rim from behind;
+    warm light with cool shadows (or the reverse); cast and contact shadows; the subject holds the
+    strongest contrast. In three.js: shadowed `DirectionalLight` key, `HemisphereLight` fill,
+    image-based sky light from the approved HDRI, ACES tone mapping.
+  - **Texture:** no surface is a flat fill: CC0 texture maps (colour, normal, roughness) or seeded
+    noise in code; one fine grain over the whole frame. Buildings stay neutral in colour.
+  - **Depth:** at least foreground, subject and background, overlapping; haze (fog in the sky
+    colour) so far things are paler; a 30–45° lens; something near the lens in street-level shots.
+  - **Motion:** everything eased; anticipation before a key action and a settle after it; parts
+    staggered by a few frames; a hold after an action lands; one camera move per shot that never
+    reverses (for a new view, cut); a camera that keeps 1–2% drift instead of stopping dead.
+  - **Effects:** something alive in the air (dust, light motes, birds, mist), a soft glow on bright
+    things, a light vignette and grain; reaction effects on actions. Never noticed before the subject.
+  - **Sound:** room tone of the place under the whole scene; an effect on each main action, on its
+    hit time; one loudest moment. Effects 6–10 dB under the voice, room tone 25–30 dB under.
+- **Sound effects made in code** (synthesised from the hit list, nothing downloaded) are our own
+  work: recorded in the licence list as "generated in-house". Library sounds still need a recorded
+  licence (D5).
+- **Phone and shot sizes:** change shot size at each cut (wide, medium, close); cut on an action,
+  not in a pause; the first second already shows the subject, lit and alive.
+
 ## Limits
 - Visual quality, red-focus count, text size and safe zones are checked on rendered frames (WP7,
   WP8), not here.

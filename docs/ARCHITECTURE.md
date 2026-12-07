@@ -357,6 +357,8 @@ textures, more detail) come before render speed.
 6. **Rights:** every music, ambience and SFX file has an entry in `visuals/vendor/audio_licences.json`
    (source, licence, attribution text). QA fails any file without one. The source library is an
    open decision (D5).
+   Effects synthesised in code from the scene's hit times are allowed (7 Dec 2026) and recorded
+   as "generated in-house".
 
 ---
 
