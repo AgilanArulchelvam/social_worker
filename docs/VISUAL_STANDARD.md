@@ -103,6 +103,15 @@ animated presentation". The palette and type above stay; the way scenes are made
   pack lives in its own folder under `visuals/vendor/` with its source and licence recorded in
   `visuals/vendor/manifest.json`. Assets are varied and lit like the rest of the scene, never
   repeated clip-art.
+- **The 3D city is stopped** (the creator, 7 Dec 2026, after the v3 sample): it looked like a
+  miniature board game; the effort went into the environment rather than making the explanation
+  intuitive. Three treatments of the same 20-second cracking explanation are compared before the
+  look is chosen: **A** cinematic 2D illustrated (a neighbourhood, its people, then the map),
+  **B** physical tabletop (paper map, wooden pieces, strips set down by hand), **C** editorial
+  cut-paper illustration. The creator's lean is a cinematic illustrated documentary: illustrated
+  locations, stylised characters with expressive movement, clean animated maps, cinematic pans and
+  zooms, statistics inside the scene, editorial illustration for history, minimal type; some
+  scenes tell the story with no statistics at all. The 3D directions below are kept for the record.
 - **3D directions** (the creator, after the 2D town proof, 7 Dec 2026):
   - **Direction A, a cinematic 3D city,** for invented city examples: a lit miniature city
     (three.js) with streets, a river, varied buildings and real shadows, and a camera with real
