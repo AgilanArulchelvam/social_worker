@@ -2,7 +2,7 @@
 // youtube-coremap.js) drawn in true perspective at golden hour. Shot 1: street level up the central street;
 // the voters' shirts take Yellow and Red as the camera passes (25 and 25). Shot 2 (cut on p4): a rising
 // aerial over the town square, where a results board flips to Yellow 4, Red 1; the questions; then the
-// packed map's district lines glow on the ground, and the title. Faceless figures; counts asserted in code.
+// packed map's district lines glow on the ground (the title comes once, at the end of Scene 2). Faceless figures; counts asserted in code.
 (function () {
   const SW = window.SW;
   const P = { mid: '#101E27', paper: '#E8DFCC', terra: '#C85C43', ochre: '#D1A957', terraLt: '#E5826B' };
@@ -68,7 +68,7 @@
       flip: T(4) + 1.6,
       q1: T(6), q2: T(7), no: T(8),
       lines: T(10) - 0.2,           // the five district lines glow on the ground
-      title: T(11),
+      title: T(11),                 // p11: no title here; the lines hold (the title is in Scene 2)
     };
 
     // ---- the world (metres; x east, y up, z south) ---------------------------------------------------
@@ -357,8 +357,6 @@
       return { e, at, x: e.querySelector('.x') };
     });
     const no = box({ left: '96px', top: '264px', font: '700 72px var(--font-display)', color: '#FFF8EA', textShadow: '0 2px 18px rgba(16,30,39,0.7)' }); no.textContent = 'No.';
-    const title = box({ left: '50%', top: '46%', font: '700 120px var(--font-display)', color: '#FFF8EA', letterSpacing: '0.04em', textShadow: '0 4px 30px rgba(16,30,39,0.75)' });
-    title.textContent = 'GERRYMANDERING';
     function onBoard(e, u, v, o, wFrac) {
       // place an element at (u, v) on the board face (0..1), scaled with the board's size on screen
       const { x0, x1, z, y0, y1 } = BOARD, p = toCam([lerp(x0, x1, u), lerp(y1, y0, v), z + 0.2]);
@@ -375,8 +373,6 @@
       bSeats.style.transform += ` scaleY(${Math.max(0.05, flip).toFixed(3)})`;
       for (const Q of qs) { const o = ramp(time, Q.at, 0.35, out) * (1 - ramp(time, K.lines - 0.6, 0.4)); Q.e.style.opacity = o.toFixed(3); Q.x.style.transform = `scaleX(${ramp(time, Q.at + 1.1, 0.35, out).toFixed(3)})`; }
       no.style.opacity = (ramp(time, K.no, 0.3, out) * (1 - ramp(time, K.lines - 0.6, 0.4))).toFixed(3);
-      const to = ramp(time, K.title, 0.6, out); title.style.opacity = to.toFixed(3);
-      title.style.transform = `translate(-50%, -50%) scale(${(0.96 + 0.04 * to).toFixed(3)})`;
     }
 
     const tick = { v: 0 };

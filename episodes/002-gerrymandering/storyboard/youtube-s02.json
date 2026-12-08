@@ -1,0 +1,18 @@
+{
+ "_about": "Scene 2 stills test.",
+ "episode": "002-gerrymandering",
+ "format": "youtube-s02",
+ "script_version": "v1",
+ "scenes": [
+  {
+   "id": "s02_districts",
+   "title": "What districts are",
+   "paragraphs": {
+    "from": 12,
+    "to": 20
+   },
+   "transition_in": "cut",
+   "hold_after": 1.5
+  }
+ ]
+}
