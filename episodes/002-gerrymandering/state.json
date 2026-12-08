@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "episode": "002-gerrymandering",
+  "stages": {
+    "topic": {
+      "status": "done",
+      "key": "99d7611e18e715e73f0e445fb81e4869f9770429bab8c5e5c9def03832306574",
+      "inputs": {},
+      "configs": {},
+      "tools": {},
+      "outputs": {
+        "topic.md": "25b3906b0fb4ba461cdb9e7b88dc616c94fe03943920cf2cb90b10110c6f8789"
+      },
+      "started": "2026-12-08T02:52:01+00:00",
+      "finished": "2026-12-08T02:52:01+00:00",
+      "error": null,
+      "attempts": 1,
+      "failures": 0,
+      "provider": null,
+      "cost": null
+    }
+  },
+  "approvals": {
+    "topic": {
+      "subject": {
+        "topic.md": "25b3906b0fb4ba461cdb9e7b88dc616c94fe03943920cf2cb90b10110c6f8789"
+      },
+      "files": {
+        "topic.md": "25b3906b0fb4ba461cdb9e7b88dc616c94fe03943920cf2cb90b10110c6f8789"
+      },
+      "at": "2026-12-08T02:52:01+00:00",
+      "by": "creator",
+      "note": "Creator said 'Approved' in Claude Code session 8 Dec 2026, replying to the plan for the rebuilt episode (question: 'Do you approve this topic so I can start on the episode, the topic page and the research?')"
+    }
+  },
+  "history": [
+    {
+      "at": "2026-12-08T02:51:40+00:00",
+      "event": "created",
+      "stage": "-",
+      "title": "Gerrymandering: How Politicians Choose Their Voters",
+      "formats": [
+        "youtube",
+        "reel",
+        "short"
+      ]
+    },
+    {
+      "at": "2026-12-08T02:52:01+00:00",
+      "event": "started",
+      "stage": "topic",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-08T02:52:01+00:00",
+      "event": "done",
+      "stage": "topic",
+      "cost": null
+    },
+    {
+      "at": "2026-12-08T02:52:01+00:00",
+      "event": "approved",
+      "stage": "topic",
+      "by": "creator",
+      "note": "Creator said 'Approved' in Claude Code session 8 Dec 2026, replying to the plan for the rebuilt episode (question: 'Do you approve this topic so I can start on the episode, the topic page and the research?')"
+    }
+  ]
+}
