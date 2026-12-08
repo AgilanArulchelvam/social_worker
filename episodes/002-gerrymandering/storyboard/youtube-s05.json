@@ -1,0 +1,18 @@
+{
+ "_about": "Scene 5 stills test.",
+ "episode": "002-gerrymandering",
+ "format": "youtube-s05",
+ "script_version": "v1",
+ "scenes": [
+  {
+   "id": "s05_1812",
+   "title": "Where the word came from",
+   "paragraphs": {
+    "from": 50,
+    "to": 57
+   },
+   "transition_in": "cut",
+   "hold_after": 2.5
+  }
+ ]
+}
