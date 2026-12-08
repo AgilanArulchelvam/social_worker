@@ -1,0 +1,57 @@
+{
+  "_about": "Narration takes (sw/voice.py). Media files are in audio/, outside git.",
+  "format": "youtube",
+  "takes": [
+    {
+      "section": "s02",
+      "take": 1,
+      "key": "0c356ca9d736c13a36982405f7624668e6ff3e8c11a334ae9b80317bb1e02b60",
+      "file": "s02-0c356ca9d736-t1.mp3",
+      "sha256": "4c32fe4c8dc62bd9fbec53f058e4cc77f5775bb858c1634bfc41ef0f9482dc32",
+      "seconds": 126.589,
+      "chars": 2201,
+      "voice_id": "KMLpM4tgKxYUlv81Ue0p",
+      "model": "eleven_v4",
+      "provider": "elevenlabs-mcp",
+      "flow_id": "8tBNNwqHCipckuW5lp9c",
+      "url": "https://elevenlabsusercontent.com/database/workspace/6cdc38c7358b47c7950cbaaa78c12fb9/content_generation/lfGWg56YWXuLn1LXOuse/lCZZ9vG6BuSRxfYtoJWe/content.mp3",
+      "credits": 2201.0,
+      "imported": "2026-12-08T12:00:40+00:00",
+      "note": ""
+    },
+    {
+      "section": "s03",
+      "take": 1,
+      "key": "9d6df54fa60ac0378bdd3388cccb136d1b21db655ecd6399e596bfbca1f7e0f5",
+      "file": "s03-9d6df54fa60a-t1.mp3",
+      "sha256": "e95ad1f4e28aba4ac7fd7334d8911ec65273d42ebbd22dc7f13c7903b7151ceb",
+      "seconds": 135.549,
+      "chars": 2383,
+      "voice_id": "KMLpM4tgKxYUlv81Ue0p",
+      "model": "eleven_v4",
+      "provider": "elevenlabs-mcp",
+      "flow_id": "8tBNNwqHCipckuW5lp9c",
+      "url": "https://elevenlabsusercontent.com/database/workspace/6cdc38c7358b47c7950cbaaa78c12fb9/content_generation/05p2cnAFsAKF1ll8uOVY/L6DTXh6SlYRSUOvVsgZ7/content.mp3",
+      "credits": 2383.0,
+      "imported": "2026-12-08T12:00:46+00:00",
+      "note": ""
+    },
+    {
+      "section": "s01",
+      "take": 1,
+      "key": "aaf9cbb0af418bda41ae32e8ad2193598482d27a8c48fdd5028d83bc69c946c3",
+      "file": "s01-aaf9cbb0af41-t1.mp3",
+      "sha256": "c0e8c03eba76398d78d5baf02a140274ad114483a8cf0baf7693bd6c8245e309",
+      "seconds": 147.958,
+      "chars": 2732,
+      "voice_id": "KMLpM4tgKxYUlv81Ue0p",
+      "model": "eleven_v4",
+      "provider": "elevenlabs-mcp",
+      "flow_id": "8tBNNwqHCipckuW5lp9c",
+      "url": "https://elevenlabsusercontent.com/database/workspace/6cdc38c7358b47c7950cbaaa78c12fb9/content_generation/qJof9YkBsI6ZxM39aU0C/I7fD2n23FhWMauqXlFKk/content.mp3",
+      "credits": 2732.0,
+      "imported": "2026-12-08T12:15:12+00:00",
+      "note": ""
+    }
+  ]
+}

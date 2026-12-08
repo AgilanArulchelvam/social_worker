@@ -58,7 +58,7 @@
       "cost": null
     },
     "storyboard:youtube": {
-      "status": "failed",
+      "status": "done",
       "key": "346094dfac16d80982a64b883281be2c920dfa4ba32c5cdc946851744f4eaf34",
       "inputs": {
         "script/youtube": "b1e2d94c25ba29d37316838dc20c9b257bc3391560215ae5bee203911fcbebb8",
@@ -69,12 +69,35 @@
         "platforms": "33c2cd8ed561e0351955633c465013de4e76cd6c61c7ccf88ebe7e5188d826d1"
       },
       "tools": {},
-      "outputs": {},
-      "started": "2026-12-08T12:13:34+00:00",
-      "finished": "2026-12-08T12:13:34+00:00",
-      "error": "StageFailed: storyboard check failed:\n  made from script v1, but the latest is v2: update it",
-      "attempts": 2,
+      "outputs": {
+        "storyboard/youtube.json": "cec1552d371d9daaa6518c664a4d5f67e6ea5868e6ddd778636dc6241923c966"
+      },
+      "started": "2026-12-08T12:19:44+00:00",
+      "finished": "2026-12-08T12:19:44+00:00",
+      "error": null,
+      "attempts": 3,
       "failures": 1,
+      "provider": null,
+      "cost": null
+    },
+    "voice:youtube": {
+      "status": "done",
+      "key": "6303d35670c7aced0b42d02c0ef40fc48a058cc6ee34df0d8f42d15974c6b4a0",
+      "inputs": {
+        "script/youtube": "b1e2d94c25ba29d37316838dc20c9b257bc3391560215ae5bee203911fcbebb8"
+      },
+      "configs": {
+        "voice": "1bae463071b26feb2001c5e56fa6df0cfe6500ccda975b576f0b1934022cf7e9"
+      },
+      "tools": {},
+      "outputs": {
+        "audio/youtube/takes": "c829796f69368bf8b588a93cc1354af370ea18fd02f139d278d5e7ad004ea9ee"
+      },
+      "started": "2026-12-08T12:15:15+00:00",
+      "finished": "2026-12-08T12:15:15+00:00",
+      "error": null,
+      "attempts": 1,
+      "failures": 0,
       "provider": null,
       "cost": null
     }
@@ -127,14 +150,14 @@
     },
     "storyboard:youtube": {
       "subject": {
-        "storyboard/youtube.json": "4c0a27c0f91edb8bce956ba55f42069c7fb526b902c1e07451cf2e7c6baa57d7"
+        "storyboard/youtube.json": "cec1552d371d9daaa6518c664a4d5f67e6ea5868e6ddd778636dc6241923c966"
       },
       "files": {
-        "storyboard/youtube.json": "4c0a27c0f91edb8bce956ba55f42069c7fb526b902c1e07451cf2e7c6baa57d7"
+        "storyboard/youtube.json": "cec1552d371d9daaa6518c664a4d5f67e6ea5868e6ddd778636dc6241923c966"
       },
-      "at": "2026-12-08T11:44:35+00:00",
+      "at": "2026-12-08T12:19:44+00:00",
       "by": "creator",
-      "note": "The creator, Claude Code session 8 Dec 2026: 'Approved', after reviewing the silent animatic of all nine scenes (review/youtube/002-gerrymandering-animatic.mp4) and the stills sheets for Scenes 6-9; Scenes 1, 2 and 5 and the core map and packing/cracking scenes were approved earlier the same day"
+      "note": "Creator replied 'Approved do it in a single run' in the Claude Code session chat on 8 Dec 2026 to changing only the storyboard's script reference from v1 to v2"
     }
   },
   "history": [
@@ -261,6 +284,37 @@
       "stage": "storyboard:youtube",
       "error": "StageFailed: storyboard check failed:\n  made from script v1, but the latest is v2: update it",
       "cost": null
+    },
+    {
+      "at": "2026-12-08T12:15:15+00:00",
+      "event": "started",
+      "stage": "voice:youtube",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-08T12:15:15+00:00",
+      "event": "done",
+      "stage": "voice:youtube",
+      "cost": null
+    },
+    {
+      "at": "2026-12-08T12:19:44+00:00",
+      "event": "started",
+      "stage": "storyboard:youtube",
+      "attempt": 3
+    },
+    {
+      "at": "2026-12-08T12:19:44+00:00",
+      "event": "done",
+      "stage": "storyboard:youtube",
+      "cost": null
+    },
+    {
+      "at": "2026-12-08T12:19:44+00:00",
+      "event": "approved",
+      "stage": "storyboard:youtube",
+      "by": "creator",
+      "note": "Creator replied 'Approved do it in a single run' in the Claude Code session chat on 8 Dec 2026 to changing only the storyboard's script reference from v1 to v2"
     }
   ]
 }
