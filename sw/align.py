@@ -3,13 +3,18 @@
 The narration is read one paragraph after another, with a pause between paragraphs. ffmpeg's
 silencedetect lists the pauses; the paragraph breaks are the pauses that best match where each
 break should fall if speech were spread evenly over the characters, preferring longer pauses.
-That is enough for scene timing (scenes start on paragraph boundaries); word cues are not needed yet.
+Pause-guessing can put a break on a pause inside a paragraph, so pictures arrive before the voice
+(creator review, 7 Dec 2026). When a take has a word-timing file next to it (<take>.words.json, a
+list of {text, start, end}, e.g. from an ElevenLabs Scribe transcript), paragraphs are timed from
+the words instead: each paragraph starts at its first spoken word and ends at its last.
 
 timing.json (audio/<f>/timing.json) holds, in seconds from the start of the narration:
   paragraphs: [{n, start, end}]   scenes: [{id, start, end}]   duration
 """
 from __future__ import annotations
 
+import difflib
+import json
 import re
 import subprocess
 from pathlib import Path
@@ -94,3 +99,40 @@ def scene_times(board: dict, paragraphs: list[dict], total: float) -> list[dict]
         end = starts[i + 1] if i + 1 < len(starts) else total
         out.append({"id": s["id"], "start": round(starts[i], 3), "end": round(end, 3)})
     return out
+
+
+def _norm(w: str) -> str:
+    return re.sub(r"[^a-z0-9]", "", w.lower())
+
+
+def paragraph_times_from_words(texts: list[str], words: list[dict]) -> list[dict]:
+    """Paragraph times from word timings. Audio tags such as [calmly] are skipped. The script's words
+    and the timed words are matched in order (difflib), so a few differences do not matter, but
+    each paragraph must have at least half of its words matched."""
+    spoken = [w for w in words if not re.fullmatch(r"\[[^\]]*\]", w["text"].strip()) and _norm(w["text"])]
+    mine, owner = [], []
+    for i, t in enumerate(texts):
+        for w in t.split():
+            if _norm(w):
+                mine.append(_norm(w)); owner.append(i)
+    sm = difflib.SequenceMatcher(None, mine, [_norm(w["text"]) for w in spoken], autojunk=False)
+    hit: list[list[dict]] = [[] for _ in texts]
+    for a, b, n in sm.get_matching_blocks():
+        for k in range(n):
+            hit[owner[a + k]].append(spoken[b + k])
+    out = []
+    for i, t in enumerate(texts):
+        need = len([w for w in t.split() if _norm(w)])
+        if len(hit[i]) * 2 < need:
+            raise AlignError(f"paragraph {i + 1}: only {len(hit[i])} of {need} words found in the word timings")
+        out.append({"n": i + 1, "start": round(hit[i][0]["start"], 3), "end": round(hit[i][-1]["end"], 3)})
+    return out
+
+
+def words_file(take: Path) -> Path:
+    return take.with_name(take.name + ".words.json")
+
+
+def load_words(take: Path) -> list[dict] | None:
+    f = words_file(take)
+    return json.loads(f.read_text()) if f.exists() else None

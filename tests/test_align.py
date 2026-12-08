@@ -37,3 +37,17 @@ def test_paragraph_times_from_a_real_take(tmp_path):
                     "[1]atrim=0:0.6[s];[0][s][2]concat=n=3:v=0:a=1", str(f)], check=True)
     times = align.paragraph_times([10, 10], f, 4.6)
     assert abs(times[1]["start"] - 2.6) < 0.1 and abs(times[0]["end"] - 2.0) < 0.1
+
+
+def test_paragraph_times_from_words_skip_tags_and_use_first_and_last_word():
+    words = [{"text": "[calmly]", "start": 0, "end": 0.1}, {"text": "Fifty", "start": 0.2, "end": 0.5},
+             {"text": "voters.", "start": 0.6, "end": 1.2}, {"text": "Who", "start": 2.0, "end": 2.2},
+             {"text": "draws", "start": 2.3, "end": 2.6}, {"text": "it?", "start": 2.7, "end": 3.0}]
+    assert align.paragraph_times_from_words(["Fifty voters.", "Who draws it?"], words) == [
+        {"n": 1, "start": 0.2, "end": 1.2}, {"n": 2, "start": 2.0, "end": 3.0}]
+
+
+def test_paragraph_times_from_words_refuse_a_mismatched_transcript():
+    words = [{"text": "something", "start": 0, "end": 1}, {"text": "else", "start": 1, "end": 2}]
+    with pytest.raises(align.AlignError, match="paragraph 1"):
+        align.paragraph_times_from_words(["Fifty voters.", "Who draws it?"], words)

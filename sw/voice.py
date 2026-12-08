@@ -228,13 +228,18 @@ def align_takes(ep, fmt) -> dict:
     for s in secs:
         t = use[s.id]
         lens = [len(p.text) for p in paras[s.first - 1:s.last]]
+        words = align.load_words(takes_dir / t["file"])
         try:
-            times = align.paragraph_times(lens, takes_dir / t["file"], t["seconds"])
+            if words is not None:
+                times = align.paragraph_times_from_words([p.text for p in paras[s.first - 1:s.last]], words)
+            else:
+                times = align.paragraph_times(lens, takes_dir / t["file"], t["seconds"])
         except align.AlignError as e:
             raise VoiceError(f"{s.id}: {e}") from None
         for p in times:
             out.append({"n": s.first + p["n"] - 1, "start": round(p["start"] + offset, 3), "end": round(p["end"] + offset, 3)})
-        files.append({"section": s.id, "file": t["file"], "offset": round(offset, 3), "seconds": t["seconds"]})
+        files.append({"section": s.id, "file": t["file"], "offset": round(offset, 3), "seconds": t["seconds"],
+                      "timed_by": "words" if words is not None else "pauses"})
         offset += t["seconds"]
     board = read_json(ep.dir / "storyboard" / f"{fmt}.json")
     timing = {"_about": "Derived by `sw voice align` from the chosen takes (sw/align.py). Seconds from the start.",
