@@ -1,0 +1,18 @@
+{
+ "_about": "Packing and cracking test (Scene 4, p38-p49) on the approved core map, for the creator's approval.",
+ "episode": "002-gerrymandering",
+ "format": "youtube-packcrack",
+ "script_version": "v1",
+ "scenes": [
+  {
+   "id": "packcrack",
+   "title": "Packing and cracking",
+   "paragraphs": {
+    "from": 38,
+    "to": 49
+   },
+   "transition_in": "cut",
+   "hold_after": 1.5
+  }
+ ]
+}
