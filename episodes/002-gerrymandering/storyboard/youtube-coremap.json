@@ -1,0 +1,18 @@
+{
+ "_about": "Core 50-voter map test (Scene 3, p21-p37), for the creator's approval before the storyboard.",
+ "episode": "002-gerrymandering",
+ "format": "youtube-coremap",
+ "script_version": "v1",
+ "scenes": [
+  {
+   "id": "core",
+   "title": "Same voters, different results",
+   "paragraphs": {
+    "from": 21,
+    "to": 37
+   },
+   "transition_in": "cut",
+   "hold_after": 1.5
+  }
+ ]
+}
