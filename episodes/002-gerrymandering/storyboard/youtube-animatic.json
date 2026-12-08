@@ -1,0 +1,98 @@
+{
+ "_about": "Silent animatic of the whole episode for review (scenes as in storyboard/youtube.json).",
+ "episode": "002-gerrymandering",
+ "format": "youtube-animatic",
+ "script_version": "v1",
+ "scenes": [
+  {
+   "id": "s01_hook",
+   "title": "The election that doesn't make sense",
+   "paragraphs": {
+    "from": 1,
+    "to": 11
+   },
+   "transition_in": "fade",
+   "hold_after": 0.3
+  },
+  {
+   "id": "s02_districts",
+   "title": "What districts are",
+   "paragraphs": {
+    "from": 12,
+    "to": 20
+   },
+   "transition_in": "cut",
+   "hold_after": 0.3
+  },
+  {
+   "id": "s03_same_voters",
+   "title": "Same voters, different results",
+   "paragraphs": {
+    "from": 21,
+    "to": 37
+   },
+   "transition_in": "match_cut",
+   "hold_after": 0.3
+  },
+  {
+   "id": "s04_pack_crack",
+   "title": "Packing and cracking",
+   "paragraphs": {
+    "from": 38,
+    "to": 49
+   },
+   "transition_in": "cut",
+   "hold_after": 0.4
+  },
+  {
+   "id": "s05_1812",
+   "title": "Where the word came from",
+   "paragraphs": {
+    "from": 50,
+    "to": 57
+   },
+   "transition_in": "fade",
+   "hold_after": 0.4
+  },
+  {
+   "id": "s06_why",
+   "title": "Why it matters",
+   "paragraphs": {
+    "from": 58,
+    "to": 66
+   },
+   "transition_in": "cut",
+   "hold_after": 0.4
+  },
+  {
+   "id": "s07_stop",
+   "title": "Can it be stopped?",
+   "paragraphs": {
+    "from": 67,
+    "to": 77
+   },
+   "transition_in": "cut",
+   "hold_after": 0.4
+  },
+  {
+   "id": "s08_india",
+   "title": "India redraws its lines",
+   "paragraphs": {
+    "from": 78,
+    "to": 99
+   },
+   "transition_in": "fade",
+   "hold_after": 0.5
+  },
+  {
+   "id": "s09_close",
+   "title": "The closing",
+   "paragraphs": {
+    "from": 100,
+    "to": 106
+   },
+   "transition_in": "fade",
+   "hold_after": 3.0
+  }
+ ]
+}

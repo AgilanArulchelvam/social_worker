@@ -1,0 +1,1153 @@
+{
+ "_about": "Storyboard (docs/VISUAL_STANDARD.md). Paragraph numbers: `sw script text 002-gerrymandering --format youtube --numbered`.",
+ "episode": "002-gerrymandering",
+ "format": "youtube",
+ "script_version": "v1",
+ "notes": "Visual mix approved 8 Dec 2026: top-down maps only in s03-s04 (approved tests youtube-coremap and youtube-packcrack); places and people elsewhere. Faceless figures; Gerry by name card only; the 1812 cartoon is the real public-domain page.",
+ "scenes": [
+  {
+   "id": "s01_hook",
+   "title": "The election that doesn't make sense",
+   "paragraphs": {
+    "from": 1,
+    "to": 11
+   },
+   "purpose": "Hook: a town split 25-25 elects Yellow 4-1. Plant the question; reveal that the answer is the lines.",
+   "setting": "The invented town at golden hour, street level then aerial",
+   "visual": "Street level among houses and trees at sunset; faceless voters on the pavements; their shirts take Yellow and Red (25 and 25) as the camera passes. People walk into a small polling station. The camera cranes up over the rooftops; a results board in the town square flips to Yellow 4 seats, Red 1. Freeze. Three quick questions on the board (Changed votes? Wrong count? No). Then from high above, the district lines glow on the town: the answer.",
+   "layout": "Landscape, full bleed; text only on the results board in the scene and one title at the end.",
+   "camera": "Street-level dolly forward, then one crane up to an aerial view; hold with 1-2% drift",
+   "beats": [
+    {
+     "at": "p1",
+     "action": "Street level: the town at golden hour, voters on the pavements"
+    },
+    {
+     "at": "p2",
+     "action": "Shirts take Yellow and Red as the camera passes"
+    },
+    {
+     "at": "p3",
+     "action": "Counter 25 / 25 on the board"
+    },
+    {
+     "at": "p4",
+     "action": "Crane up; the board flips: Yellow 4, Red 1"
+    },
+    {
+     "at": "p6",
+     "action": "'Changed votes?' crossed out"
+    },
+    {
+     "at": "p7",
+     "action": "'Wrong count?' crossed out"
+    },
+    {
+     "at": "p10",
+     "action": "From above, the five district lines glow on the town"
+    },
+    {
+     "at": "p11",
+     "action": "Title: GERRYMANDERING"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "25 · 25",
+     "claims": [
+      "C17"
+     ],
+     "role": "figure",
+     "hypothetical": true
+    },
+    {
+     "text": "Yellow 4 · Red 1",
+     "claims": [
+      "C17"
+     ],
+     "role": "figure",
+     "hypothetical": true
+    },
+    {
+     "text": "GERRYMANDERING",
+     "claims": [],
+     "role": "title"
+    }
+   ],
+   "source_cards": [],
+   "characters": [
+    {
+     "who": "Voters of the invented town",
+     "depiction": "crowd"
+    }
+   ],
+   "assets": [
+    {
+     "id": "town_perspective",
+     "kind": "component",
+     "status": "to_build",
+     "path": "episodes/002-gerrymandering/drafts/town-perspective-renderer.js",
+     "describes": "The invented town in perspective under a sky (from style test A v2), rebuilt on the approved 10 x 5 layout and voter colours.",
+     "generic_reason": "An openly invented town for a worked example; no real place is shown."
+    },
+    {
+     "id": "figures",
+     "kind": "component",
+     "status": "exists",
+     "component": "figure",
+     "describes": "Faceless neutral figures."
+    }
+   ],
+   "transition_in": "fade",
+   "hold_after": 0.3,
+   "illustration": true,
+   "sfx": [
+    "street room tone, birds",
+    "board flip clack on p4",
+    "low swell on p10"
+   ]
+  },
+  {
+   "id": "s02_districts",
+   "title": "What districts are",
+   "paragraphs": {
+    "from": 12,
+    "to": 20
+   },
+   "purpose": "Explain districts, one winner each, and redistricting after the census; then the turn: lines drawn to help one party.",
+   "setting": "From a country map down to the town; a census worker on the street; a drafting desk",
+   "visual": "A flight down from a generic country map to one region to the town, cut into areas (districts). In each area people drop ballots into one box; one winner per area rises as a seat token. A faceless census worker with a clipboard walks door to door; the numbers on the houses tick up; lines shift a little to keep areas equal (normal, needed). Then a desk at night under a lamp: a pen alone (no hand) comes in over the town map and draws a line with intent (the turn).",
+   "layout": "Landscape, full bleed; small labels inside the scene only.",
+   "camera": "One descending flight; cut to street level following the census worker; cut to a close shot of the desk with a slow push-in",
+   "beats": [
+    {
+     "at": "p13",
+     "action": "The map is cut into areas"
+    },
+    {
+     "at": "p14",
+     "action": "Each area: ballots go into one box"
+    },
+    {
+     "at": "p15",
+     "action": "One winner per area rises as a seat"
+    },
+    {
+     "at": "p16",
+     "action": "Census worker door to door; counts tick up; lines adjust"
+    },
+    {
+     "at": "p17",
+     "action": "Label: REDISTRICTING"
+    },
+    {
+     "at": "p18",
+     "action": "Night desk: the pen comes in"
+    },
+    {
+     "at": "p19",
+     "action": "The pen draws a line on purpose"
+    },
+    {
+     "at": "p20",
+     "action": "Title card in the lamp light: GERRYMANDERING"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "1 district · 1 seat",
+     "claims": [
+      "C8"
+     ],
+     "role": "label"
+    },
+    {
+     "text": "CENSUS",
+     "claims": [
+      "C7"
+     ],
+     "role": "label"
+    },
+    {
+     "text": "REDISTRICTING",
+     "claims": [
+      "C7"
+     ],
+     "role": "label"
+    },
+    {
+     "text": "GERRYMANDERING",
+     "claims": [],
+     "role": "title"
+    }
+   ],
+   "source_cards": [
+    {
+     "text": "Source: Brennan Center for Justice; Wikipedia",
+     "claims": [
+      "C7",
+      "C8"
+     ]
+    }
+   ],
+   "characters": [
+    {
+     "who": "Census worker",
+     "depiction": "neutral_figure"
+    }
+   ],
+   "assets": [
+    {
+     "id": "town_topdown",
+     "kind": "component",
+     "status": "to_build",
+     "path": "episodes/002-gerrymandering/scenes/youtube-coremap.js",
+     "describes": "The approved top-down town (scene code in youtube-coremap.js and youtube-packcrack.js), to be made one shared component for s02-s04.",
+     "generic_reason": "An openly invented town for a worked example; no real place is shown."
+    },
+    {
+     "id": "figures",
+     "kind": "component",
+     "status": "exists",
+     "component": "figure",
+     "describes": "Faceless neutral figures."
+    },
+    {
+     "id": "generic_country_map",
+     "kind": "component",
+     "status": "exists",
+     "component": "genericMap",
+     "describes": "A generic, unnamed country outline.",
+     "generic_reason": "The point is general: many countries use districts."
+    }
+   ],
+   "transition_in": "cut",
+   "hold_after": 0.3,
+   "illustration": true,
+   "sfx": [
+    "street tone",
+    "ballot drops",
+    "pen scratch on p19"
+   ]
+  },
+  {
+   "id": "s03_same_voters",
+   "title": "Same voters, different results",
+   "paragraphs": {
+    "from": 21,
+    "to": 37
+   },
+   "purpose": "The central demonstration: the same 50 voters give Yellow 3-2, Red 3-2, then Yellow 4-1 as only the lines move.",
+   "setting": "The approved top-down town",
+   "visual": "As approved in the core map test (`youtube-coremap`): voters take their colours; rows give Yellow 3-2; lines wipe and the voters pulse to show nobody moved; column pairs give Red 3-2; the packed map gives Yellow 4-1; the three maps flick past at the end.",
+   "layout": "Landscape: the town on the left, results box top right, map history on the right.",
+   "camera": "Slow 2% drift; a small push toward the packed district",
+   "beats": [
+    {
+     "at": "p23",
+     "action": "Shirts take their colours"
+    },
+    {
+     "at": "p24",
+     "action": "Map 1: Yellow 3-2"
+    },
+    {
+     "at": "p25",
+     "action": "Lines wipe; voters pulse"
+    },
+    {
+     "at": "p26",
+     "action": "Map 2: Red 3-2"
+    },
+    {
+     "at": "p29",
+     "action": "The packed district closes"
+    },
+    {
+     "at": "p34",
+     "action": "Map 3: Yellow 4-1"
+    },
+    {
+     "at": "p37",
+     "action": "The three maps flick past"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "Votes 25 · 25",
+     "claims": [
+      "C17"
+     ],
+     "role": "figure",
+     "hypothetical": true
+    },
+    {
+     "text": "Map 1 3–2",
+     "claims": [
+      "C17"
+     ],
+     "role": "figure",
+     "hypothetical": true
+    },
+    {
+     "text": "Map 2 2–3",
+     "claims": [
+      "C17"
+     ],
+     "role": "figure",
+     "hypothetical": true
+    },
+    {
+     "text": "Map 3 4–1",
+     "claims": [
+      "C17"
+     ],
+     "role": "figure",
+     "hypothetical": true
+    },
+    {
+     "text": "Only the lines moved",
+     "claims": [],
+     "role": "caption"
+    }
+   ],
+   "source_cards": [],
+   "characters": [
+    {
+     "who": "Voters of the invented town",
+     "depiction": "crowd"
+    }
+   ],
+   "assets": [
+    {
+     "id": "town_topdown",
+     "kind": "component",
+     "status": "to_build",
+     "path": "episodes/002-gerrymandering/scenes/youtube-coremap.js",
+     "describes": "The approved top-down town (scene code in youtube-coremap.js and youtube-packcrack.js), to be made one shared component for s02-s04.",
+     "generic_reason": "An openly invented town for a worked example; no real place is shown."
+    }
+   ],
+   "transition_in": "match_cut",
+   "hold_after": 0.3,
+   "illustration": true,
+   "sfx": [
+    "pen line draws",
+    "seat clacks",
+    "whoosh on the flick-past"
+   ]
+  },
+  {
+   "id": "s04_pack_crack",
+   "title": "Packing and cracking",
+   "paragraphs": {
+    "from": 38,
+    "to": 49
+   },
+   "purpose": "Name the two tricks: packing (extra votes buy nothing), cracking (a group split so it loses everywhere), then both; votes 50%, seats 80%.",
+   "setting": "The approved top-down town",
+   "visual": "As approved in the packing and cracking test (`youtube-packcrack`).",
+   "layout": "Landscape: the town on the left, results box top right, the votes/seats bars on the right.",
+   "camera": "Small pushes toward the packed district, then the cracked neighbourhood; pull back for both",
+   "beats": [
+    {
+     "at": "p39",
+     "action": "Packing: 6 ticks, 0-10, +4 extra"
+    },
+    {
+     "at": "p43",
+     "action": "Cracking: the 7 Red neighbours"
+    },
+    {
+     "at": "p44",
+     "action": "The lines cut the group 3 + 1 + 3"
+    },
+    {
+     "at": "p46",
+     "action": "15 Red votes · 0 seats"
+    },
+    {
+     "at": "p48",
+     "action": "PACKED / CRACKED tags"
+    },
+    {
+     "at": "p49",
+     "action": "Yellow: votes 50%, seats 80%"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "Packing",
+     "claims": [
+      "C5"
+     ],
+     "role": "title"
+    },
+    {
+     "text": "6 votes win it",
+     "claims": [
+      "C17"
+     ],
+     "role": "label",
+     "hypothetical": true
+    },
+    {
+     "text": "+4 extra votes · no extra seat",
+     "claims": [
+      "C5",
+      "C17"
+     ],
+     "role": "label",
+     "hypothetical": true
+    },
+    {
+     "text": "Cracking",
+     "claims": [
+      "C6"
+     ],
+     "role": "title"
+    },
+    {
+     "text": "7 Red neighbours",
+     "claims": [
+      "C17"
+     ],
+     "role": "label",
+     "hypothetical": true
+    },
+    {
+     "text": "15 Red votes · 0 seats",
+     "claims": [
+      "C6",
+      "C17"
+     ],
+     "role": "label",
+     "hypothetical": true
+    },
+    {
+     "text": "Votes 50% · Seats 80%",
+     "claims": [
+      "C9",
+      "C17"
+     ],
+     "role": "figure",
+     "hypothetical": true
+    }
+   ],
+   "source_cards": [
+    {
+     "text": "Source: Brennan Center for Justice; Wikipedia",
+     "claims": [
+      "C5",
+      "C6"
+     ]
+    }
+   ],
+   "characters": [
+    {
+     "who": "Voters of the invented town",
+     "depiction": "crowd"
+    }
+   ],
+   "assets": [
+    {
+     "id": "town_topdown",
+     "kind": "component",
+     "status": "to_build",
+     "path": "episodes/002-gerrymandering/scenes/youtube-coremap.js",
+     "describes": "The approved top-down town (scene code in youtube-coremap.js and youtube-packcrack.js), to be made one shared component for s02-s04.",
+     "generic_reason": "An openly invented town for a worked example; no real place is shown."
+    }
+   ],
+   "transition_in": "cut",
+   "hold_after": 0.4,
+   "illustration": true,
+   "sfx": [
+    "ticks",
+    "cut snap on p44",
+    "bar fill"
+   ]
+  },
+  {
+   "id": "s05_1812",
+   "title": "Where the word came from",
+   "paragraphs": {
+    "from": 50,
+    "to": 57
+   },
+   "purpose": "The 1812 origin: Gerry signs, the salamander cartoon, the 29 of 40 seats; the word stays.",
+   "setting": "Boston, 1812: a print shop at dawn, then the newspaper page",
+   "visual": "A print shop interior with no people: type cases, a hand press, dawn light through a window, dust in the air. A printed sheet lifts off the press: the real Boston Gazette page of 26 March 1812. The camera moves into the cartoon; the words Gerry + salamander join into Gerry-mander. A figure card: 'about half the votes · 29 of 40 seats (one account)'. The cartoon's outline then lifts off the page and becomes a modern district line over the top-down town.",
+   "layout": "Landscape, full bleed; the cartoon credited in a small source line.",
+   "camera": "Slow push across the print shop, then into the page; match cut from the cartoon outline to a modern line",
+   "beats": [
+    {
+     "at": "p51",
+     "action": "Date card: Massachusetts, 1812; a name card: Governor Elbridge Gerry"
+    },
+    {
+     "at": "p53",
+     "action": "The Gazette page lifts from the press; push into the cartoon"
+    },
+    {
+     "at": "p54",
+     "action": "GERRY + SALAMANDER = GERRY-MANDER"
+    },
+    {
+     "at": "p55",
+     "action": "About half the votes · 29 of 40 seats (one account)"
+    },
+    {
+     "at": "p56",
+     "action": "Gerry lost; his party kept the legislature"
+    },
+    {
+     "at": "p57",
+     "action": "The outline becomes a modern line"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "Massachusetts, 1812",
+     "claims": [
+      "C1"
+     ],
+     "role": "date"
+    },
+    {
+     "text": "Governor Elbridge Gerry",
+     "claims": [
+      "C1"
+     ],
+     "role": "label"
+    },
+    {
+     "text": "GERRY + SALAMANDER",
+     "claims": [
+      "C2"
+     ],
+     "role": "caption"
+    },
+    {
+     "text": "GERRY-MANDER",
+     "claims": [
+      "C2"
+     ],
+     "role": "caption"
+    },
+    {
+     "text": "About half the votes · 29 of 40 seats",
+     "claims": [
+      "C18"
+     ],
+     "role": "figure"
+    },
+    {
+     "text": "According to History.com",
+     "claims": [
+      "C18"
+     ],
+     "role": "caption"
+    }
+   ],
+   "source_cards": [
+    {
+     "text": "Source: Library of Congress",
+     "claims": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+     ]
+    },
+    {
+     "text": "Source: History.com",
+     "claims": [
+      "C18"
+     ]
+    }
+   ],
+   "characters": [
+    {
+     "who": "Elbridge Gerry",
+     "real_person": true,
+     "depiction": "name_card"
+    }
+   ],
+   "assets": [
+    {
+     "id": "gerrymander_1812",
+     "kind": "image",
+     "status": "exists",
+     "path": "episodes/002-gerrymandering/scenes/assets/gerrymander_1812.jpg",
+     "describes": "Boston Gazette, 26 March 1812, page 2, with the Gerry-mander cartoon.",
+     "references": [
+      "S2",
+      "S4"
+     ],
+     "licence": "Public domain (scenes/assets/licences.json)"
+    }
+   ],
+   "transition_in": "fade",
+   "hold_after": 0.4,
+   "illustration": true,
+   "sfx": [
+    "print shop tone",
+    "press thump on p53",
+    "paper rustle"
+   ]
+  },
+  {
+   "id": "s06_why",
+   "title": "Why it matters",
+   "paragraphs": {
+    "from": 58,
+    "to": 66
+   },
+   "purpose": "The consequences: less of a contest, voters losing their say, less pressure on safe seats; a vote should have a fair chance to count.",
+   "setting": "The invented town at street level on the evening before and after election day",
+   "visual": "Street level in a 'safe' district the day before the vote: the winner's banner is already up over the street (no name, no party symbol, only Yellow). Neighbours walk past it. Then a split street: on one side packed voters, on the other a cracked group separated by a line painted across the road. A quiet campaign office with nobody knocking on doors. Close-up: a ballot drops into a box; hold.",
+   "layout": "Landscape, full bleed; at most one short label per shot.",
+   "camera": "Medium shot with a slow dolly; cut to a wide; cut to a close-up of the ballot box",
+   "beats": [
+    {
+     "at": "p60",
+     "action": "The winner's banner already up before the vote"
+    },
+    {
+     "at": "p61",
+     "action": "Label: Result known before election day"
+    },
+    {
+     "at": "p63",
+     "action": "A line painted across the road splits the neighbours"
+    },
+    {
+     "at": "p64",
+     "action": "An empty campaign office"
+    },
+    {
+     "at": "p66",
+     "action": "Close-up: a ballot drops into the box"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "Result known before election day",
+     "claims": [
+      "C10"
+     ],
+     "role": "caption"
+    },
+    {
+     "text": "Packed · Cracked",
+     "claims": [
+      "C5",
+      "C6"
+     ],
+     "role": "label"
+    }
+   ],
+   "source_cards": [
+    {
+     "text": "Source: Brennan Center for Justice",
+     "claims": [
+      "C10"
+     ]
+    }
+   ],
+   "characters": [
+    {
+     "who": "Neighbours",
+     "depiction": "crowd"
+    },
+    {
+     "who": "A voter",
+     "depiction": "neutral_figure"
+    }
+   ],
+   "assets": [
+    {
+     "id": "town_perspective",
+     "kind": "component",
+     "status": "to_build",
+     "path": "episodes/002-gerrymandering/drafts/town-perspective-renderer.js",
+     "describes": "The invented town in perspective under a sky (from style test A v2), rebuilt on the approved 10 x 5 layout and voter colours.",
+     "generic_reason": "An openly invented town for a worked example; no real place is shown."
+    },
+    {
+     "id": "figures",
+     "kind": "component",
+     "status": "exists",
+     "component": "figure",
+     "describes": "Faceless neutral figures."
+    }
+   ],
+   "transition_in": "cut",
+   "hold_after": 0.4,
+   "illustration": true,
+   "sfx": [
+    "evening street tone",
+    "paint brush stroke",
+    "ballot drop on p66"
+   ]
+  },
+  {
+   "id": "s07_stop",
+   "title": "Can it be stopped?",
+   "paragraphs": {
+    "from": 67,
+    "to": 77
+   },
+   "purpose": "The remedies and their limits: independent commissions, rules, openness, courts (race yes, party no since 2019), odd shapes prove nothing.",
+   "setting": "A public hearing room; a courthouse exterior; a river town map",
+   "visual": "A public hearing room: a commission at a long table, draft maps on the wall, residents queuing at a microphone (faceless). Rules appear as three stamps on a draft map: SAME NUMBER OF PEOPLE, IN ONE PIECE, COMMUNITIES TOGETHER. A courthouse exterior with steps (generic, no real building): 'Race: courts can strike down'; '2019: party maps, no longer judged'. Then a map where a district bends along a river: an odd shape for a good reason.",
+   "layout": "Landscape, full bleed; stamps and short labels inside the scene.",
+   "camera": "Slow track along the hearing room; cut to a low wide of the courthouse; cut to an aerial of the river map",
+   "beats": [
+    {
+     "at": "p69",
+     "action": "Independent commission at the table"
+    },
+    {
+     "at": "p70",
+     "action": "Three rule stamps on the draft map"
+    },
+    {
+     "at": "p71",
+     "action": "Residents at the microphone; maps on the wall"
+    },
+    {
+     "at": "p72",
+     "action": "Courthouse: race claims can be heard"
+    },
+    {
+     "at": "p73",
+     "action": "2019: party maps no longer judged"
+    },
+    {
+     "at": "p74",
+     "action": "A district bends along the river"
+    },
+    {
+     "at": "p77",
+     "action": "Title: represent the people"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "Independent commission",
+     "claims": [
+      "C13"
+     ],
+     "role": "label"
+    },
+    {
+     "text": "Same number of people",
+     "claims": [
+      "C14"
+     ],
+     "role": "label"
+    },
+    {
+     "text": "In one piece",
+     "claims": [
+      "C14"
+     ],
+     "role": "label"
+    },
+    {
+     "text": "Communities together",
+     "claims": [
+      "C14"
+     ],
+     "role": "label"
+    },
+    {
+     "text": "Maps drawn by race: can be struck down",
+     "claims": [
+      "C12"
+     ],
+     "role": "caption"
+    },
+    {
+     "text": "2019: maps drawn for a party are no longer judged",
+     "claims": [
+      "C11"
+     ],
+     "role": "caption"
+    },
+    {
+     "text": "An odd shape alone proves nothing",
+     "claims": [
+      "C15"
+     ],
+     "role": "caption"
+    }
+   ],
+   "source_cards": [
+    {
+     "text": "Source: Supreme Court of the United States",
+     "claims": [
+      "C11",
+      "C12",
+      "C13"
+     ]
+    },
+    {
+     "text": "Source: Brennan Center for Justice; Wikipedia",
+     "claims": [
+      "C14",
+      "C15"
+     ]
+    }
+   ],
+   "characters": [
+    {
+     "who": "Commission members",
+     "depiction": "neutral_figure"
+    },
+    {
+     "who": "Residents",
+     "depiction": "crowd"
+    }
+   ],
+   "assets": [
+    {
+     "id": "figures",
+     "kind": "component",
+     "status": "exists",
+     "component": "figure",
+     "describes": "Faceless neutral figures."
+    },
+    {
+     "id": "generic_courthouse",
+     "kind": "component",
+     "status": "exists",
+     "component": "civicBuilding",
+     "describes": "A generic courthouse, not a real building.",
+     "generic_reason": "The point is about courts in general; no specific court building is shown."
+    }
+   ],
+   "transition_in": "cut",
+   "hold_after": 0.4,
+   "illustration": true,
+   "sfx": [
+    "room tone with murmur",
+    "stamp thuds on p70",
+    "outdoor tone"
+   ]
+  },
+  {
+   "id": "s08_india",
+   "title": "India redraws its lines",
+   "paragraphs": {
+    "from": 78,
+    "to": 99
+   },
+   "purpose": "Connect to India now: the freeze, the southern states' concern, the 2026 amendment (+50%, shares frozen), then the gerrymandering question inside states: who draws, what rules, and four questions to ask.",
+   "setting": "India: a generic Parliament exterior, the India map, then a Delimitation Commission public sitting",
+   "visual": "A generic Parliament building at dusk (as in episode 001); the vote passes. The real India map: a lock on 1971 seat shares; Kerala and Tamil Nadu highlighted; every state grows by 50% while each share stays the same. Then one state's constituency lines lift away, leaving a blank state map. A public sitting room: a chair at the head marked 'Chair: a Supreme Court judge (serving or former)', the Election Commission beside it; draft maps pinned on boards; people reading them and writing comments. The four questions appear one by one as cards pinned on the board.",
+   "layout": "Landscape, full bleed; India map shapes from real data only; four question cards in the hearing room.",
+   "camera": "Slow push on Parliament; cut to the India map with a slow drift; cut into the hearing room with a track along the boards",
+   "beats": [
+    {
+     "at": "p80",
+     "action": "Label: DELIMITATION"
+    },
+    {
+     "at": "p81",
+     "action": "1971 lock over the seat shares"
+    },
+    {
+     "at": "p82",
+     "action": "Kerala and Tamil Nadu highlighted"
+    },
+    {
+     "at": "p84",
+     "action": "Parliament: PASSED, December 2026"
+    },
+    {
+     "at": "p85",
+     "action": "Every state +50%"
+    },
+    {
+     "at": "p86",
+     "action": "Shares frozen until 2051"
+    },
+    {
+     "at": "p87",
+     "action": "Card: Not gerrymandering"
+    },
+    {
+     "at": "p89",
+     "action": "One state's lines lift away"
+    },
+    {
+     "at": "p91",
+     "action": "The Commission at its table"
+    },
+    {
+     "at": "p92",
+     "action": "Draft maps pinned up; people respond"
+    },
+    {
+     "at": "p94",
+     "action": "It becomes gerrymandering only if..."
+    },
+    {
+     "at": "p96",
+     "action": "Q1: same number of people?"
+    },
+    {
+     "at": "p97",
+     "action": "Q2: follow the land and known borders?"
+    },
+    {
+     "at": "p98",
+     "action": "Q3: can the public see and challenge?"
+    },
+    {
+     "at": "p99",
+     "action": "Q4: free from political pressure?"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "DELIMITATION",
+     "claims": [
+      "C16"
+     ],
+     "role": "label"
+    },
+    {
+     "text": "1971",
+     "claims": [
+      "C19"
+     ],
+     "role": "date"
+    },
+    {
+     "text": "Kerala · Tamil Nadu",
+     "claims": [
+      "C20"
+     ],
+     "role": "label"
+    },
+    {
+     "text": "PASSED · December 2026",
+     "claims": [
+      "C22"
+     ],
+     "role": "label"
+    },
+    {
+     "text": "+50% seats for every state",
+     "claims": [
+      "C23"
+     ],
+     "role": "figure"
+    },
+    {
+     "text": "Shares frozen until 2051",
+     "claims": [
+      "C24"
+     ],
+     "role": "figure"
+    },
+    {
+     "text": "Not gerrymandering",
+     "claims": [
+      "C16"
+     ],
+     "role": "caption"
+    },
+    {
+     "text": "Chair: a Supreme Court judge (serving or former)",
+     "claims": [
+      "C26"
+     ],
+     "role": "label"
+    },
+    {
+     "text": "Draft maps · public sittings",
+     "claims": [
+      "C27"
+     ],
+     "role": "label"
+    },
+    {
+     "text": "Same number of people?",
+     "claims": [],
+     "role": "caption"
+    },
+    {
+     "text": "Follow the land and known borders?",
+     "claims": [],
+     "role": "caption"
+    },
+    {
+     "text": "Can the public see and challenge?",
+     "claims": [],
+     "role": "caption"
+    },
+    {
+     "text": "Free from political pressure?",
+     "claims": [],
+     "role": "caption"
+    }
+   ],
+   "source_cards": [
+    {
+     "text": "Source: PRS Legislative Research",
+     "claims": [
+      "C22",
+      "C23",
+      "C24",
+      "C25",
+      "C26",
+      "C27"
+     ]
+    },
+    {
+     "text": "Source: The Hindu; Hindustan Times",
+     "claims": [
+      "C22"
+     ]
+    },
+    {
+     "text": "Source: Wikipedia",
+     "claims": [
+      "C16",
+      "C20"
+     ]
+    }
+   ],
+   "characters": [
+    {
+     "who": "Members of Parliament",
+     "depiction": "crowd"
+    },
+    {
+     "who": "Delimitation Commission members",
+     "depiction": "neutral_figure"
+    },
+    {
+     "who": "Members of the public",
+     "depiction": "crowd"
+    }
+   ],
+   "assets": [
+    {
+     "id": "india_states_map",
+     "kind": "component",
+     "status": "exists",
+     "component": "indiaMap",
+     "describes": "India's states from Natural Earth, borders as administered, disputed areas hatched, convention on screen (D7)."
+    },
+    {
+     "id": "generic_parliament",
+     "kind": "component",
+     "status": "exists",
+     "component": "civicBuilding",
+     "describes": "A generic Parliament building, as in episode 001.",
+     "generic_reason": "No real building's likeness is needed to show that Parliament voted."
+    },
+    {
+     "id": "constituency_mesh",
+     "kind": "component",
+     "status": "exists",
+     "component": "constituencyMesh",
+     "describes": "A generic constituency mesh inside one state outline; not real constituencies.",
+     "generic_reason": "The new constituencies have not been drawn yet."
+    },
+    {
+     "id": "figures",
+     "kind": "component",
+     "status": "exists",
+     "component": "figure",
+     "describes": "Faceless neutral figures."
+    }
+   ],
+   "transition_in": "fade",
+   "hold_after": 0.5,
+   "illustration": false,
+   "sfx": [
+    "chamber murmur",
+    "gavel on p84",
+    "paper pin on each question"
+   ]
+  },
+  {
+   "id": "s09_close",
+   "title": "The closing",
+   "paragraphs": {
+    "from": 100,
+    "to": 106
+   },
+   "purpose": "Close on the question: should politicians choose their voters, or voters their politicians?",
+   "setting": "The invented town at dusk, from the street to high above",
+   "visual": "Back in the perspective town at dusk, street lights coming on. The camera pulls back and up until the whole town and its five districts are visible. The Yellow and Red fade from the people; only the boundary lines remain, glowing. Fade to black; the final question on screen.",
+   "layout": "Landscape, full bleed; final question centred inside the safe zone.",
+   "camera": "One continuous pull-back and rise; hold on the lines; fade",
+   "beats": [
+    {
+     "at": "p100",
+     "action": "Pull back over the town at dusk"
+    },
+    {
+     "at": "p101",
+     "action": "The five districts visible"
+    },
+    {
+     "at": "p103",
+     "action": "Colours fade; only the lines remain"
+    },
+    {
+     "at": "p105",
+     "action": "Should politicians choose their voters?"
+    },
+    {
+     "at": "p106",
+     "action": "Or should voters choose their politicians?"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "Should politicians choose their voters?",
+     "claims": [],
+     "role": "title"
+    },
+    {
+     "text": "Or should voters choose their politicians?",
+     "claims": [],
+     "role": "title"
+    }
+   ],
+   "source_cards": [],
+   "characters": [
+    {
+     "who": "Voters of the invented town",
+     "depiction": "crowd"
+    }
+   ],
+   "assets": [
+    {
+     "id": "town_perspective",
+     "kind": "component",
+     "status": "to_build",
+     "path": "episodes/002-gerrymandering/drafts/town-perspective-renderer.js",
+     "describes": "The invented town in perspective under a sky (from style test A v2), rebuilt on the approved 10 x 5 layout and voter colours.",
+     "generic_reason": "An openly invented town for a worked example; no real place is shown."
+    }
+   ],
+   "transition_in": "fade",
+   "hold_after": 3.0,
+   "illustration": true,
+   "sfx": [
+    "dusk tone",
+    "single low note on p105"
+   ]
+  }
+ ]
+}

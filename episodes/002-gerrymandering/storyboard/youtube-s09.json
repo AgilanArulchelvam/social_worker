@@ -1,0 +1,18 @@
+{
+ "_about": "The closing stills test.",
+ "episode": "002-gerrymandering",
+ "format": "youtube-s09",
+ "script_version": "v1",
+ "scenes": [
+  {
+   "id": "s09_close",
+   "title": "The closing",
+   "paragraphs": {
+    "from": 100,
+    "to": 106
+   },
+   "transition_in": "cut",
+   "hold_after": 3.0
+  }
+ ]
+}
