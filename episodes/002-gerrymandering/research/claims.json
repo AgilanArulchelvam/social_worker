@@ -1,0 +1,287 @@
+{
+  "_about": "One entry per factual claim the script makes.",
+  "claims": [
+    {
+      "id": "C1",
+      "statement": "On 11 February 1812, Massachusetts Governor Elbridge Gerry signed into law a redistricting plan designed to keep his party in power.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S1",
+        "S6"
+      ],
+      "event_date": "1812-02-11"
+    },
+    {
+      "id": "C2",
+      "statement": "On 26 March 1812 the Boston Gazette published a cartoon of one redrawn district as a monster called the \"Gerry-mander\"; the name joined Gerry's surname and \"salamander\".",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S2",
+        "S4",
+        "S6"
+      ],
+      "event_date": "1812-03-26",
+      "conflicts": "The 2017 Library of Congress post credits the salamander comparison to the Gazette's editor; who first made it is not certain. The script says \"a newspaper cartoon\" and names no cartoonist."
+    },
+    {
+      "id": "C3",
+      "statement": "The redrawn districts were Massachusetts state senate districts.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S4",
+        "S7"
+      ]
+    },
+    {
+      "id": "C4",
+      "statement": "Gerry's party kept control of the legislature, but Gerry lost the 1812 governor's election to Caleb Strong.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S3",
+        "S5"
+      ]
+    },
+    {
+      "id": "C5",
+      "statement": "Packing concentrates a group of similar voters into as few districts as possible: they win those by big margins but their influence elsewhere is weakened.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S8",
+        "S19"
+      ]
+    },
+    {
+      "id": "C6",
+      "statement": "Cracking splits a group of voters across several districts so that they are too small a share to win any of them.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S9",
+        "S18"
+      ]
+    },
+    {
+      "id": "C7",
+      "statement": "In the United States, House and state legislative districts are redrawn after each ten-year census to reflect population changes; this is called redistricting.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S17",
+        "S24"
+      ]
+    },
+    {
+      "id": "C8",
+      "statement": "Gerrymandering has its biggest effect in first-past-the-post systems, where each district elects the candidate with the most votes.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S27"
+      ]
+    },
+    {
+      "id": "C9",
+      "statement": "In extreme cases, the party drawing the maps can win a majority of seats with a minority of the vote.",
+      "type": "interpretation",
+      "status": "interpretation",
+      "sources": [
+        "S22",
+        "S7"
+      ],
+      "notes": "Brennan Center's general statement; History.com's 1812 figure (about 49% of the vote, 29 of 40 seats) is an example."
+    },
+    {
+      "id": "C10",
+      "statement": "Gerrymandered maps can make results nearly certain even when voters' preferences shift (less competitive elections).",
+      "type": "interpretation",
+      "status": "interpretation",
+      "sources": [
+        "S23"
+      ],
+      "notes": "Brennan Center's view; the script presents it as a consequence experts describe, not as a measured fact."
+    },
+    {
+      "id": "C11",
+      "statement": "In Rucho v. Common Cause, decided 27 June 2019, the US Supreme Court held that partisan gerrymandering claims are political questions beyond the reach of the federal courts.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S15",
+        "S16",
+        "S20"
+      ],
+      "event_date": "2019-06-27"
+    },
+    {
+      "id": "C12",
+      "statement": "US federal courts can still strike down racial gerrymanders: in Cooper v. Harris (22 May 2017) the Supreme Court affirmed that two North Carolina congressional districts were unconstitutional.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S10",
+        "S11",
+        "S12"
+      ],
+      "event_date": "2017-05-22"
+    },
+    {
+      "id": "C13",
+      "statement": "Some US states use redistricting commissions independent of the state legislature; in 2015 the Supreme Court held Arizona's independent commission constitutional.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S26"
+      ],
+      "event_date": "2015"
+    },
+    {
+      "id": "C14",
+      "statement": "Common redistricting criteria include equal population, compact and contiguous districts, and keeping political units and communities together.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S25"
+      ]
+    },
+    {
+      "id": "C15",
+      "statement": "An odd district shape does not by itself prove gerrymandering: lines may follow rivers or city limits or keep communities together, and gerrymandered districts can look neat.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S20",
+        "S21"
+      ]
+    },
+    {
+      "id": "C16",
+      "statement": "India's Delimitation Commission redraws Lok Sabha and assembly constituency boundaries based on the census.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S13",
+        "S43"
+      ]
+    },
+    {
+      "id": "C17",
+      "statement": "Illustration: 50 voters split 25–25 into five districts of 10 can give 3–2 to either party or 4–1, depending only on the lines (e.g. pack 10 B voters into one district; the other four districts are 6A–4B, 6A–4B, 6A–4B, 7A–3B).",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S22",
+        "S7"
+      ],
+      "notes": "A worked arithmetic illustration, not a real election; the sources back the general point that lines can change seat results."
+    },
+    {
+      "id": "C18",
+      "statement": "According to History.com, in the 1812 Massachusetts state Senate election Gerry's party (the Jeffersonian Republicans) won 29 of the 40 seats with roughly 49 percent of the vote.",
+      "type": "statistic",
+      "status": "verified",
+      "sources": [
+        "S7"
+      ],
+      "single_source": true,
+      "notes": "Worded in the script as one account: \"According to one account... about half the votes... twenty-nine of the forty seats\"."
+    },
+    {
+      "id": "C19",
+      "statement": "The 42nd Amendment (1976) froze each state's number of Lok Sabha seats, based on the 1971 Census; the 84th Amendment (2001) extended the freeze until the first census after 2026.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S29",
+        "S30"
+      ]
+    },
+    {
+      "id": "C20",
+      "statement": "States that implemented family planning widely, such as Kerala and Tamil Nadu, would lose seats if seats followed population.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S40"
+      ]
+    },
+    {
+      "id": "C21",
+      "statement": "Southern states opposed population-based redistribution, arguing that it rewards higher population growth and penalises states that stabilised their population.",
+      "type": "interpretation",
+      "status": "interpretation",
+      "sources": [
+        "S41",
+        "S42",
+        "S28"
+      ]
+    },
+    {
+      "id": "C22",
+      "statement": "The Constitution (132nd Amendment) Bill was introduced in the Lok Sabha on 30 November 2026, passed the Lok Sabha on 1 December by 363 votes to 166, and passed the Rajya Sabha on 3 December by 177 votes to 65.",
+      "type": "statistic",
+      "status": "verified",
+      "sources": [
+        "S34",
+        "S36",
+        "S38",
+        "S37",
+        "S39"
+      ],
+      "event_date": "2026-12-03"
+    },
+    {
+      "id": "C23",
+      "statement": "The first delimitation after the Bill must raise every state's Lok Sabha seats by 50%.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S33"
+      ]
+    },
+    {
+      "id": "C24",
+      "statement": "Each state's share of Lok Sabha seats stays frozen until 2051, still reflecting the 1971 Census.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S31",
+        "S32"
+      ]
+    },
+    {
+      "id": "C25",
+      "statement": "Constituencies within each state would be redrawn using the latest census published when the Bill comes into force: the 2011 census if brought into force immediately.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S35"
+      ]
+    },
+    {
+      "id": "C26",
+      "statement": "The Delimitation (Second) Bill, 2026, passed by the Lok Sabha on 1 December and the Rajya Sabha on 3 December 2026, sets up a Delimitation Commission: a chairperson who is or was a Supreme Court judge (appointed by the central government), the Chief Election Commissioner or an Election Commissioner, and the state's Election Commissioner.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S44",
+        "S45"
+      ],
+      "event_date": "2026-12-03"
+    },
+    {
+      "id": "C27",
+      "statement": "Under the Bill the Commission tries to keep each constituency geographically compact, following physical features and administrative units, and publishes a draft report for every state, takes proposals and holds public sittings before finalising.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S46",
+        "S47"
+      ]
+    }
+  ]
+}
