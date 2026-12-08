@@ -47,21 +47,21 @@
       "configs": {},
       "tools": {},
       "outputs": {
-        "script/youtube": "67a292f0c7c0bee2f9716c98fe3cf8e44de836c29f8fcf2db410b7284f75bd3b"
+        "script/youtube": "b1e2d94c25ba29d37316838dc20c9b257bc3391560215ae5bee203911fcbebb8"
       },
-      "started": "2026-12-08T03:06:26+00:00",
-      "finished": "2026-12-08T03:06:26+00:00",
+      "started": "2026-12-08T12:13:21+00:00",
+      "finished": "2026-12-08T12:13:21+00:00",
       "error": null,
-      "attempts": 1,
+      "attempts": 2,
       "failures": 0,
       "provider": null,
       "cost": null
     },
     "storyboard:youtube": {
-      "status": "done",
-      "key": "d02fc94e7789a75c913aecbe1f88adae464d9e607c2c34436100392492829e34",
+      "status": "failed",
+      "key": "346094dfac16d80982a64b883281be2c920dfa4ba32c5cdc946851744f4eaf34",
       "inputs": {
-        "script/youtube": "67a292f0c7c0bee2f9716c98fe3cf8e44de836c29f8fcf2db410b7284f75bd3b",
+        "script/youtube": "b1e2d94c25ba29d37316838dc20c9b257bc3391560215ae5bee203911fcbebb8",
         "research": "65cf25ba45e82da9d1d9e79041376120f8200b31b6e8e5ad66d4937f27830aaf"
       },
       "configs": {
@@ -69,14 +69,12 @@
         "platforms": "33c2cd8ed561e0351955633c465013de4e76cd6c61c7ccf88ebe7e5188d826d1"
       },
       "tools": {},
-      "outputs": {
-        "storyboard/youtube.json": "4c0a27c0f91edb8bce956ba55f42069c7fb526b902c1e07451cf2e7c6baa57d7"
-      },
-      "started": "2026-12-08T11:44:35+00:00",
-      "finished": "2026-12-08T11:44:35+00:00",
-      "error": null,
-      "attempts": 1,
-      "failures": 0,
+      "outputs": {},
+      "started": "2026-12-08T12:13:34+00:00",
+      "finished": "2026-12-08T12:13:34+00:00",
+      "error": "StageFailed: storyboard check failed:\n  made from script v1, but the latest is v2: update it",
+      "attempts": 2,
+      "failures": 1,
       "provider": null,
       "cost": null
     }
@@ -96,7 +94,7 @@
     "script:youtube": {
       "subject": {
         "research": "65cf25ba45e82da9d1d9e79041376120f8200b31b6e8e5ad66d4937f27830aaf",
-        "script/youtube": "67a292f0c7c0bee2f9716c98fe3cf8e44de836c29f8fcf2db410b7284f75bd3b"
+        "script/youtube": "b1e2d94c25ba29d37316838dc20c9b257bc3391560215ae5bee203911fcbebb8"
       },
       "files": {
         "research/archive/brennan.txt": "70ae7497e2e09f6734a3b278cca18aa0275dae210e666e3b1549cc14f85d8f7b",
@@ -120,11 +118,12 @@
         "research/claims.json": "99dddfa11e3a80478e7705b379d18b293f214a87e8fcee12d57b7e22ca9edfa8",
         "research/research.md": "dcdf6a5257fc1d4486394885eca9bbc8c6396d5cdb4dbfa499f8c9629d80a72e",
         "research/sources.json": "82207ba3a713fe382b061d531ff0f7c7c5439ed7382b11e865cb3836ac82f5a7",
-        "script/youtube/v1.md": "1f1505d424742fcdd7ebb28e0fe7832d6c62925ad9db942572f51c1ed6b0ccd5"
+        "script/youtube/v1.md": "1f1505d424742fcdd7ebb28e0fe7832d6c62925ad9db942572f51c1ed6b0ccd5",
+        "script/youtube/v2.md": "b6b1fc63ace9892372bb4327c580774423f17403854522717dc9553ed3d49189"
       },
-      "at": "2026-12-08T03:06:26+00:00",
+      "at": "2026-12-08T12:13:30+00:00",
       "by": "creator",
-      "note": "Creator said 'Approved' in Claude Code session 8 Dec 2026, replying to: 'Do you approve the research and script v1 as they are now?' (v1 with the India scene)"
+      "note": "Creator replied 'Approved' in the Claude Code session chat on 8 Dec 2026 to script v2 (only change: p12 'how many elections' -> 'how elections')"
     },
     "storyboard:youtube": {
       "subject": {
@@ -230,6 +229,38 @@
       "stage": "storyboard:youtube",
       "by": "creator",
       "note": "The creator, Claude Code session 8 Dec 2026: 'Approved', after reviewing the silent animatic of all nine scenes (review/youtube/002-gerrymandering-animatic.mp4) and the stills sheets for Scenes 6-9; Scenes 1, 2 and 5 and the core map and packing/cracking scenes were approved earlier the same day"
+    },
+    {
+      "at": "2026-12-08T12:13:21+00:00",
+      "event": "started",
+      "stage": "script:youtube",
+      "attempt": 2
+    },
+    {
+      "at": "2026-12-08T12:13:21+00:00",
+      "event": "done",
+      "stage": "script:youtube",
+      "cost": null
+    },
+    {
+      "at": "2026-12-08T12:13:30+00:00",
+      "event": "approved",
+      "stage": "script:youtube",
+      "by": "creator",
+      "note": "Creator replied 'Approved' in the Claude Code session chat on 8 Dec 2026 to script v2 (only change: p12 'how many elections' -> 'how elections')"
+    },
+    {
+      "at": "2026-12-08T12:13:34+00:00",
+      "event": "started",
+      "stage": "storyboard:youtube",
+      "attempt": 2
+    },
+    {
+      "at": "2026-12-08T12:13:34+00:00",
+      "event": "failed",
+      "stage": "storyboard:youtube",
+      "error": "StageFailed: storyboard check failed:\n  made from script v1, but the latest is v2: update it",
+      "cost": null
     }
   ]
 }

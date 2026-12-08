@@ -1,0 +1,16 @@
+{
+  "_about": "Tone directions for the YouTube narration (sw/voice.py): eleven_v4 audio tags put before each paragraph's voiced text. Paragraph numbers as `sw script text --numbered`. Delivery only: the script's words are unchanged. Documentary storytelling: intrigue in the hook, clear and patient in the worked example, slower for 1812, even-handed and careful in the India section, quiet at the close.",
+  "script": "v2",
+  "paragraphs": {
+    "1": "[intrigued]", "4": "[serious]", "6": "[curious]", "8": "[firmly]", "9": "[thoughtfully]", "11": "[serious]",
+    "12": "[calmly]", "16": "[calmly]", "17": "[warmly]", "18": "[serious]", "20": "[firmly]",
+    "21": "[calmly]", "26": "[confidently]", "30": "[curious]", "34": "[intrigued]", "37": "[serious]",
+    "38": "[calmly]", "42": "[confidently]", "46": "[serious]", "49": "[thoughtfully]",
+    "50": "[warmly]", "51": "[slowly]", "53": "[intrigued]", "55": "[serious]", "57": "[thoughtfully]",
+    "58": "[thoughtfully]", "60": "[calmly]", "62": "[serious]", "65": "[warmly]", "66": "[thoughtfully]",
+    "67": "[curious]", "69": "[calmly]", "72": "[serious]", "74": "[thoughtfully]", "76": "[warmly]", "77": "[firmly]",
+    "78": "[serious]", "80": "[calmly]", "82": "[thoughtfully]", "84": "[serious]", "87": "[firmly]", "88": "[curious]",
+    "90": "[curious]", "91": "[calmly]", "93": "[thoughtfully]", "95": "[warmly]", "96": "[calmly]",
+    "100": "[softly]", "102": "[thoughtfully]", "104": "[slowly]", "105": "[serious]", "106": "[softly]"
+  }
+}
