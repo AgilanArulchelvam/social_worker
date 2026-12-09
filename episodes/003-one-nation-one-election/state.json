@@ -18,6 +18,158 @@
       "failures": 0,
       "provider": null,
       "cost": null
+    },
+    "research": {
+      "status": "done",
+      "key": "789fa8cd45ce2ec3433dae12e85174cb9d62a816f237a0421a18752420c89846",
+      "inputs": {
+        "topic.md": "5ec090319820ff0d71b2d56979a3c43866cea857a29827de09550fbfc3fbfa4b"
+      },
+      "configs": {},
+      "tools": {},
+      "outputs": {
+        "research": "3325bbc51c34f4f972d2e9f26140a403a52dce2008d13966d79b68f182eb007b"
+      },
+      "started": "2026-12-09T16:27:50+00:00",
+      "finished": "2026-12-09T16:27:50+00:00",
+      "error": null,
+      "attempts": 1,
+      "failures": 0,
+      "provider": null,
+      "cost": null
+    },
+    "script:youtube": {
+      "status": "done",
+      "key": "404a8943f33d3753f82c8dfa9198a5bdddd1b2f1739b56e8b3fbd065baf90af4",
+      "inputs": {
+        "research": "3325bbc51c34f4f972d2e9f26140a403a52dce2008d13966d79b68f182eb007b"
+      },
+      "configs": {},
+      "tools": {},
+      "outputs": {
+        "script/youtube": "8f9ef01b0a1e515d0070dc3aed45e92589e8bdd96d8afaf32c96a47f241a58e5"
+      },
+      "started": "2026-12-09T16:30:58+00:00",
+      "finished": "2026-12-09T16:30:58+00:00",
+      "error": null,
+      "attempts": 1,
+      "failures": 0,
+      "provider": null,
+      "cost": null
+    },
+    "script:reel": {
+      "status": "done",
+      "key": "1f7ddb54656af7eb49a436cb1ad91a3380866f794e148bf9ffb325119709f255",
+      "inputs": {
+        "research": "3325bbc51c34f4f972d2e9f26140a403a52dce2008d13966d79b68f182eb007b"
+      },
+      "configs": {},
+      "tools": {},
+      "outputs": {
+        "script/reel": "e10fab137aa8533b6ad2a362df66f630a33a143b6bb835281c35054d46a466f1"
+      },
+      "started": "2026-12-09T16:30:59+00:00",
+      "finished": "2026-12-09T16:30:59+00:00",
+      "error": null,
+      "attempts": 1,
+      "failures": 0,
+      "provider": null,
+      "cost": null
+    },
+    "script:reel-r2": {
+      "status": "done",
+      "key": "a3f17842fb3bc9288078fdd9ed9e0885e5a766d0003a3638b85af6b2c73edb77",
+      "inputs": {
+        "research": "3325bbc51c34f4f972d2e9f26140a403a52dce2008d13966d79b68f182eb007b"
+      },
+      "configs": {},
+      "tools": {},
+      "outputs": {
+        "script/reel-r2": "e010c993065cd94846b145a1193439316dfd37c6c8967a80b3952cea0e1a491c"
+      },
+      "started": "2026-12-09T16:30:59+00:00",
+      "finished": "2026-12-09T16:30:59+00:00",
+      "error": null,
+      "attempts": 1,
+      "failures": 0,
+      "provider": null,
+      "cost": null
+    },
+    "script:reel-r3": {
+      "status": "done",
+      "key": "8fb9538d7e8357177461aac77b6648e3c05ef3be9ffeb378a6dcaa387832000f",
+      "inputs": {
+        "research": "3325bbc51c34f4f972d2e9f26140a403a52dce2008d13966d79b68f182eb007b"
+      },
+      "configs": {},
+      "tools": {},
+      "outputs": {
+        "script/reel-r3": "8ef456f823fdee880456a3abac49c90054a63cf12208c2fb8eab44bdf0b7990e"
+      },
+      "started": "2026-12-09T16:31:14+00:00",
+      "finished": "2026-12-09T16:31:15+00:00",
+      "error": null,
+      "attempts": 2,
+      "failures": 0,
+      "provider": null,
+      "cost": null
+    },
+    "script:short": {
+      "status": "done",
+      "key": "839e6b8feb165575c4ee528cd9bae8b44ae498fc347daed9b5906620286991bc",
+      "inputs": {
+        "research": "3325bbc51c34f4f972d2e9f26140a403a52dce2008d13966d79b68f182eb007b"
+      },
+      "configs": {},
+      "tools": {},
+      "outputs": {
+        "script/short": "98f77b29a50bb4aaafca27e1c023bef04e4f79ba641db7a651d204b1413c0331"
+      },
+      "started": "2026-12-09T16:31:01+00:00",
+      "finished": "2026-12-09T16:31:01+00:00",
+      "error": null,
+      "attempts": 1,
+      "failures": 0,
+      "provider": null,
+      "cost": null
+    },
+    "script:short-s2": {
+      "status": "done",
+      "key": "bccb21b9f0ae4e54ac2ba85601ad5483667c6915dbf5e51ce8667954ec710a4a",
+      "inputs": {
+        "research": "3325bbc51c34f4f972d2e9f26140a403a52dce2008d13966d79b68f182eb007b"
+      },
+      "configs": {},
+      "tools": {},
+      "outputs": {
+        "script/short-s2": "3a1504d7532238314c1e45c360d0d4072cca9fc1b28ee93616680625d4760103"
+      },
+      "started": "2026-12-09T16:31:02+00:00",
+      "finished": "2026-12-09T16:31:02+00:00",
+      "error": null,
+      "attempts": 1,
+      "failures": 0,
+      "provider": null,
+      "cost": null
+    },
+    "script:short-s3": {
+      "status": "done",
+      "key": "c35643eee1d54288f54c3dfa16132ef31111576671a341eb7ee277947ed4b9bd",
+      "inputs": {
+        "research": "3325bbc51c34f4f972d2e9f26140a403a52dce2008d13966d79b68f182eb007b"
+      },
+      "configs": {},
+      "tools": {},
+      "outputs": {
+        "script/short-s3": "769e9278295f2ca9a051613ef5a7daef52e10c7ec373238a7a74f52d13694ac4"
+      },
+      "started": "2026-12-09T16:31:03+00:00",
+      "finished": "2026-12-09T16:31:03+00:00",
+      "error": null,
+      "attempts": 1,
+      "failures": 0,
+      "provider": null,
+      "cost": null
     }
   },
   "approvals": {
@@ -31,6 +183,251 @@
       "at": "2026-12-09T16:18:19+00:00",
       "by": "creator",
       "note": "Creator replied 'approved' in the Claude Code chat, 9 Dec 2026"
+    },
+    "script:youtube": {
+      "subject": {
+        "research": "3325bbc51c34f4f972d2e9f26140a403a52dce2008d13966d79b68f182eb007b",
+        "script/youtube": "8f9ef01b0a1e515d0070dc3aed45e92589e8bdd96d8afaf32c96a47f241a58e5"
+      },
+      "files": {
+        "research/archive/etv_ratify.txt": "95d5445dfce41c960db8ae45d350dc491090059315dc99b97add02a6932b7158",
+        "research/archive/gk_ratify.txt": "777277d046057eeb8151c2460d483e2173b4f31490fc2149c0367c9a0f8f69c2",
+        "research/archive/itv_ratify.txt": "8fec5c9ef3812c3314b9ee74c1840b732e08b4cbca9ba988ead8ad5f288a857e",
+        "research/archive/pib_hlc.txt": "a482076797153cdc4bbabd6b5e0ced9a35f916180d1a72eb69adfda9d8ddae2e",
+        "research/archive/prs129.txt": "ad385249480d38d0cb3cda5ac178e58750faa1b33eaeb1ac8da97a7ef2babab9",
+        "research/archive/prs132.txt": "8d8b398e7e48f3a7b3d1d2bbd148646c0359e8584afabe38a210b1c3cf744ecc",
+        "research/archive/prs_brief.txt": "5c417d7707482f76592b60fd3aedf86e34831b9f185fec1b129a712e879296c8",
+        "research/archive/prs_brief_page.txt": "86c8d01212745150b177b9bc4a64dce15bafcf1d484d817cb3fab84dd8df0094",
+        "research/archive/prs_del2.txt": "a0c8017388729905ed92be871125988ad437ee8b2bb4c8dd6b1a1be3ee34adbd",
+        "research/archive/prs_summary.txt": "57f352ac6d4eea6de512abd6f05753097765d47eab1a235bf7eff177000cf6ba",
+        "research/archive/repec_jce.txt": "d67c0774bd9599e4825c749c159c538670b5bf33cbd6052f47aa97cc3fa15343",
+        "research/archive/riksdagen.txt": "ea697fb40aab2a42d771cd8737e28d754610442595b9a518c811d0c7b01f53ca",
+        "research/archive/sanews_3ballots.txt": "ea3144aa387fab43b4ee0805ce596daec000b4ef27d7cf4665538f3ec54fbba0",
+        "research/archive/thursday.txt": "da5225e00a5acb302f43dcbcefb3b5816ce5c702d980f0a124f1f2e9af5c3444",
+        "research/archive/val2026.txt": "d3d864404056503d5032df8ff33ad6539f2169e09428d39ab547f793b2f65b93",
+        "research/archive/val_ballots.txt": "e4f1aa7206c9f2647c961dc6da49cdcf6f94cddb10f23271e1a384c16415b427",
+        "research/archive/val_general.txt": "061e6e9805e6782fa5d7ff4171c3f48af6be8971fa50cdf5c938c4f591ca9eb1",
+        "research/archive/wiki_1971.txt": "98db4388d9bab8925fc419688f5aed5efd6283c06c71b7321546e00afebebe3a",
+        "research/archive/wiki_onoe.txt": "07dae3191fba110b7cbb69826ac5cabffe24f12c9587ab1f1deb071647d2bf55",
+        "research/archive/wiki_saelect.txt": "e4546b03afa759395f60b864117fbb433e897ea1d8c0ae1f9a689bbf0067e5d2",
+        "research/claims.json": "f86395f13c39d08c1725645c6c3b71a4897be841f2e0a3fcd40d8bfd54b2428b",
+        "research/research.md": "92a219ec6dfaa249c23aab9fd206efc4fc053c1b6c6a2de55449ffb52a30ee08",
+        "research/sources.json": "4f8c156c2d1382684895f2ea1ec3b303b977535de1903a141aec95f22f99207a",
+        "script/youtube/v1.md": "b5fd0b61e84cc10820fb283714cd739b4596d5172a29710714624fd41cfd02d2"
+      },
+      "at": "2026-12-09T16:31:47+00:00",
+      "by": "creator",
+      "note": "Creator replied 'appeoved' (approved) in the Claude Code chat, 9 Dec 2026, to approving research and all seven v1 scripts"
+    },
+    "script:reel": {
+      "subject": {
+        "research": "3325bbc51c34f4f972d2e9f26140a403a52dce2008d13966d79b68f182eb007b",
+        "script/reel": "e10fab137aa8533b6ad2a362df66f630a33a143b6bb835281c35054d46a466f1"
+      },
+      "files": {
+        "research/archive/etv_ratify.txt": "95d5445dfce41c960db8ae45d350dc491090059315dc99b97add02a6932b7158",
+        "research/archive/gk_ratify.txt": "777277d046057eeb8151c2460d483e2173b4f31490fc2149c0367c9a0f8f69c2",
+        "research/archive/itv_ratify.txt": "8fec5c9ef3812c3314b9ee74c1840b732e08b4cbca9ba988ead8ad5f288a857e",
+        "research/archive/pib_hlc.txt": "a482076797153cdc4bbabd6b5e0ced9a35f916180d1a72eb69adfda9d8ddae2e",
+        "research/archive/prs129.txt": "ad385249480d38d0cb3cda5ac178e58750faa1b33eaeb1ac8da97a7ef2babab9",
+        "research/archive/prs132.txt": "8d8b398e7e48f3a7b3d1d2bbd148646c0359e8584afabe38a210b1c3cf744ecc",
+        "research/archive/prs_brief.txt": "5c417d7707482f76592b60fd3aedf86e34831b9f185fec1b129a712e879296c8",
+        "research/archive/prs_brief_page.txt": "86c8d01212745150b177b9bc4a64dce15bafcf1d484d817cb3fab84dd8df0094",
+        "research/archive/prs_del2.txt": "a0c8017388729905ed92be871125988ad437ee8b2bb4c8dd6b1a1be3ee34adbd",
+        "research/archive/prs_summary.txt": "57f352ac6d4eea6de512abd6f05753097765d47eab1a235bf7eff177000cf6ba",
+        "research/archive/repec_jce.txt": "d67c0774bd9599e4825c749c159c538670b5bf33cbd6052f47aa97cc3fa15343",
+        "research/archive/riksdagen.txt": "ea697fb40aab2a42d771cd8737e28d754610442595b9a518c811d0c7b01f53ca",
+        "research/archive/sanews_3ballots.txt": "ea3144aa387fab43b4ee0805ce596daec000b4ef27d7cf4665538f3ec54fbba0",
+        "research/archive/thursday.txt": "da5225e00a5acb302f43dcbcefb3b5816ce5c702d980f0a124f1f2e9af5c3444",
+        "research/archive/val2026.txt": "d3d864404056503d5032df8ff33ad6539f2169e09428d39ab547f793b2f65b93",
+        "research/archive/val_ballots.txt": "e4f1aa7206c9f2647c961dc6da49cdcf6f94cddb10f23271e1a384c16415b427",
+        "research/archive/val_general.txt": "061e6e9805e6782fa5d7ff4171c3f48af6be8971fa50cdf5c938c4f591ca9eb1",
+        "research/archive/wiki_1971.txt": "98db4388d9bab8925fc419688f5aed5efd6283c06c71b7321546e00afebebe3a",
+        "research/archive/wiki_onoe.txt": "07dae3191fba110b7cbb69826ac5cabffe24f12c9587ab1f1deb071647d2bf55",
+        "research/archive/wiki_saelect.txt": "e4546b03afa759395f60b864117fbb433e897ea1d8c0ae1f9a689bbf0067e5d2",
+        "research/claims.json": "f86395f13c39d08c1725645c6c3b71a4897be841f2e0a3fcd40d8bfd54b2428b",
+        "research/research.md": "92a219ec6dfaa249c23aab9fd206efc4fc053c1b6c6a2de55449ffb52a30ee08",
+        "research/sources.json": "4f8c156c2d1382684895f2ea1ec3b303b977535de1903a141aec95f22f99207a",
+        "script/reel/v1.md": "98e777e878189152074aa96fa58fdea74a9d1e1278a2b40bbe7c3c92380bb475"
+      },
+      "at": "2026-12-09T16:31:47+00:00",
+      "by": "creator",
+      "note": "Creator replied 'appeoved' (approved) in the Claude Code chat, 9 Dec 2026, to approving research and all seven v1 scripts"
+    },
+    "script:reel-r2": {
+      "subject": {
+        "research": "3325bbc51c34f4f972d2e9f26140a403a52dce2008d13966d79b68f182eb007b",
+        "script/reel-r2": "e010c993065cd94846b145a1193439316dfd37c6c8967a80b3952cea0e1a491c"
+      },
+      "files": {
+        "research/archive/etv_ratify.txt": "95d5445dfce41c960db8ae45d350dc491090059315dc99b97add02a6932b7158",
+        "research/archive/gk_ratify.txt": "777277d046057eeb8151c2460d483e2173b4f31490fc2149c0367c9a0f8f69c2",
+        "research/archive/itv_ratify.txt": "8fec5c9ef3812c3314b9ee74c1840b732e08b4cbca9ba988ead8ad5f288a857e",
+        "research/archive/pib_hlc.txt": "a482076797153cdc4bbabd6b5e0ced9a35f916180d1a72eb69adfda9d8ddae2e",
+        "research/archive/prs129.txt": "ad385249480d38d0cb3cda5ac178e58750faa1b33eaeb1ac8da97a7ef2babab9",
+        "research/archive/prs132.txt": "8d8b398e7e48f3a7b3d1d2bbd148646c0359e8584afabe38a210b1c3cf744ecc",
+        "research/archive/prs_brief.txt": "5c417d7707482f76592b60fd3aedf86e34831b9f185fec1b129a712e879296c8",
+        "research/archive/prs_brief_page.txt": "86c8d01212745150b177b9bc4a64dce15bafcf1d484d817cb3fab84dd8df0094",
+        "research/archive/prs_del2.txt": "a0c8017388729905ed92be871125988ad437ee8b2bb4c8dd6b1a1be3ee34adbd",
+        "research/archive/prs_summary.txt": "57f352ac6d4eea6de512abd6f05753097765d47eab1a235bf7eff177000cf6ba",
+        "research/archive/repec_jce.txt": "d67c0774bd9599e4825c749c159c538670b5bf33cbd6052f47aa97cc3fa15343",
+        "research/archive/riksdagen.txt": "ea697fb40aab2a42d771cd8737e28d754610442595b9a518c811d0c7b01f53ca",
+        "research/archive/sanews_3ballots.txt": "ea3144aa387fab43b4ee0805ce596daec000b4ef27d7cf4665538f3ec54fbba0",
+        "research/archive/thursday.txt": "da5225e00a5acb302f43dcbcefb3b5816ce5c702d980f0a124f1f2e9af5c3444",
+        "research/archive/val2026.txt": "d3d864404056503d5032df8ff33ad6539f2169e09428d39ab547f793b2f65b93",
+        "research/archive/val_ballots.txt": "e4f1aa7206c9f2647c961dc6da49cdcf6f94cddb10f23271e1a384c16415b427",
+        "research/archive/val_general.txt": "061e6e9805e6782fa5d7ff4171c3f48af6be8971fa50cdf5c938c4f591ca9eb1",
+        "research/archive/wiki_1971.txt": "98db4388d9bab8925fc419688f5aed5efd6283c06c71b7321546e00afebebe3a",
+        "research/archive/wiki_onoe.txt": "07dae3191fba110b7cbb69826ac5cabffe24f12c9587ab1f1deb071647d2bf55",
+        "research/archive/wiki_saelect.txt": "e4546b03afa759395f60b864117fbb433e897ea1d8c0ae1f9a689bbf0067e5d2",
+        "research/claims.json": "f86395f13c39d08c1725645c6c3b71a4897be841f2e0a3fcd40d8bfd54b2428b",
+        "research/research.md": "92a219ec6dfaa249c23aab9fd206efc4fc053c1b6c6a2de55449ffb52a30ee08",
+        "research/sources.json": "4f8c156c2d1382684895f2ea1ec3b303b977535de1903a141aec95f22f99207a",
+        "script/reel-r2/v1.md": "e06cfc185ba12dd86d98b074b822e475de4eb8c0802ebf1ce16fee0e84f77ce4"
+      },
+      "at": "2026-12-09T16:31:48+00:00",
+      "by": "creator",
+      "note": "Creator replied 'appeoved' (approved) in the Claude Code chat, 9 Dec 2026, to approving research and all seven v1 scripts"
+    },
+    "script:reel-r3": {
+      "subject": {
+        "research": "3325bbc51c34f4f972d2e9f26140a403a52dce2008d13966d79b68f182eb007b",
+        "script/reel-r3": "8ef456f823fdee880456a3abac49c90054a63cf12208c2fb8eab44bdf0b7990e"
+      },
+      "files": {
+        "research/archive/etv_ratify.txt": "95d5445dfce41c960db8ae45d350dc491090059315dc99b97add02a6932b7158",
+        "research/archive/gk_ratify.txt": "777277d046057eeb8151c2460d483e2173b4f31490fc2149c0367c9a0f8f69c2",
+        "research/archive/itv_ratify.txt": "8fec5c9ef3812c3314b9ee74c1840b732e08b4cbca9ba988ead8ad5f288a857e",
+        "research/archive/pib_hlc.txt": "a482076797153cdc4bbabd6b5e0ced9a35f916180d1a72eb69adfda9d8ddae2e",
+        "research/archive/prs129.txt": "ad385249480d38d0cb3cda5ac178e58750faa1b33eaeb1ac8da97a7ef2babab9",
+        "research/archive/prs132.txt": "8d8b398e7e48f3a7b3d1d2bbd148646c0359e8584afabe38a210b1c3cf744ecc",
+        "research/archive/prs_brief.txt": "5c417d7707482f76592b60fd3aedf86e34831b9f185fec1b129a712e879296c8",
+        "research/archive/prs_brief_page.txt": "86c8d01212745150b177b9bc4a64dce15bafcf1d484d817cb3fab84dd8df0094",
+        "research/archive/prs_del2.txt": "a0c8017388729905ed92be871125988ad437ee8b2bb4c8dd6b1a1be3ee34adbd",
+        "research/archive/prs_summary.txt": "57f352ac6d4eea6de512abd6f05753097765d47eab1a235bf7eff177000cf6ba",
+        "research/archive/repec_jce.txt": "d67c0774bd9599e4825c749c159c538670b5bf33cbd6052f47aa97cc3fa15343",
+        "research/archive/riksdagen.txt": "ea697fb40aab2a42d771cd8737e28d754610442595b9a518c811d0c7b01f53ca",
+        "research/archive/sanews_3ballots.txt": "ea3144aa387fab43b4ee0805ce596daec000b4ef27d7cf4665538f3ec54fbba0",
+        "research/archive/thursday.txt": "da5225e00a5acb302f43dcbcefb3b5816ce5c702d980f0a124f1f2e9af5c3444",
+        "research/archive/val2026.txt": "d3d864404056503d5032df8ff33ad6539f2169e09428d39ab547f793b2f65b93",
+        "research/archive/val_ballots.txt": "e4f1aa7206c9f2647c961dc6da49cdcf6f94cddb10f23271e1a384c16415b427",
+        "research/archive/val_general.txt": "061e6e9805e6782fa5d7ff4171c3f48af6be8971fa50cdf5c938c4f591ca9eb1",
+        "research/archive/wiki_1971.txt": "98db4388d9bab8925fc419688f5aed5efd6283c06c71b7321546e00afebebe3a",
+        "research/archive/wiki_onoe.txt": "07dae3191fba110b7cbb69826ac5cabffe24f12c9587ab1f1deb071647d2bf55",
+        "research/archive/wiki_saelect.txt": "e4546b03afa759395f60b864117fbb433e897ea1d8c0ae1f9a689bbf0067e5d2",
+        "research/claims.json": "f86395f13c39d08c1725645c6c3b71a4897be841f2e0a3fcd40d8bfd54b2428b",
+        "research/research.md": "92a219ec6dfaa249c23aab9fd206efc4fc053c1b6c6a2de55449ffb52a30ee08",
+        "research/sources.json": "4f8c156c2d1382684895f2ea1ec3b303b977535de1903a141aec95f22f99207a",
+        "script/reel-r3/v1.md": "ee9bebf0c0bcd2c83bc51a0030d09cee74d231036df8019984483eb3f868dbcb"
+      },
+      "at": "2026-12-09T16:31:49+00:00",
+      "by": "creator",
+      "note": "Creator replied 'appeoved' (approved) in the Claude Code chat, 9 Dec 2026, to approving research and all seven v1 scripts"
+    },
+    "script:short": {
+      "subject": {
+        "research": "3325bbc51c34f4f972d2e9f26140a403a52dce2008d13966d79b68f182eb007b",
+        "script/short": "98f77b29a50bb4aaafca27e1c023bef04e4f79ba641db7a651d204b1413c0331"
+      },
+      "files": {
+        "research/archive/etv_ratify.txt": "95d5445dfce41c960db8ae45d350dc491090059315dc99b97add02a6932b7158",
+        "research/archive/gk_ratify.txt": "777277d046057eeb8151c2460d483e2173b4f31490fc2149c0367c9a0f8f69c2",
+        "research/archive/itv_ratify.txt": "8fec5c9ef3812c3314b9ee74c1840b732e08b4cbca9ba988ead8ad5f288a857e",
+        "research/archive/pib_hlc.txt": "a482076797153cdc4bbabd6b5e0ced9a35f916180d1a72eb69adfda9d8ddae2e",
+        "research/archive/prs129.txt": "ad385249480d38d0cb3cda5ac178e58750faa1b33eaeb1ac8da97a7ef2babab9",
+        "research/archive/prs132.txt": "8d8b398e7e48f3a7b3d1d2bbd148646c0359e8584afabe38a210b1c3cf744ecc",
+        "research/archive/prs_brief.txt": "5c417d7707482f76592b60fd3aedf86e34831b9f185fec1b129a712e879296c8",
+        "research/archive/prs_brief_page.txt": "86c8d01212745150b177b9bc4a64dce15bafcf1d484d817cb3fab84dd8df0094",
+        "research/archive/prs_del2.txt": "a0c8017388729905ed92be871125988ad437ee8b2bb4c8dd6b1a1be3ee34adbd",
+        "research/archive/prs_summary.txt": "57f352ac6d4eea6de512abd6f05753097765d47eab1a235bf7eff177000cf6ba",
+        "research/archive/repec_jce.txt": "d67c0774bd9599e4825c749c159c538670b5bf33cbd6052f47aa97cc3fa15343",
+        "research/archive/riksdagen.txt": "ea697fb40aab2a42d771cd8737e28d754610442595b9a518c811d0c7b01f53ca",
+        "research/archive/sanews_3ballots.txt": "ea3144aa387fab43b4ee0805ce596daec000b4ef27d7cf4665538f3ec54fbba0",
+        "research/archive/thursday.txt": "da5225e00a5acb302f43dcbcefb3b5816ce5c702d980f0a124f1f2e9af5c3444",
+        "research/archive/val2026.txt": "d3d864404056503d5032df8ff33ad6539f2169e09428d39ab547f793b2f65b93",
+        "research/archive/val_ballots.txt": "e4f1aa7206c9f2647c961dc6da49cdcf6f94cddb10f23271e1a384c16415b427",
+        "research/archive/val_general.txt": "061e6e9805e6782fa5d7ff4171c3f48af6be8971fa50cdf5c938c4f591ca9eb1",
+        "research/archive/wiki_1971.txt": "98db4388d9bab8925fc419688f5aed5efd6283c06c71b7321546e00afebebe3a",
+        "research/archive/wiki_onoe.txt": "07dae3191fba110b7cbb69826ac5cabffe24f12c9587ab1f1deb071647d2bf55",
+        "research/archive/wiki_saelect.txt": "e4546b03afa759395f60b864117fbb433e897ea1d8c0ae1f9a689bbf0067e5d2",
+        "research/claims.json": "f86395f13c39d08c1725645c6c3b71a4897be841f2e0a3fcd40d8bfd54b2428b",
+        "research/research.md": "92a219ec6dfaa249c23aab9fd206efc4fc053c1b6c6a2de55449ffb52a30ee08",
+        "research/sources.json": "4f8c156c2d1382684895f2ea1ec3b303b977535de1903a141aec95f22f99207a",
+        "script/short/v1.md": "eff5191acbb5f562b74883703484c4733d2f26cbd2e75251c628a7d07bb0539d"
+      },
+      "at": "2026-12-09T16:31:51+00:00",
+      "by": "creator",
+      "note": "Creator replied 'appeoved' (approved) in the Claude Code chat, 9 Dec 2026, to approving research and all seven v1 scripts"
+    },
+    "script:short-s2": {
+      "subject": {
+        "research": "3325bbc51c34f4f972d2e9f26140a403a52dce2008d13966d79b68f182eb007b",
+        "script/short-s2": "3a1504d7532238314c1e45c360d0d4072cca9fc1b28ee93616680625d4760103"
+      },
+      "files": {
+        "research/archive/etv_ratify.txt": "95d5445dfce41c960db8ae45d350dc491090059315dc99b97add02a6932b7158",
+        "research/archive/gk_ratify.txt": "777277d046057eeb8151c2460d483e2173b4f31490fc2149c0367c9a0f8f69c2",
+        "research/archive/itv_ratify.txt": "8fec5c9ef3812c3314b9ee74c1840b732e08b4cbca9ba988ead8ad5f288a857e",
+        "research/archive/pib_hlc.txt": "a482076797153cdc4bbabd6b5e0ced9a35f916180d1a72eb69adfda9d8ddae2e",
+        "research/archive/prs129.txt": "ad385249480d38d0cb3cda5ac178e58750faa1b33eaeb1ac8da97a7ef2babab9",
+        "research/archive/prs132.txt": "8d8b398e7e48f3a7b3d1d2bbd148646c0359e8584afabe38a210b1c3cf744ecc",
+        "research/archive/prs_brief.txt": "5c417d7707482f76592b60fd3aedf86e34831b9f185fec1b129a712e879296c8",
+        "research/archive/prs_brief_page.txt": "86c8d01212745150b177b9bc4a64dce15bafcf1d484d817cb3fab84dd8df0094",
+        "research/archive/prs_del2.txt": "a0c8017388729905ed92be871125988ad437ee8b2bb4c8dd6b1a1be3ee34adbd",
+        "research/archive/prs_summary.txt": "57f352ac6d4eea6de512abd6f05753097765d47eab1a235bf7eff177000cf6ba",
+        "research/archive/repec_jce.txt": "d67c0774bd9599e4825c749c159c538670b5bf33cbd6052f47aa97cc3fa15343",
+        "research/archive/riksdagen.txt": "ea697fb40aab2a42d771cd8737e28d754610442595b9a518c811d0c7b01f53ca",
+        "research/archive/sanews_3ballots.txt": "ea3144aa387fab43b4ee0805ce596daec000b4ef27d7cf4665538f3ec54fbba0",
+        "research/archive/thursday.txt": "da5225e00a5acb302f43dcbcefb3b5816ce5c702d980f0a124f1f2e9af5c3444",
+        "research/archive/val2026.txt": "d3d864404056503d5032df8ff33ad6539f2169e09428d39ab547f793b2f65b93",
+        "research/archive/val_ballots.txt": "e4f1aa7206c9f2647c961dc6da49cdcf6f94cddb10f23271e1a384c16415b427",
+        "research/archive/val_general.txt": "061e6e9805e6782fa5d7ff4171c3f48af6be8971fa50cdf5c938c4f591ca9eb1",
+        "research/archive/wiki_1971.txt": "98db4388d9bab8925fc419688f5aed5efd6283c06c71b7321546e00afebebe3a",
+        "research/archive/wiki_onoe.txt": "07dae3191fba110b7cbb69826ac5cabffe24f12c9587ab1f1deb071647d2bf55",
+        "research/archive/wiki_saelect.txt": "e4546b03afa759395f60b864117fbb433e897ea1d8c0ae1f9a689bbf0067e5d2",
+        "research/claims.json": "f86395f13c39d08c1725645c6c3b71a4897be841f2e0a3fcd40d8bfd54b2428b",
+        "research/research.md": "92a219ec6dfaa249c23aab9fd206efc4fc053c1b6c6a2de55449ffb52a30ee08",
+        "research/sources.json": "4f8c156c2d1382684895f2ea1ec3b303b977535de1903a141aec95f22f99207a",
+        "script/short-s2/v1.md": "f9c3a7cc6cd03474b2afee7fc84b9a6ba0147d49728b5ed958e4e536616a84cf"
+      },
+      "at": "2026-12-09T16:31:53+00:00",
+      "by": "creator",
+      "note": "Creator replied 'appeoved' (approved) in the Claude Code chat, 9 Dec 2026, to approving research and all seven v1 scripts"
+    },
+    "script:short-s3": {
+      "subject": {
+        "research": "3325bbc51c34f4f972d2e9f26140a403a52dce2008d13966d79b68f182eb007b",
+        "script/short-s3": "769e9278295f2ca9a051613ef5a7daef52e10c7ec373238a7a74f52d13694ac4"
+      },
+      "files": {
+        "research/archive/etv_ratify.txt": "95d5445dfce41c960db8ae45d350dc491090059315dc99b97add02a6932b7158",
+        "research/archive/gk_ratify.txt": "777277d046057eeb8151c2460d483e2173b4f31490fc2149c0367c9a0f8f69c2",
+        "research/archive/itv_ratify.txt": "8fec5c9ef3812c3314b9ee74c1840b732e08b4cbca9ba988ead8ad5f288a857e",
+        "research/archive/pib_hlc.txt": "a482076797153cdc4bbabd6b5e0ced9a35f916180d1a72eb69adfda9d8ddae2e",
+        "research/archive/prs129.txt": "ad385249480d38d0cb3cda5ac178e58750faa1b33eaeb1ac8da97a7ef2babab9",
+        "research/archive/prs132.txt": "8d8b398e7e48f3a7b3d1d2bbd148646c0359e8584afabe38a210b1c3cf744ecc",
+        "research/archive/prs_brief.txt": "5c417d7707482f76592b60fd3aedf86e34831b9f185fec1b129a712e879296c8",
+        "research/archive/prs_brief_page.txt": "86c8d01212745150b177b9bc4a64dce15bafcf1d484d817cb3fab84dd8df0094",
+        "research/archive/prs_del2.txt": "a0c8017388729905ed92be871125988ad437ee8b2bb4c8dd6b1a1be3ee34adbd",
+        "research/archive/prs_summary.txt": "57f352ac6d4eea6de512abd6f05753097765d47eab1a235bf7eff177000cf6ba",
+        "research/archive/repec_jce.txt": "d67c0774bd9599e4825c749c159c538670b5bf33cbd6052f47aa97cc3fa15343",
+        "research/archive/riksdagen.txt": "ea697fb40aab2a42d771cd8737e28d754610442595b9a518c811d0c7b01f53ca",
+        "research/archive/sanews_3ballots.txt": "ea3144aa387fab43b4ee0805ce596daec000b4ef27d7cf4665538f3ec54fbba0",
+        "research/archive/thursday.txt": "da5225e00a5acb302f43dcbcefb3b5816ce5c702d980f0a124f1f2e9af5c3444",
+        "research/archive/val2026.txt": "d3d864404056503d5032df8ff33ad6539f2169e09428d39ab547f793b2f65b93",
+        "research/archive/val_ballots.txt": "e4f1aa7206c9f2647c961dc6da49cdcf6f94cddb10f23271e1a384c16415b427",
+        "research/archive/val_general.txt": "061e6e9805e6782fa5d7ff4171c3f48af6be8971fa50cdf5c938c4f591ca9eb1",
+        "research/archive/wiki_1971.txt": "98db4388d9bab8925fc419688f5aed5efd6283c06c71b7321546e00afebebe3a",
+        "research/archive/wiki_onoe.txt": "07dae3191fba110b7cbb69826ac5cabffe24f12c9587ab1f1deb071647d2bf55",
+        "research/archive/wiki_saelect.txt": "e4546b03afa759395f60b864117fbb433e897ea1d8c0ae1f9a689bbf0067e5d2",
+        "research/claims.json": "f86395f13c39d08c1725645c6c3b71a4897be841f2e0a3fcd40d8bfd54b2428b",
+        "research/research.md": "92a219ec6dfaa249c23aab9fd206efc4fc053c1b6c6a2de55449ffb52a30ee08",
+        "research/sources.json": "4f8c156c2d1382684895f2ea1ec3b303b977535de1903a141aec95f22f99207a",
+        "script/short-s3/v1.md": "d2fe48ffb90ff84f85ec01062fb39036f1f6b8157f86fc48c8f97f9524a7234e"
+      },
+      "at": "2026-12-09T16:31:53+00:00",
+      "by": "creator",
+      "note": "Creator replied 'appeoved' (approved) in the Claude Code chat, 9 Dec 2026, to approving research and all seven v1 scripts"
     }
   },
   "history": [
@@ -63,6 +460,163 @@
       "stage": "topic",
       "by": "creator",
       "note": "Creator replied 'approved' in the Claude Code chat, 9 Dec 2026"
+    },
+    {
+      "at": "2026-12-09T16:27:50+00:00",
+      "event": "started",
+      "stage": "research",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-09T16:27:50+00:00",
+      "event": "done",
+      "stage": "research",
+      "cost": null
+    },
+    {
+      "at": "2026-12-09T16:30:58+00:00",
+      "event": "started",
+      "stage": "script:youtube",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-09T16:30:58+00:00",
+      "event": "done",
+      "stage": "script:youtube",
+      "cost": null
+    },
+    {
+      "at": "2026-12-09T16:30:59+00:00",
+      "event": "started",
+      "stage": "script:reel",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-09T16:30:59+00:00",
+      "event": "done",
+      "stage": "script:reel",
+      "cost": null
+    },
+    {
+      "at": "2026-12-09T16:30:59+00:00",
+      "event": "started",
+      "stage": "script:reel-r2",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-09T16:30:59+00:00",
+      "event": "done",
+      "stage": "script:reel-r2",
+      "cost": null
+    },
+    {
+      "at": "2026-12-09T16:31:00+00:00",
+      "event": "started",
+      "stage": "script:reel-r3",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-09T16:31:00+00:00",
+      "event": "done",
+      "stage": "script:reel-r3",
+      "cost": null
+    },
+    {
+      "at": "2026-12-09T16:31:01+00:00",
+      "event": "started",
+      "stage": "script:short",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-09T16:31:01+00:00",
+      "event": "done",
+      "stage": "script:short",
+      "cost": null
+    },
+    {
+      "at": "2026-12-09T16:31:02+00:00",
+      "event": "started",
+      "stage": "script:short-s2",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-09T16:31:02+00:00",
+      "event": "done",
+      "stage": "script:short-s2",
+      "cost": null
+    },
+    {
+      "at": "2026-12-09T16:31:03+00:00",
+      "event": "started",
+      "stage": "script:short-s3",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-09T16:31:03+00:00",
+      "event": "done",
+      "stage": "script:short-s3",
+      "cost": null
+    },
+    {
+      "at": "2026-12-09T16:31:14+00:00",
+      "event": "started",
+      "stage": "script:reel-r3",
+      "attempt": 2
+    },
+    {
+      "at": "2026-12-09T16:31:15+00:00",
+      "event": "done",
+      "stage": "script:reel-r3",
+      "cost": null
+    },
+    {
+      "at": "2026-12-09T16:31:47+00:00",
+      "event": "approved",
+      "stage": "script:youtube",
+      "by": "creator",
+      "note": "Creator replied 'appeoved' (approved) in the Claude Code chat, 9 Dec 2026, to approving research and all seven v1 scripts"
+    },
+    {
+      "at": "2026-12-09T16:31:47+00:00",
+      "event": "approved",
+      "stage": "script:reel",
+      "by": "creator",
+      "note": "Creator replied 'appeoved' (approved) in the Claude Code chat, 9 Dec 2026, to approving research and all seven v1 scripts"
+    },
+    {
+      "at": "2026-12-09T16:31:48+00:00",
+      "event": "approved",
+      "stage": "script:reel-r2",
+      "by": "creator",
+      "note": "Creator replied 'appeoved' (approved) in the Claude Code chat, 9 Dec 2026, to approving research and all seven v1 scripts"
+    },
+    {
+      "at": "2026-12-09T16:31:49+00:00",
+      "event": "approved",
+      "stage": "script:reel-r3",
+      "by": "creator",
+      "note": "Creator replied 'appeoved' (approved) in the Claude Code chat, 9 Dec 2026, to approving research and all seven v1 scripts"
+    },
+    {
+      "at": "2026-12-09T16:31:51+00:00",
+      "event": "approved",
+      "stage": "script:short",
+      "by": "creator",
+      "note": "Creator replied 'appeoved' (approved) in the Claude Code chat, 9 Dec 2026, to approving research and all seven v1 scripts"
+    },
+    {
+      "at": "2026-12-09T16:31:53+00:00",
+      "event": "approved",
+      "stage": "script:short-s2",
+      "by": "creator",
+      "note": "Creator replied 'appeoved' (approved) in the Claude Code chat, 9 Dec 2026, to approving research and all seven v1 scripts"
+    },
+    {
+      "at": "2026-12-09T16:31:53+00:00",
+      "event": "approved",
+      "stage": "script:short-s3",
+      "by": "creator",
+      "note": "Creator replied 'appeoved' (approved) in the Claude Code chat, 9 Dec 2026, to approving research and all seven v1 scripts"
     }
   ]
 }

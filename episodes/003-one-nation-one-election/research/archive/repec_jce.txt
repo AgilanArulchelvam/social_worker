@@ -1,0 +1,88 @@
+https://econpapers.repec.org/RePEc:eee:jcecon:v:53:y:2025:i:4:p:916-936
+
+ 		 	 
+	 
+
+
+EconPapers Home
+About EconPapers
+
+Working Papers
+Journal Articles
+Books and Chapters
+Software Components
+
+Authors
+
+JEL codes
+New Economics Papers
+
+Advanced Search
+
+
+
+
+EconPapers FAQ
+Archive maintainers FAQ
+Cookies at EconPapers
+
+Format for printing
+
+The RePEc blog
+The RePEc plagiarism page
+
+	 	
+Synchronized elections strengthen party salience: Evidence from a decentralized democracy
+
+Vimal Balasubramaniam, Apurav Yash Bhatiya and Sabyasachi Das
+
+Journal of Comparative Economics, 2025, vol. 53, issue 4, 916-936
+
+Abstract: Voters participate in multiple elections across governance tiers, often on the same day. We investigate how synchronizing two salient elections influences voter behavior and electoral outcomes, leveraging variation in the timing of national and state elections in India. We find that synchronized elections, compared to closely timed but asynchronous elections, increase political parties’ salience among voters, boosting straight-ticket voting with a small increase in turnout. These effects result in a 21% higher probability of the same political party winning across tiers, without altering candidate composition. While synchronization significantly influences state government formation, it does not affect development outcomes. We provide suggestive evidence that voters’ cognitive constraints and increased party campaigning are likely mechanisms. A synchronized election design in decentralized democracies like India can therefore affect the relative importance of parties vis-a-vis candidates during elections and potentially shape the nature of political decentralization.
+
+Keywords: Candidate; Concurrent election; Decentralized democracy; Election design; Campaign; India; Party salience; Cognitive constraints; Voter behavior; Voting heuristics (search for similar items in EconPapers)
+Date: 2025
+References: View references in EconPapers View complete reference list from CitEc
+Citations:
+
+Downloads: (external link)
+http://www.sciencedirect.com/science/article/pii/S0147596725000551
+Full text may be restricted for ScienceDirect subscribers
+
+Related works:
+This item may be available elsewhere in EconPapers: Search for items with the same title.
+
+Export reference: BibTeX RIS (EndNote, ProCite, RefMan) HTML/Text
+
+Persistent link: https://EconPapers.repec.org/RePEc:eee:jcecon:v:53:y:2025:i:4:p:916-936
+
+DOI: 10.1016/j.jce.2025.07.004
+
+Access Statistics for this article
+
+Journal of Comparative Economics is currently edited by D. Berkowitz and G. Roland
+
+More articles in Journal of Comparative Economics from Elsevier
+Bibliographic data for series maintained by Catherine Liu (repec@elsevier.com).
+
+	
+ 
+Share
+
+
+
+This site is part of RePEc and all the data displayed here is part of the RePEc data set.
+
+Is your work missing from RePEc? Here is how to contribute.
+
+Questions or problems? Check the EconPapers FAQ or send mail to econpapers@oru.se.
+
+EconPapers is hosted by the School of Business at Örebro University.
+
+
+
+Page updated 2026-11-04
+	
+Handle: RePEc:eee:jcecon:v:53:y:2025:i:4:p:916-936
+
+			            		

@@ -1,13 +1,17 @@
 {
-  "id": "003-one-nation-one-election",
-  "slug": "one-nation-one-election",
-  "title": "One Nation, One Election: After Delimitation, What Next?",
-  "category": "politics",
-  "formats": [
-    "youtube",
-    "reel",
-    "short"
-  ],
-  "source": "creator",
-  "created": "2026-12-09T16:16:32+00:00"
+    "id":  "003-one-nation-one-election",
+    "slug":  "one-nation-one-election",
+    "title":  "One Nation, One Election: After Delimitation, What Next?",
+    "category":  "politics",
+    "formats":  [
+                    "youtube",
+                    "reel",
+                    "reel-r2",
+                    "reel-r3",
+                    "short",
+                    "short-s2",
+                    "short-s3"
+                ],
+    "source":  "creator",
+    "created":  "2026-12-09T16:16:32+00:00"
 }
