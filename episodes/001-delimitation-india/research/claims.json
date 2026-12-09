@@ -1,0 +1,458 @@
+{
+  "_about": "Every factual claim the script makes, with the sources that support it.",
+  "claims": [
+    {
+      "id": "C1",
+      "statement": "Tamil Nadu has 39 Lok Sabha seats.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S6"
+      ]
+    },
+    {
+      "id": "C2",
+      "statement": "Uttar Pradesh has 80 Lok Sabha seats.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S7"
+      ]
+    },
+    {
+      "id": "C3",
+      "statement": "The Constitution requires Lok Sabha seats to be allocated to states in proportion to population, with constituencies redrawn after each census.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "C4",
+      "statement": "Constituencies within each state should have roughly the same population.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S43"
+      ]
+    },
+    {
+      "id": "C5",
+      "statement": "India has had four Delimitation Commissions: 1952 (1951 Census), 1963 (1961 Census), 1973 (1971 Census) and 2002 (2001 Census).",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S29",
+        "S42"
+      ],
+      "conflicts": "Wikipedia's prose gives 1952, 1962, 1972 and 2002 (the years of the Delimitation Commission Acts); its table gives 1952, 1963, 1973 and 2002 for the commissions. The script uses the commission years and the census each used, which the table and PRS (S5, 2002) support."
+    },
+    {
+      "id": "C6",
+      "statement": "The 42nd Amendment (1976) froze each state's number of Lok Sabha seats, based on the 1971 Census, for 25 years.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S2",
+        "S3"
+      ],
+      "event_date": "1976"
+    },
+    {
+      "id": "C7",
+      "statement": "The 1976 freeze was done to motivate states to pursue population control policies.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S3",
+        "S2"
+      ]
+    },
+    {
+      "id": "C8",
+      "statement": "The 84th Amendment (2001) extended the freeze until the first census after 2026.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S2"
+      ],
+      "event_date": "2001"
+    },
+    {
+      "id": "C9",
+      "statement": "The freeze fixed each state's number of seats but did not stop boundaries within states being redrawn (the 87th Amendment, 2003, used the 2001 Census for boundaries).",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S4"
+      ]
+    },
+    {
+      "id": "C10",
+      "statement": "The fourth Delimitation Commission was constituted in 2002, used the 2001 Census, and its orders were finalised in 2008.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S5",
+        "S4",
+        "S29"
+      ]
+    },
+    {
+      "id": "C11",
+      "statement": "Each state's share of Lok Sabha seats is currently based on the 1971 Census.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S8"
+      ]
+    },
+    {
+      "id": "C12",
+      "statement": "Compared with projected 2027 population, PRS estimates the Bill gives Tamil Nadu 59 seats instead of 43, Kerala 30 instead of 21, Uttar Pradesh 120 instead of 137 and Bihar 60 instead of 75.",
+      "type": "statistic",
+      "status": "verified",
+      "sources": [
+        "S10"
+      ],
+      "single_source": true,
+      "notes": "PRS estimate using the National Commission on Population's 2020 projections; the script attributes it to PRS."
+    },
+    {
+      "id": "C13",
+      "statement": "The 106th Amendment (2023), the Nari Shakti Vandan Adhiniyam, reserves one-third of seats for women in the Lok Sabha and State Assemblies.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S13",
+        "S41"
+      ],
+      "event_date": "2023"
+    },
+    {
+      "id": "C14",
+      "statement": "Under the 2023 Act, the reservation starts only after the first census after the Act (the 2027 census) and a delimitation; the census reference date is 1 March 2027, and the reservation might not apply to the 2029 election.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S13",
+        "S14"
+      ]
+    },
+    {
+      "id": "C15",
+      "statement": "In April 2026 three delimitation Bills were introduced, including the Constitution (131st Amendment) Bill, 2026.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S15"
+      ],
+      "event_date": "2026-04"
+    },
+    {
+      "id": "C16",
+      "statement": "On 17 April 2026 the 131st Amendment Bill was defeated in the Lok Sabha, 298 votes to 230.",
+      "type": "statistic",
+      "status": "verified",
+      "sources": [
+        "S48",
+        "S33",
+        "S34",
+        "S35",
+        "S15"
+      ],
+      "event_date": "2026-04-17",
+      "notes": "PRS confirms the defeat (S15); the count is from Hindustan Times, LawStreet and Wikipedia. Official Lok Sabha record not read (sansad.in needs a browser)."
+    },
+    {
+      "id": "C17",
+      "statement": "The April Bills sought delimitation based on the 2011 Census.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S27",
+        "S15"
+      ]
+    },
+    {
+      "id": "C18",
+      "statement": "The two dependent April Bills were withdrawn on 30 November 2026.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S15"
+      ],
+      "event_date": "2026-11-30"
+    },
+    {
+      "id": "C19",
+      "statement": "On 30 November 2026 three Bills were introduced: the Constitution (132nd Amendment) Bill, the Delimitation (Second) Bill and the Union Territories Laws (Amendment) Second Bill, 2026.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S16",
+        "S21"
+      ],
+      "event_date": "2026-11-30"
+    },
+    {
+      "id": "C20",
+      "statement": "The first delimitation after the Bill must raise every state's Lok Sabha seats, and every Assembly's seats, by 50%.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S17"
+      ]
+    },
+    {
+      "id": "C21",
+      "statement": "The Lok Sabha's maximum size rises from 550 to 850 (815 from states, 35 from union territories).",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S18"
+      ]
+    },
+    {
+      "id": "C22",
+      "statement": "PRS calculates the Lok Sabha would have 824 seats: 543 increased by 50%, with odd numbers rounded up.",
+      "type": "statistic",
+      "status": "verified",
+      "sources": [
+        "S19"
+      ],
+      "single_source": true,
+      "notes": "PRS computation; the script attributes it to PRS."
+    },
+    {
+      "id": "C23",
+      "statement": "Each state's share of Lok Sabha seats stays frozen until 2051, still reflecting the 1971 Census, so shares remain largely unchanged.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S8",
+        "S9"
+      ]
+    },
+    {
+      "id": "C24",
+      "statement": "Women's reservation would start after the first delimitation under the Bill and last 15 years.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S20",
+        "S16"
+      ]
+    },
+    {
+      "id": "C25",
+      "statement": "A Constitution Amendment needs, in each House, a majority of the total membership and two-thirds of members present and voting.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S30"
+      ]
+    },
+    {
+      "id": "C26",
+      "statement": "The Lok Sabha passed the 132nd Amendment Bill on 1 December 2026 by 363 votes to 166.",
+      "type": "statistic",
+      "status": "verified",
+      "sources": [
+        "S44",
+        "S46",
+        "S36",
+        "S37",
+        "S21"
+      ],
+      "event_date": "2026-12-01",
+      "notes": "Date from PRS (S21); count from The Hindu, Hindustan Times, LiveLaw and The Pioneer. Official record not read."
+    },
+    {
+      "id": "C27",
+      "statement": "The Rajya Sabha passed the Bill on 3 December 2026 by 177 votes to 65.",
+      "type": "statistic",
+      "status": "verified",
+      "sources": [
+        "S45",
+        "S47",
+        "S38",
+        "S39",
+        "S21"
+      ],
+      "event_date": "2026-12-03",
+      "conflicts": "Some PTI-based reports (e.g. ThePrint) said the Rajya Sabha approved the bills by voice vote; LiveLaw and The Assam Tribune report a recorded 177-65. The two may describe different bills of the package. The Hindu, Hindustan Times, LiveLaw and The Assam Tribune all report 177-65; the script uses it.",
+      "notes": "Official record not read."
+    },
+    {
+      "id": "C28",
+      "statement": "Because it changes the representation of States in Parliament, the amendment must be ratified by at least half of the state legislatures (14 of 28) before presidential assent.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S31",
+        "S50",
+        "S49",
+        "S40"
+      ]
+    },
+    {
+      "id": "C29",
+      "statement": "After passage (and ratification), an amendment Bill is presented to the President for assent.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S32",
+        "S51",
+        "S40"
+      ]
+    },
+    {
+      "id": "C30",
+      "statement": "A new Delimitation Commission will publish draft reports and hold public sittings before finalising.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S28",
+        "S40"
+      ]
+    },
+    {
+      "id": "C31",
+      "statement": "Under the Bill, Tamil Nadu would have 59 seats; its share goes from 7.18% to 7.16% (PRS).",
+      "type": "statistic",
+      "status": "verified",
+      "sources": [
+        "S6"
+      ],
+      "single_source": true,
+      "notes": "PRS Table 1; the script attributes it to PRS."
+    },
+    {
+      "id": "C32",
+      "statement": "Under the April Bill, with the current Lok Sabha size, PRS estimated Tamil Nadu's seats would fall from 39 to 32.",
+      "type": "statistic",
+      "status": "verified",
+      "sources": [
+        "S26"
+      ],
+      "single_source": true
+    },
+    {
+      "id": "C33",
+      "statement": "PRS: Dr B. R. Ambedkar stated that the principle of \"one man, one vote and one vote, one value\" is the political principle of the Constitution.",
+      "type": "quotation",
+      "status": "verified",
+      "sources": [
+        "S12"
+      ],
+      "quote": "one man, one vote and one vote, one value",
+      "single_source": true,
+      "notes": "Quoted as PRS reports it; the script attributes it through PRS. A primary source (Constituent Assembly Debates) was not read."
+    },
+    {
+      "id": "C34",
+      "statement": "PRS estimates Tamil Nadu would be 32% over-represented and Bihar 22% under-represented relative to the national average.",
+      "type": "statistic",
+      "status": "verified",
+      "sources": [
+        "S11"
+      ],
+      "single_source": true
+    },
+    {
+      "id": "C35",
+      "statement": "Delimitation would use the latest census published when the Bill comes into force: 2011 if brought into force immediately, or the 2027 census if the government waits.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S24"
+      ]
+    },
+    {
+      "id": "C36",
+      "statement": "A larger Lok Sabha means less time for each MP to intervene, ask questions and raise issues (PRS analysis).",
+      "type": "interpretation",
+      "status": "interpretation",
+      "sources": [
+        "S22"
+      ]
+    },
+    {
+      "id": "C37",
+      "statement": "The permissible size of the Council of Ministers would rise from 81 to 123 (PRS).",
+      "type": "statistic",
+      "status": "verified",
+      "sources": [
+        "S23"
+      ],
+      "single_source": true
+    },
+    {
+      "id": "C38",
+      "statement": "With the Rajya Sabha unchanged, Rajya Sabha members get a smaller relative share in presidential and vice-presidential elections, and the Lok Sabha gains weight in joint sittings.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S25"
+      ]
+    },
+    {
+      "id": "C39",
+      "statement": "The Lok Sabha's existing strength is 543 seats, unchanged since the 1973 Commission.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S19",
+        "S29"
+      ]
+    },
+    {
+      "id": "C40",
+      "statement": "The 1976 freeze (42nd Amendment) was made during the Emergency.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S52"
+      ]
+    },
+    {
+      "id": "C41",
+      "statement": "States that implemented family planning widely, such as Kerala and Tamil Nadu, would lose seats if seats followed population, and states with higher fertility, such as Uttar Pradesh and Bihar, would gain them.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S53"
+      ]
+    },
+    {
+      "id": "C42",
+      "statement": "Southern states sharply opposed population-based redistribution, arguing that it rewards higher population growth and penalises states that stabilised their population.",
+      "type": "interpretation",
+      "status": "verified",
+      "sources": [
+        "S54",
+        "S55"
+      ]
+    },
+    {
+      "id": "C43",
+      "statement": "The Delimitation (Second) Bill and the Union Territories Laws (Amendment) Second Bill, 2026 also cleared Parliament.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S56"
+      ]
+    },
+    {
+      "id": "C44",
+      "statement": "The first delimitation after the Bill must raise the Lok Sabha seats of every state and union territory by 50%.",
+      "type": "fact",
+      "status": "verified",
+      "sources": [
+        "S57"
+      ]
+    }
+  ]
+}

@@ -146,5 +146,11 @@
     return p;
   };
 
+  // Load every font face before a scene measures text. document.fonts.ready alone only waits for
+  // faces already in use, so text measured before its face is first used would get a fallback.
+  SW.fontsReady = function () {
+    return Promise.all([...document.fonts].map((f) => f.load().catch(() => null))).then(() => document.fonts.ready);
+  };
+
   SW.components = SW.components || {};
 })();

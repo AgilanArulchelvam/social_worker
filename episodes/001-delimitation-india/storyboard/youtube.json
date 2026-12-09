@@ -1,0 +1,1375 @@
+{
+ "_about": "Storyboard (docs/VISUAL_STANDARD.md). Paragraph numbers: `sw script text <episode> --format youtube --numbered`.",
+ "episode": "001-delimitation-india",
+ "format": "youtube",
+ "script_version": "v4",
+ "scenes": [
+  {
+   "id": "s01_controversy",
+   "title": "The controversy",
+   "paragraphs": {
+    "from": 1,
+    "to": 6
+   },
+   "purpose": "Open on today's news and the debate; plant the question about a decision 50 years ago.",
+   "setting": "Abstract map and data space",
+   "visual": "Full India map with constituency lines drawing across it; the generic Parliament rises; two PASSED stamps; the south lights up; a year counter runs back from 2026 to 1971.",
+   "layout": "Landscape: picture on the left two-thirds, full bleed; text in a right-hand column inside the safe zone.",
+   "camera": "fast push-in, then hold",
+   "beats": [
+    {
+     "at": "p1",
+     "action": "PASSED stamps for both Houses"
+    },
+    {
+     "at": "p3",
+     "action": "Question: WHO GETS MORE REPRESENTATION?"
+    },
+    {
+     "at": "p4",
+     "action": "Southern states light up"
+    },
+    {
+     "at": "p6",
+     "action": "Counter rewinds 2026 → 1971"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "PASSED · LOK SABHA",
+     "claims": [
+      "C26"
+     ],
+     "role": "label"
+    },
+    {
+     "text": "PASSED · RAJYA SABHA",
+     "claims": [
+      "C27"
+     ],
+     "role": "label"
+    },
+    {
+     "text": "WHO GETS MORE REPRESENTATION?",
+     "claims": [],
+     "role": "title"
+    },
+    {
+     "text": "1971",
+     "claims": [
+      "C5"
+     ],
+     "role": "date"
+    }
+   ],
+   "source_cards": [
+    {
+     "text": "Source: PRS Legislative Research",
+     "claims": [
+      "C26",
+      "C27"
+     ]
+    }
+   ],
+   "characters": [],
+   "assets": [
+    {
+     "id": "india_states_map",
+     "kind": "component",
+     "status": "exists",
+     "component": "indiaMap",
+     "describes": "India's states from Natural Earth, borders as administered, disputed areas hatched, convention on screen (D7)."
+    },
+    {
+     "id": "constituency_mesh",
+     "kind": "component",
+     "status": "exists",
+     "component": "constituencyMesh"
+    },
+    {
+     "id": "parliament_generic",
+     "kind": "component",
+     "status": "exists",
+     "component": "civicBuilding",
+     "real_place": true,
+     "generic_reason": "No reference photos of the Parliament building are recorded yet; shown as the openly generic civic building, never labelled as the real one."
+    },
+    {
+     "id": "seat_counter",
+     "kind": "component",
+     "status": "exists",
+     "component": "counter"
+    },
+    {
+     "id": "source_card",
+     "kind": "component",
+     "status": "exists",
+     "component": "sourceCard"
+    }
+   ],
+   "transition_in": "cut",
+   "hold_after": 0.3,
+   "illustration": false
+  },
+  {
+   "id": "s02_1971",
+   "title": "The story begins in 1971",
+   "paragraphs": {
+    "from": 7,
+    "to": 12
+   },
+   "purpose": "Set up 1971: count everyone, seats follow people; then the worry that slowing growth could cost seats.",
+   "setting": "Abstract map and data space",
+   "visual": "Big 1971; India map filling with people dots; then the real map with Tamil Nadu and Kerala (family planning widely adopted) and Uttar Pradesh and Bihar (higher fertility), people dots growing faster in the north; 'Lose seats?'; a 1971 → 2026 timeline.",
+   "layout": "Landscape: picture on the left two-thirds, full bleed; text in a right-hand column inside the safe zone.",
+   "camera": "slow push-in",
+   "beats": [
+    {
+     "at": "p7",
+     "action": "Census: dots fill the map"
+    },
+    {
+     "at": "p8",
+     "action": "More people, more seats"
+    },
+    {
+     "at": "p10",
+     "action": "Real states: dots grow faster in UP and Bihar"
+    },
+    {
+     "at": "p11",
+     "action": "Lose seats?"
+    },
+    {
+     "at": "p12",
+     "action": "Timeline 1971 → 2026"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "CENSUS 1971",
+     "claims": [
+      "C5"
+     ],
+     "role": "date"
+    },
+    {
+     "text": "More people → more seats",
+     "claims": [
+      "C3"
+     ],
+     "role": "caption"
+    },
+    {
+     "text": "■ Family planning widely adopted",
+     "claims": [
+      "C41"
+     ],
+     "role": "label"
+    },
+    {
+     "text": "■ Higher fertility rates",
+     "claims": [
+      "C41"
+     ],
+     "role": "label"
+    },
+    {
+     "text": "Lose seats?",
+     "claims": [
+      "C41"
+     ],
+     "role": "caption"
+    },
+    {
+     "text": "The next 50 years",
+     "claims": [
+      "C6",
+      "C8"
+     ],
+     "role": "caption"
+    }
+   ],
+   "source_cards": [
+    {
+     "text": "Source: Wikipedia; PRS Legislative Research",
+     "claims": [
+      "C3",
+      "C5",
+      "C6",
+      "C8"
+     ]
+    },
+    {
+     "text": "Source: Wikipedia",
+     "claims": [
+      "C41"
+     ]
+    }
+   ],
+   "characters": [],
+   "assets": [
+    {
+     "id": "india_states_map",
+     "kind": "component",
+     "status": "exists",
+     "component": "indiaMap",
+     "describes": "India's states from Natural Earth, borders as administered, disputed areas hatched, convention on screen (D7)."
+    },
+    {
+     "id": "timeline",
+     "kind": "component",
+     "status": "exists",
+     "component": "timeline"
+    },
+    {
+     "id": "source_card",
+     "kind": "component",
+     "status": "exists",
+     "component": "sourceCard"
+    }
+   ],
+   "transition_in": "fade",
+   "hold_after": 0.3,
+   "illustration": false
+  },
+  {
+   "id": "s03_the_freeze",
+   "title": "The decision that froze representation",
+   "paragraphs": {
+    "from": 13,
+    "to": 23
+   },
+   "purpose": "1976: what was frozen (seats per state) and what was not (boundaries inside states).",
+   "setting": "Abstract map and data space",
+   "visual": "Calendar 1976 with '42nd Amendment, during the Emergency'; frost and a lock settle over the seat numbers of real states while people dots keep growing; a split card FROZEN / NOT FROZEN; one state's inner lines redraw in 2008; timeline 1976, 2001, 2008.",
+   "layout": "Landscape: picture on the left two-thirds, full bleed; text in a right-hand column inside the safe zone.",
+   "camera": "slow push-in",
+   "beats": [
+    {
+     "at": "p13",
+     "action": "1976 · 42nd Amendment · Emergency"
+    },
+    {
+     "at": "p14",
+     "action": "Lock over seat numbers"
+    },
+    {
+     "at": "p15",
+     "action": "Frozen vs not frozen"
+    },
+    {
+     "at": "p17",
+     "action": "Dots grow, numbers stay"
+    },
+    {
+     "at": "p19",
+     "action": "Why: family planning without losing seats"
+    },
+    {
+     "at": "p20",
+     "action": "2001: extended"
+    },
+    {
+     "at": "p21",
+     "action": "2008: lines inside a state redraw"
+    },
+    {
+     "at": "p23",
+     "action": "Question"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "1976 · 42nd Amendment",
+     "claims": [
+      "C6"
+     ],
+     "role": "date"
+    },
+    {
+     "text": "During the Emergency",
+     "claims": [
+      "C40"
+     ],
+     "role": "caption"
+    },
+    {
+     "text": "Uttar Pradesh: 80 seats",
+     "claims": [
+      "C2"
+     ],
+     "role": "label"
+    },
+    {
+     "text": "Tamil Nadu: 39 seats",
+     "claims": [
+      "C1"
+     ],
+     "role": "label"
+    },
+    {
+     "text": "FROZEN: seats per state",
+     "claims": [
+      "C6",
+      "C9"
+     ],
+     "role": "caption"
+    },
+    {
+     "text": "NOT FROZEN: lines inside a state",
+     "claims": [
+      "C9"
+     ],
+     "role": "caption"
+    },
+    {
+     "text": "Why? So family planning wouldn't cost seats",
+     "claims": [
+      "C7"
+     ],
+     "role": "caption"
+    },
+    {
+     "text": "2001: freeze extended to the first Census after 2026",
+     "claims": [
+      "C8"
+     ],
+     "role": "caption"
+    },
+    {
+     "text": "2008: lines redrawn with the 2001 Census",
+     "claims": [
+      "C9",
+      "C10"
+     ],
+     "role": "caption"
+    },
+    {
+     "text": "Seats per state: still 1971 numbers",
+     "claims": [
+      "C11"
+     ],
+     "role": "caption"
+    }
+   ],
+   "source_cards": [
+    {
+     "text": "Source: PRS Legislative Research",
+     "claims": [
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "C11"
+     ]
+    },
+    {
+     "text": "Source: Wikipedia",
+     "claims": [
+      "C40"
+     ]
+    }
+   ],
+   "characters": [],
+   "assets": [
+    {
+     "id": "india_states_map",
+     "kind": "component",
+     "status": "exists",
+     "component": "indiaMap",
+     "describes": "India's states from Natural Earth, borders as administered, disputed areas hatched, convention on screen (D7)."
+    },
+    {
+     "id": "freeze_lock",
+     "kind": "component",
+     "status": "exists",
+     "component": "freezeLock"
+    },
+    {
+     "id": "constituency_mesh",
+     "kind": "component",
+     "status": "exists",
+     "component": "constituencyMesh"
+    },
+    {
+     "id": "timeline",
+     "kind": "component",
+     "status": "exists",
+     "component": "timeline"
+    },
+    {
+     "id": "seat_counter",
+     "kind": "component",
+     "status": "exists",
+     "component": "counter"
+    },
+    {
+     "id": "source_card",
+     "kind": "component",
+     "status": "exists",
+     "component": "sourceCard"
+    }
+   ],
+   "transition_in": "push",
+   "hold_after": 0.3,
+   "illustration": false
+  },
+  {
+   "id": "s04_what_is_delimitation",
+   "title": "What is delimitation?",
+   "paragraphs": {
+    "from": 24,
+    "to": 30
+   },
+   "purpose": "Define the word on a real state outline: 10 example areas, unequal sizes, redrawn equal.",
+   "setting": "Abstract map and data space",
+   "visual": "The word DELIMITATION; Karnataka's real outline cut into 10 example areas (labelled: real outline, imagined lines and numbers); two labelled 10 lakh and 30 lakh; the lines move until the areas hold similar numbers; then the real map shows seats per state.",
+   "layout": "Landscape: picture on the left two-thirds, full bleed; text in a right-hand column inside the safe zone.",
+   "camera": "slow push-in",
+   "beats": [
+    {
+     "at": "p24",
+     "action": "The word"
+    },
+    {
+     "at": "p26",
+     "action": "10 constituencies, 1 MP each"
+    },
+    {
+     "at": "p27",
+     "action": "10 lakh vs 30 lakh"
+    },
+    {
+     "at": "p28",
+     "action": "Redraw to equal"
+    },
+    {
+     "at": "p29",
+     "action": "Seats per state on the real map"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "DELIMITATION",
+     "claims": [
+      "C3"
+     ],
+     "role": "title"
+    },
+    {
+     "text": "Drawing the lines, and sharing out the seats",
+     "claims": [
+      "C3"
+     ],
+     "role": "caption"
+    },
+    {
+     "text": "Example only: real outline, imagined lines and numbers",
+     "claims": [],
+     "role": "label",
+     "hypothetical": true
+    },
+    {
+     "text": "10 lakh people",
+     "claims": [],
+     "role": "label",
+     "hypothetical": true
+    },
+    {
+     "text": "30 lakh people",
+     "claims": [],
+     "role": "label",
+     "hypothetical": true
+    },
+    {
+     "text": "Redraw: similar populations",
+     "claims": [
+      "C4"
+     ],
+     "role": "caption"
+    },
+    {
+     "text": "It can also change seats per state",
+     "claims": [
+      "C3"
+     ],
+     "role": "caption"
+    }
+   ],
+   "source_cards": [
+    {
+     "text": "Source: PRS Legislative Research",
+     "claims": [
+      "C3",
+      "C4"
+     ]
+    }
+   ],
+   "characters": [],
+   "assets": [
+    {
+     "id": "real_state_divided",
+     "kind": "component",
+     "status": "exists",
+     "component": "realState",
+     "describes": "A real state's outline (data/india.js) filled with people and divided into example areas. No invented states (the creator, 3 Dec)."
+    },
+    {
+     "id": "india_states_map",
+     "kind": "component",
+     "status": "exists",
+     "component": "indiaMap",
+     "describes": "India's states from Natural Earth, borders as administered, disputed areas hatched, convention on screen (D7)."
+    },
+    {
+     "id": "source_card",
+     "kind": "component",
+     "status": "exists",
+     "component": "sourceCard"
+    }
+   ],
+   "transition_in": "fade",
+   "hold_after": 0.3,
+   "illustration": false
+  },
+  {
+   "id": "s05_south",
+   "title": "Why are southern states concerned?",
+   "paragraphs": {
+    "from": 31,
+    "to": 40
+   },
+   "purpose": "The North–South debate on real states, then both principles on a scale.",
+   "setting": "Abstract map and data space",
+   "visual": "Real map: Tamil Nadu and Kerala teal, Uttar Pradesh and Bihar ochre; legend; arrows show which way shares would move if seats followed population; the southern question as a card; the other side; a balance scale.",
+   "layout": "Landscape: picture on the left two-thirds, full bleed; text in a right-hand column inside the safe zone.",
+   "camera": "slow push-in",
+   "beats": [
+    {
+     "at": "p32",
+     "action": "Colour the four states + legend"
+    },
+    {
+     "at": "p34",
+     "action": "Arrows: shares move"
+    },
+    {
+     "at": "p35",
+     "action": "Southern question"
+    },
+    {
+     "at": "p37",
+     "action": "Other side"
+    },
+    {
+     "at": "p39",
+     "action": "Balance scale"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "Family planning widely adopted",
+     "claims": [
+      "C41"
+     ],
+     "role": "label"
+    },
+    {
+     "text": "Higher fertility rates",
+     "claims": [
+      "C41"
+     ],
+     "role": "label"
+    },
+    {
+     "text": "If seats followed population:",
+     "claims": [
+      "C41"
+     ],
+     "role": "caption"
+    },
+    {
+     "text": "Why lose influence for controlling population?",
+     "claims": [
+      "C42"
+     ],
+     "role": "caption"
+    },
+    {
+     "text": "More people, more representatives?",
+     "claims": [],
+     "role": "caption"
+    },
+    {
+     "text": "Equal citizens",
+     "claims": [],
+     "role": "label"
+    },
+    {
+     "text": "Fair to states",
+     "claims": [],
+     "role": "label"
+    }
+   ],
+   "source_cards": [
+    {
+     "text": "Source: Wikipedia; LawStreet Journal",
+     "claims": [
+      "C41",
+      "C42"
+     ]
+    }
+   ],
+   "characters": [],
+   "assets": [
+    {
+     "id": "india_states_map",
+     "kind": "component",
+     "status": "exists",
+     "component": "indiaMap",
+     "describes": "India's states from Natural Earth, borders as administered, disputed areas hatched, convention on screen (D7)."
+    },
+    {
+     "id": "balance_scale",
+     "kind": "component",
+     "status": "exists",
+     "component": "balanceScale"
+    },
+    {
+     "id": "source_card",
+     "kind": "component",
+     "status": "exists",
+     "component": "sourceCard"
+    }
+   ],
+   "transition_in": "fade",
+   "hold_after": 0.3,
+   "illustration": false
+  },
+  {
+   "id": "s06_2026_proposal",
+   "title": "What has the government proposed in 2026?",
+   "paragraphs": {
+    "from": 41,
+    "to": 58
+   },
+   "purpose": "The two attempts, then the three changes: 50% more seats (850 maximum vs about 824 elected), shares kept to 2051, women's reservation.",
+   "setting": "Abstract map and data space",
+   "visual": "Document cards: April Bill struck through (298–230, short of two-thirds), November package of three bills; +50%; counter 550 → 850 labelled MAXIMUM; a chamber of about 824 dots labelled ELECTED (PRS); a cake that grows with Tamil Nadu's slice the same; 100 seats with 33 lit; a two-step trigger timeline.",
+   "layout": "Landscape: picture on the left two-thirds, full bleed; text in a right-hand column inside the safe zone.",
+   "camera": "slow push-in",
+   "beats": [
+    {
+     "at": "p42",
+     "action": "April 2026 Bill"
+    },
+    {
+     "at": "p43",
+     "action": "Defeated 298–230"
+    },
+    {
+     "at": "p45",
+     "action": "30 Nov: three bills"
+    },
+    {
+     "at": "p47",
+     "action": "+50% seats card"
+    },
+    {
+     "at": "p48",
+     "action": "550 → 850 maximum"
+    },
+    {
+     "at": "p50",
+     "action": "About 824 elected (PRS)"
+    },
+    {
+     "at": "p52",
+     "action": "Shares kept until 2051"
+    },
+    {
+     "at": "p53",
+     "action": "Bigger cake, same slices"
+    },
+    {
+     "at": "p56",
+     "action": "33% for women"
+    },
+    {
+     "at": "p57",
+     "action": "New trigger"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "April 2026: Constitution (131st Amendment) Bill",
+     "claims": [
+      "C15"
+     ],
+     "role": "label"
+    },
+    {
+     "text": "298–230: short of two-thirds",
+     "claims": [
+      "C16",
+      "C25"
+     ],
+     "role": "caption"
+    },
+    {
+     "text": "Related bills withdrawn",
+     "claims": [
+      "C18"
+     ],
+     "role": "caption"
+    },
+    {
+     "text": "30 Nov 2026: three new bills",
+     "claims": [
+      "C19"
+     ],
+     "role": "caption"
+    },
+    {
+     "text": "+50% seats: Lok Sabha and Assemblies",
+     "claims": [
+      "C20"
+     ],
+     "role": "figure"
+    },
+    {
+     "text": "Maximum: 550 → 850",
+     "claims": [
+      "C21"
+     ],
+     "role": "figure"
+    },
+    {
+     "text": "About 824 elected seats (PRS)",
+     "claims": [
+      "C22"
+     ],
+     "role": "figure"
+    },
+    {
+     "text": "Every state and UT +50%",
+     "claims": [
+      "C44"
+     ],
+     "role": "caption"
+    },
+    {
+     "text": "Shares kept until 2051",
+     "claims": [
+      "C23"
+     ],
+     "role": "caption"
+    },
+    {
+     "text": "Tamil Nadu: 39 → 59 · share 7.18% → 7.16%",
+     "claims": [
+      "C31"
+     ],
+     "role": "figure"
+    },
+    {
+     "text": "33% of seats for women",
+     "claims": [
+      "C13"
+     ],
+     "role": "figure"
+    },
+    {
+     "text": "2023 law: after the next Census + delimitation",
+     "claims": [
+      "C14"
+     ],
+     "role": "caption"
+    },
+    {
+     "text": "New: after the first delimitation under this Bill · 15 years",
+     "claims": [
+      "C24"
+     ],
+     "role": "caption"
+    }
+   ],
+   "source_cards": [
+    {
+     "text": "Source: PRS Legislative Research",
+     "claims": [
+      "C15",
+      "C16",
+      "C19",
+      "C20",
+      "C21",
+      "C22",
+      "C23",
+      "C24",
+      "C31",
+      "C44"
+     ]
+    },
+    {
+     "text": "Source: LawStreet Journal; PRS Legislative Research",
+     "claims": [
+      "C13",
+      "C18"
+     ]
+    }
+   ],
+   "characters": [],
+   "assets": [
+    {
+     "id": "document_card",
+     "kind": "component",
+     "status": "exists",
+     "component": "documentCard"
+    },
+    {
+     "id": "seat_counter",
+     "kind": "component",
+     "status": "exists",
+     "component": "counter"
+    },
+    {
+     "id": "hemicycle",
+     "kind": "component",
+     "status": "exists",
+     "component": "hemicycle"
+    },
+    {
+     "id": "cake_motif",
+     "kind": "component",
+     "status": "exists",
+     "component": "cake"
+    },
+    {
+     "id": "timeline",
+     "kind": "component",
+     "status": "exists",
+     "component": "timeline"
+    },
+    {
+     "id": "source_card",
+     "kind": "component",
+     "status": "exists",
+     "component": "sourceCard"
+    }
+   ],
+   "transition_in": "push",
+   "hold_after": 0.3,
+   "illustration": false
+  },
+  {
+   "id": "s07_parliament",
+   "title": "What happened in Parliament?",
+   "paragraphs": {
+    "from": 59,
+    "to": 69
+   },
+   "purpose": "What a special majority is, the two votes, then what is still to come.",
+   "setting": "Abstract map and data space",
+   "visual": "Two bars explaining a special majority; vote boards for the Lok Sabha (363–166, 1 Dec) and Rajya Sabha (177–65, 3 Dec); three bill checkmarks; a grid of 28 states with 14 needed; the President; 'then delimitation begins'.",
+   "layout": "Landscape: picture on the left two-thirds, full bleed; text in a right-hand column inside the safe zone.",
+   "camera": "slow push-in",
+   "beats": [
+    {
+     "at": "p60",
+     "action": "Special majority bars"
+    },
+    {
+     "at": "p61",
+     "action": "Lok Sabha board"
+    },
+    {
+     "at": "p63",
+     "action": "Rajya Sabha board"
+    },
+    {
+     "at": "p64",
+     "action": "All three bills ✓"
+    },
+    {
+     "at": "p67",
+     "action": "28 states, 14 needed"
+    },
+    {
+     "at": "p68",
+     "action": "President"
+    },
+    {
+     "at": "p69",
+     "action": "Then delimitation"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "Special majority",
+     "claims": [
+      "C25"
+     ],
+     "role": "title"
+    },
+    {
+     "text": "More than half of all members",
+     "claims": [
+      "C25"
+     ],
+     "role": "caption"
+    },
+    {
+     "text": "Two-thirds of those voting",
+     "claims": [
+      "C25"
+     ],
+     "role": "caption"
+    },
+    {
+     "text": "Three bills: all passed",
+     "claims": [
+      "C27",
+      "C43"
+     ],
+     "role": "caption"
+    },
+    {
+     "text": "States: 14 of 28 must ratify",
+     "claims": [
+      "C28"
+     ],
+     "role": "caption"
+    },
+    {
+     "text": "Then: the President's assent",
+     "claims": [
+      "C29"
+     ],
+     "role": "caption"
+    },
+    {
+     "text": "Then: a new Delimitation Commission",
+     "claims": [
+      "C30"
+     ],
+     "role": "caption"
+    }
+   ],
+   "source_cards": [
+    {
+     "text": "Source: Hindustan Times; LiveLaw; The Hindu; PRS",
+     "claims": [
+      "C26",
+      "C27"
+     ]
+    },
+    {
+     "text": "Source: Hindustan Times; The Assam Tribune",
+     "claims": [
+      "C28",
+      "C43"
+     ]
+    }
+   ],
+   "characters": [],
+   "assets": [
+    {
+     "id": "vote_board",
+     "kind": "component",
+     "status": "exists",
+     "component": "voteBoard"
+    },
+    {
+     "id": "checklist",
+     "kind": "component",
+     "status": "exists",
+     "component": "checklist"
+    },
+    {
+     "id": "parliament_generic",
+     "kind": "component",
+     "status": "exists",
+     "component": "civicBuilding",
+     "real_place": true,
+     "generic_reason": "No reference photos of the Parliament building are recorded yet; shown as the openly generic civic building, never labelled as the real one."
+    },
+    {
+     "id": "source_card",
+     "kind": "component",
+     "status": "exists",
+     "component": "sourceCard"
+    }
+   ],
+   "transition_in": "push",
+   "hold_after": 0.3,
+   "illustration": false
+  },
+  {
+   "id": "s08_advantages",
+   "title": "What are the advantages?",
+   "paragraphs": {
+    "from": 70,
+    "to": 78
+   },
+   "purpose": "Four benefits, one at a time, each with its picture.",
+   "setting": "Abstract map and data space",
+   "visual": "Four numbered cards build in turn: a 543-seat chamber unchanged since the 1970s; 33 of 100 seats lit; shares locked to 2051; a state's lines redrawn with the latest Census.",
+   "layout": "Landscape: picture on the left two-thirds, full bleed; text in a right-hand column inside the safe zone.",
+   "camera": "slow push-in",
+   "beats": [
+    {
+     "at": "p71",
+     "action": "1 · More representation"
+    },
+    {
+     "at": "p73",
+     "action": "2 · Women"
+    },
+    {
+     "at": "p75",
+     "action": "3 · Shares kept"
+    },
+    {
+     "at": "p77",
+     "action": "4 · Fresh boundaries"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "1 · More representation",
+     "claims": [
+      "C39"
+     ],
+     "role": "title"
+    },
+    {
+     "text": "543 seats since the 1970s",
+     "claims": [
+      "C39"
+     ],
+     "role": "figure"
+    },
+    {
+     "text": "2 · Women's representation: 33%",
+     "claims": [
+      "C13",
+      "C24"
+     ],
+     "role": "title"
+    },
+    {
+     "text": "3 · Shares kept until 2051",
+     "claims": [
+      "C23"
+     ],
+     "role": "title"
+    },
+    {
+     "text": "4 · Lines redrawn with the latest Census",
+     "claims": [
+      "C35",
+      "C4"
+     ],
+     "role": "title"
+    }
+   ],
+   "source_cards": [
+    {
+     "text": "Source: PRS Legislative Research",
+     "claims": [
+      "C13",
+      "C23",
+      "C24",
+      "C35",
+      "C39"
+     ]
+    }
+   ],
+   "characters": [],
+   "assets": [
+    {
+     "id": "hemicycle",
+     "kind": "component",
+     "status": "exists",
+     "component": "hemicycle"
+    },
+    {
+     "id": "india_states_map",
+     "kind": "component",
+     "status": "exists",
+     "component": "indiaMap",
+     "describes": "India's states from Natural Earth, borders as administered, disputed areas hatched, convention on screen (D7)."
+    },
+    {
+     "id": "freeze_lock",
+     "kind": "component",
+     "status": "exists",
+     "component": "freezeLock"
+    },
+    {
+     "id": "constituency_mesh",
+     "kind": "component",
+     "status": "exists",
+     "component": "constituencyMesh"
+    },
+    {
+     "id": "source_card",
+     "kind": "component",
+     "status": "exists",
+     "component": "sourceCard"
+    }
+   ],
+   "transition_in": "fade",
+   "hold_after": 0.3,
+   "illustration": false
+  },
+  {
+   "id": "s09_concerns",
+   "title": "What are the concerns?",
+   "paragraphs": {
+    "from": 79,
+    "to": 92
+   },
+   "purpose": "Four concerns, with people per MP, the old Census, time per MP and the Rajya Sabha balance.",
+   "setting": "Abstract map and data space",
+   "visual": "Numbered cards: people per MP compared for Tamil Nadu and Bihar against the national average; a Census card '2011: 15 years old'; a clock shared by more MPs; two chambers, the Lok Sabha growing beside an unchanged Rajya Sabha; the map split by the balance between states.",
+   "layout": "Landscape: picture on the left two-thirds, full bleed; text in a right-hand column inside the safe zone.",
+   "camera": "slow push-in",
+   "beats": [
+    {
+     "at": "p80",
+     "action": "1 · People per MP"
+    },
+    {
+     "at": "p82",
+     "action": "2 · Which Census?"
+    },
+    {
+     "at": "p83",
+     "action": "3 · Bigger House"
+    },
+    {
+     "at": "p86",
+     "action": "Rajya Sabha unchanged"
+    },
+    {
+     "at": "p88",
+     "action": "Joint sittings; presidential election"
+    },
+    {
+     "at": "p90",
+     "action": "4 · Balance between states"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "1 · Is representation balanced?",
+     "claims": [
+      "C34"
+     ],
+     "role": "title"
+    },
+    {
+     "text": "Tamil Nadu: over-represented",
+     "claims": [
+      "C34"
+     ],
+     "role": "label"
+    },
+    {
+     "text": "Tamil Nadu +32%",
+     "claims": [
+      "C34"
+     ],
+     "role": "figure"
+    },
+    {
+     "text": "Bihar −22%",
+     "claims": [
+      "C34"
+     ],
+     "role": "figure"
+    },
+    {
+     "text": "National average",
+     "claims": [
+      "C34"
+     ],
+     "role": "label"
+    },
+    {
+     "text": "Bihar: under-represented",
+     "claims": [
+      "C34"
+     ],
+     "role": "label"
+    },
+    {
+     "text": "2 · Which Census? 2011, if in force now",
+     "claims": [
+      "C35"
+     ],
+     "role": "title"
+    },
+    {
+     "text": "3 · Less time for each MP",
+     "claims": [
+      "C36"
+     ],
+     "role": "title"
+    },
+    {
+     "text": "Lok Sabha grows · Rajya Sabha doesn't",
+     "claims": [
+      "C38"
+     ],
+     "role": "caption"
+    },
+    {
+     "text": "Lok Sabha gains weight in joint sittings",
+     "claims": [
+      "C38"
+     ],
+     "role": "caption"
+    },
+    {
+     "text": "4 · Balance between states",
+     "claims": [
+      "C23"
+     ],
+     "role": "title"
+    }
+   ],
+   "source_cards": [
+    {
+     "text": "Source: PRS Legislative Research (estimates against the national average)",
+     "claims": [
+      "C34"
+     ]
+    },
+    {
+     "text": "Source: PRS Legislative Research",
+     "claims": [
+      "C35",
+      "C36",
+      "C38"
+     ]
+    }
+   ],
+   "characters": [],
+   "assets": [
+    {
+     "id": "hemicycle",
+     "kind": "component",
+     "status": "exists",
+     "component": "hemicycle"
+    },
+    {
+     "id": "india_states_map",
+     "kind": "component",
+     "status": "exists",
+     "component": "indiaMap",
+     "describes": "India's states from Natural Earth, borders as administered, disputed areas hatched, convention on screen (D7)."
+    },
+    {
+     "id": "source_card",
+     "kind": "component",
+     "status": "exists",
+     "component": "sourceCard"
+    }
+   ],
+   "transition_in": "fade",
+   "hold_after": 0.3,
+   "illustration": false
+  },
+  {
+   "id": "s10_bigger_question",
+   "title": "The bigger question",
+   "paragraphs": {
+    "from": 93,
+    "to": 105
+   },
+   "purpose": "Leave the viewer with the question: population today or balance between states.",
+   "setting": "Abstract map and data space",
+   "visual": "The India map sits on a balance scale between 'equal representation of citizens' and 'fairness between states'; three words: representation, federalism, women's participation; the final question; end card.",
+   "layout": "Landscape: picture on the left two-thirds, full bleed; text in a right-hand column inside the safe zone.",
+   "camera": "slow push-in",
+   "beats": [
+    {
+     "at": "p94",
+     "action": "Scale tilts one way"
+    },
+    {
+     "at": "p95",
+     "action": "and the other"
+    },
+    {
+     "at": "p99",
+     "action": "Three words"
+    },
+    {
+     "at": "p101",
+     "action": "Final question"
+    },
+    {
+     "at": "p105",
+     "action": "End card"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "Equal representation of citizens",
+     "claims": [],
+     "role": "label"
+    },
+    {
+     "text": "Fairness between states",
+     "claims": [],
+     "role": "label"
+    },
+    {
+     "text": "Representation · Federalism · Women's participation",
+     "claims": [],
+     "role": "caption"
+    },
+    {
+     "text": "Can a democracy achieve both?",
+     "claims": [],
+     "role": "title"
+    },
+    {
+     "text": "Social Worker",
+     "claims": [],
+     "role": "cta"
+    }
+   ],
+   "source_cards": [],
+   "characters": [],
+   "assets": [
+    {
+     "id": "india_states_map",
+     "kind": "component",
+     "status": "exists",
+     "component": "indiaMap",
+     "describes": "India's states from Natural Earth, borders as administered, disputed areas hatched, convention on screen (D7)."
+    },
+    {
+     "id": "balance_scale",
+     "kind": "component",
+     "status": "exists",
+     "component": "balanceScale"
+    },
+    {
+     "id": "end_card",
+     "kind": "component",
+     "status": "exists",
+     "component": "endCard"
+    }
+   ],
+   "transition_in": "fade",
+   "hold_after": 3.0,
+   "illustration": false
+  }
+ ]
+}

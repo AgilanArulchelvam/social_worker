@@ -19,3 +19,4 @@ episodes/*/.lock
 visuals/index.html
 visuals/_test_*.html
 visuals/.hyperframes/
+visuals/episode/

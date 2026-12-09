@@ -1,0 +1,465 @@
+{
+ "_about": "Storyboard (docs/VISUAL_STANDARD.md). Paragraph numbers: `sw script text 002-gerrymandering --format reel --numbered`.",
+ "episode": "002-gerrymandering",
+ "format": "reel",
+ "script_version": "v1",
+ "notes": "Portrait cut of the approved YouTube look: the perspective town for the opening only, then the approved top-down 50-voter map turned for portrait (5 across, 10 down). Faceless figures. No burned-in captions (Reels rule, 3 Dec 2026).",
+ "scenes": [
+  {
+   "id": "s01_hook",
+   "title": "Hook",
+   "paragraphs": {
+    "from": 1,
+    "to": 2
+   },
+   "purpose": "Stop the scroll: a town split 25-25 elects Yellow 4 seats to 1.",
+   "setting": "The invented town at golden hour, then from above",
+   "visual": "Open on the perspective town at golden hour, voters' shirts turning Yellow and Red. Fast crane up to the top-down town: 25 Yellow, 25 Red. A result board drops in above the map and flips to Yellow 4 · Red 1. 'Cheated at the count?' appears and is crossed out.",
+   "layout": "Portrait 1080x1920: picture fills the frame; all text and the key action between 288 and 1248 px down and 120-888 px across.",
+   "camera": "Fast crane up from street level to above the town; hold with slow drift",
+   "beats": [
+    {
+     "at": "p1",
+     "action": "Street level, shirts turn Yellow and Red; crane up; counter 25 · 25"
+    },
+    {
+     "at": "p2",
+     "action": "Board flips: Yellow 4 · Red 1; 'Cheated at the count?' crossed out"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "SAME VOTES. DIFFERENT WINNER.",
+     "claims": [],
+     "role": "title"
+    },
+    {
+     "text": "25 · 25",
+     "claims": [
+      "C17"
+     ],
+     "role": "figure",
+     "hypothetical": true
+    },
+    {
+     "text": "Yellow 4 · Red 1",
+     "claims": [
+      "C17"
+     ],
+     "role": "figure",
+     "hypothetical": true
+    }
+   ],
+   "source_cards": [],
+   "characters": [
+    {
+     "who": "Voters of the invented town",
+     "depiction": "crowd"
+    }
+   ],
+   "assets": [
+    {
+     "id": "town_perspective",
+     "kind": "component",
+     "status": "to_build",
+     "path": "episodes/002-gerrymandering/scenes/youtube-s01.js",
+     "describes": "The approved perspective town at golden hour (Scene 1 of the YouTube film), framed for portrait.",
+     "generic_reason": "An openly invented town for a worked example; no real place is shown."
+    },
+    {
+     "id": "town_topdown",
+     "kind": "component",
+     "status": "to_build",
+     "path": "episodes/002-gerrymandering/scenes/youtube-coremap.js",
+     "describes": "The approved top-down 50-voter town (youtube-coremap.js, youtube-packcrack.js), turned for portrait: 5 voters across, 10 down. Voters never move or change colour.",
+     "generic_reason": "An openly invented town for a worked example; no real place is shown."
+    },
+    {
+     "id": "figures",
+     "kind": "component",
+     "status": "exists",
+     "component": "figure",
+     "describes": "Faceless neutral figures."
+    }
+   ],
+   "transition_in": "cut",
+   "hold_after": 0.2,
+   "illustration": true,
+   "sfx": [
+    "whoosh on the crane",
+    "board flip",
+    "pen strike"
+   ]
+  },
+  {
+   "id": "s02_districts",
+   "title": "Districts",
+   "paragraphs": {
+    "from": 3,
+    "to": 4
+   },
+   "purpose": "What a district is: five areas, one winner each.",
+   "setting": "The town from above",
+   "visual": "Five districts of ten voters draw in as rows on the top-down town. One district lights up; its votes count; a seat marker rises from it in the winner's colour.",
+   "layout": "Portrait 1080x1920: picture fills the frame; all text and the key action between 288 and 1248 px down and 120-888 px across.",
+   "camera": "Slow push toward the lit district",
+   "beats": [
+    {
+     "at": "p3",
+     "action": "Five district lines draw in; 'Districts' label"
+    },
+    {
+     "at": "p4",
+     "action": "One district counts its votes; a seat rises for the most votes"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "5 districts · 1 seat each",
+     "claims": [
+      "C8"
+     ],
+     "role": "label"
+    },
+    {
+     "text": "Most votes wins the seat",
+     "claims": [
+      "C8"
+     ],
+     "role": "label"
+    }
+   ],
+   "source_cards": [
+    {
+     "text": "Source: Wikipedia",
+     "claims": [
+      "C8"
+     ]
+    }
+   ],
+   "characters": [
+    {
+     "who": "Voters of the invented town",
+     "depiction": "crowd"
+    }
+   ],
+   "assets": [
+    {
+     "id": "town_topdown",
+     "kind": "component",
+     "status": "to_build",
+     "path": "episodes/002-gerrymandering/scenes/youtube-coremap.js",
+     "describes": "The approved top-down 50-voter town (youtube-coremap.js, youtube-packcrack.js), turned for portrait: 5 voters across, 10 down. Voters never move or change colour.",
+     "generic_reason": "An openly invented town for a worked example; no real place is shown."
+    }
+   ],
+   "transition_in": "match_cut",
+   "hold_after": 0.2,
+   "illustration": true,
+   "sfx": [
+    "pen line draws",
+    "seat clack"
+   ]
+  },
+  {
+   "id": "s03_pack_crack",
+   "title": "Same voters, new lines",
+   "paragraphs": {
+    "from": 5,
+    "to": 7
+   },
+   "purpose": "Show the trick: pack ten Red voters, crack the other fifteen; Yellow 4-1.",
+   "setting": "The town from above",
+   "visual": "The voters stay where they are. Old lines wipe away. A tight line closes around ten Red voters (PACKING, Red wins 10-0). The other fifteen Red voters are split across four districts (CRACKING); each shows Yellow 6 or 7 vs Red 3 or 4 and turns Yellow, one by one. Seat tally: Yellow 4 · Red 1.",
+   "layout": "Portrait 1080x1920: picture fills the frame; all text and the key action between 288 and 1248 px down and 120-888 px across.",
+   "camera": "Push toward the packed district, then pull back as the four districts turn",
+   "beats": [
+    {
+     "at": "p5",
+     "action": "Lines wipe; the packed district closes around ten Red voters; PACKING; Red 10-0"
+    },
+    {
+     "at": "p6",
+     "action": "Four districts draw; CRACKING; each shows Yellow 6-7 · Red 3-4"
+    },
+    {
+     "at": "p7",
+     "action": "The four turn Yellow one by one; tally Yellow 4 · Red 1"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "PACKING",
+     "claims": [
+      "C5"
+     ],
+     "role": "label"
+    },
+    {
+     "text": "CRACKING",
+     "claims": [
+      "C6"
+     ],
+     "role": "label"
+    },
+    {
+     "text": "Red 10 · Yellow 0",
+     "claims": [
+      "C17"
+     ],
+     "role": "figure",
+     "hypothetical": true
+    },
+    {
+     "text": "Yellow 6-7 · Red 3-4",
+     "claims": [
+      "C17"
+     ],
+     "role": "figure",
+     "hypothetical": true
+    },
+    {
+     "text": "Yellow 4 · Red 1",
+     "claims": [
+      "C17"
+     ],
+     "role": "figure",
+     "hypothetical": true
+    }
+   ],
+   "source_cards": [
+    {
+     "text": "Source: Brennan Center for Justice; Wikipedia",
+     "claims": [
+      "C5",
+      "C6"
+     ]
+    }
+   ],
+   "characters": [
+    {
+     "who": "Voters of the invented town",
+     "depiction": "crowd"
+    }
+   ],
+   "assets": [
+    {
+     "id": "town_topdown",
+     "kind": "component",
+     "status": "to_build",
+     "path": "episodes/002-gerrymandering/scenes/youtube-coremap.js",
+     "describes": "The approved top-down 50-voter town (youtube-coremap.js, youtube-packcrack.js), turned for portrait: 5 voters across, 10 down. Voters never move or change colour.",
+     "generic_reason": "An openly invented town for a worked example; no real place is shown."
+    }
+   ],
+   "transition_in": "cut",
+   "hold_after": 0.2,
+   "illustration": true,
+   "sfx": [
+    "line snap",
+    "ticks as districts turn",
+    "seat clacks"
+   ]
+  },
+  {
+   "id": "s04_name",
+   "title": "The name",
+   "paragraphs": {
+    "from": 8,
+    "to": 9
+   },
+   "purpose": "Name it: same votes, only the lines moved.",
+   "setting": "The town from above",
+   "visual": "The tally 25 · 25 stays pinned above the map while the lines glow. The word GERRYMANDERING writes itself across the map, with one line under it: drawing the lines to help one side.",
+   "layout": "Portrait 1080x1920: picture fills the frame; all text and the key action between 288 and 1248 px down and 120-888 px across.",
+   "camera": "Hold; slow 2% drift",
+   "beats": [
+    {
+     "at": "p8",
+     "action": "25 · 25 pinned; 'Only the lines moved'"
+    },
+    {
+     "at": "p9",
+     "action": "GERRYMANDERING writes on; definition line"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "Only the lines moved",
+     "claims": [
+      "C17"
+     ],
+     "role": "label",
+     "hypothetical": true
+    },
+    {
+     "text": "GERRYMANDERING",
+     "claims": [],
+     "role": "title"
+    },
+    {
+     "text": "Drawing the lines to help one side",
+     "claims": [
+      "C9"
+     ],
+     "role": "label"
+    }
+   ],
+   "source_cards": [
+    {
+     "text": "Source: Brennan Center for Justice",
+     "claims": [
+      "C9"
+     ]
+    }
+   ],
+   "characters": [
+    {
+     "who": "Voters of the invented town",
+     "depiction": "crowd"
+    }
+   ],
+   "assets": [
+    {
+     "id": "town_topdown",
+     "kind": "component",
+     "status": "to_build",
+     "path": "episodes/002-gerrymandering/scenes/youtube-coremap.js",
+     "describes": "The approved top-down 50-voter town (youtube-coremap.js, youtube-packcrack.js), turned for portrait: 5 voters across, 10 down. Voters never move or change colour.",
+     "generic_reason": "An openly invented town for a worked example; no real place is shown."
+    }
+   ],
+   "transition_in": "cut",
+   "hold_after": 0.2,
+   "illustration": true,
+   "sfx": [
+    "soft boom on the title"
+   ]
+  },
+  {
+   "id": "s05_why",
+   "title": "Why it matters",
+   "paragraphs": {
+    "from": 10,
+    "to": 11
+   },
+   "purpose": "Consequence, then the caveat: odd shapes alone prove nothing.",
+   "setting": "The town from above, then a river town",
+   "visual": "One district turns solid Yellow; a card reads 'Almost certain before election day'. Then a district line bends along a river through the town: an odd shape with a good reason.",
+   "layout": "Portrait 1080x1920: picture fills the frame; all text and the key action between 288 and 1248 px down and 120-888 px across.",
+   "camera": "Push toward the safe district; then glide along the river",
+   "beats": [
+    {
+     "at": "p10",
+     "action": "Safe district turns solid; card 'Almost certain before election day'"
+    },
+    {
+     "at": "p11",
+     "action": "A line follows the river; 'An odd shape alone proves nothing'"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "Almost certain before election day",
+     "claims": [
+      "C10"
+     ],
+     "role": "label"
+    },
+    {
+     "text": "An odd shape alone proves nothing",
+     "claims": [
+      "C15"
+     ],
+     "role": "label"
+    }
+   ],
+   "source_cards": [
+    {
+     "text": "Source: Brennan Center for Justice",
+     "claims": [
+      "C10",
+      "C15"
+     ]
+    }
+   ],
+   "characters": [
+    {
+     "who": "Voters of the invented town",
+     "depiction": "crowd"
+    }
+   ],
+   "assets": [
+    {
+     "id": "town_topdown",
+     "kind": "component",
+     "status": "to_build",
+     "path": "episodes/002-gerrymandering/scenes/youtube-coremap.js",
+     "describes": "The approved top-down 50-voter town (youtube-coremap.js, youtube-packcrack.js), turned for portrait: 5 voters across, 10 down. Voters never move or change colour.",
+     "generic_reason": "An openly invented town for a worked example; no real place is shown."
+    }
+   ],
+   "transition_in": "cut",
+   "hold_after": 0.2,
+   "illustration": true,
+   "sfx": [
+    "low swell",
+    "water bed under the river shot"
+   ]
+  },
+  {
+   "id": "s06_your_turn",
+   "title": "Your turn",
+   "paragraphs": {
+    "from": 12,
+    "to": 12
+   },
+   "purpose": "Leave the question; send to the full video.",
+   "setting": "The town from above",
+   "visual": "The lines fade; the voters stay. 'Who should draw the lines?' appears over the town, then the channel name and 'Full story on YouTube'.",
+   "layout": "Portrait 1080x1920: picture fills the frame; all text and the key action between 288 and 1248 px down and 120-888 px across.",
+   "camera": "Slow pull back",
+   "beats": [
+    {
+     "at": "p12",
+     "action": "Lines fade; question; channel name and 'Full story on YouTube'"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "Who should draw the lines?",
+     "claims": [],
+     "role": "title"
+    },
+    {
+     "text": "Full story on YouTube",
+     "claims": [],
+     "role": "label"
+    }
+   ],
+   "source_cards": [],
+   "characters": [
+    {
+     "who": "Voters of the invented town",
+     "depiction": "crowd"
+    }
+   ],
+   "assets": [
+    {
+     "id": "town_topdown",
+     "kind": "component",
+     "status": "to_build",
+     "path": "episodes/002-gerrymandering/scenes/youtube-coremap.js",
+     "describes": "The approved top-down 50-voter town (youtube-coremap.js, youtube-packcrack.js), turned for portrait: 5 voters across, 10 down. Voters never move or change colour.",
+     "generic_reason": "An openly invented town for a worked example; no real place is shown."
+    }
+   ],
+   "transition_in": "fade",
+   "hold_after": 0.2,
+   "illustration": true,
+   "sfx": [
+    "soft resolve"
+   ]
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
-  "_about": "Output requirements per format. Values marked in _verify are to be confirmed against each platform's current rules in WP9. Portrait safe zones: the area Reels, Shorts and TikTok all leave clear, as HyperFrames 0.10.2 checks it (outside_safe_zone).",
+  "_about": "Output requirements per format. Values marked in _verify are to be confirmed against each platform's current rules in WP9. Portrait safe zones: the area Reels, Shorts and TikTok all leave clear, as HyperFrames 0.10.2 checks it (outside_safe_zone). captions: subtitle line length in characters (two lines at most) and, when burned in, the font, size, box padding and lift above the safe zone's bottom edge (sw/subtitles.py).",
   "_verify": [
     "reel.max_seconds",
     "short.max_seconds"
@@ -18,6 +18,7 @@
       "min_seconds": null,
       "max_seconds": null,
       "subtitles": "sidecar",
+      "captions": { "line_chars": 42 },
       "safe_zone": { "top": 54, "bottom": 54, "left": 96, "right": 96 },
       "thumbnail": { "width": 1280, "height": 720 }
     },
@@ -33,7 +34,8 @@
       "true_peak_db": -1.5,
       "min_seconds": 15,
       "max_seconds": 180,
-      "subtitles": "burned",
+      "subtitles": "none",
+      "captions": { "line_chars": 22, "font": "Inter SemiBold", "font_file": "/usr/share/fonts/opentype/inter/Inter-SemiBold.otf", "size_px": 60, "box_px": 14, "lift_px": 24 },
       "safe_zone": { "top": 288, "bottom": 672, "left": 120, "right": 192 },
       "thumbnail": { "width": 1080, "height": 1920 }
     },
@@ -50,6 +52,7 @@
       "min_seconds": 15,
       "max_seconds": 180,
       "subtitles": "burned",
+      "captions": { "line_chars": 22, "font": "Inter SemiBold", "font_file": "/usr/share/fonts/opentype/inter/Inter-SemiBold.otf", "size_px": 60, "box_px": 14, "lift_px": 24 },
       "safe_zone": { "top": 288, "bottom": 672, "left": 120, "right": 192 },
       "thumbnail": { "width": 1080, "height": 1920 }
     }

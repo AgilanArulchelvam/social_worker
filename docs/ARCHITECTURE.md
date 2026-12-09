@@ -169,8 +169,7 @@ script must trace to the research.
 | `episode.json` | `sw new` | Schema: id, slug, title, category, formats wanted, status |
 | `state.json` | `sw` only | Stage status, hashes, approvals, errors, retries, costs (§11) |
 | `research/research.md` + `research/sources.json` + `research/claims.json` | Claude | Every claim has ≥ 1 source; a "high-stakes" claim (statistics, quotations, allegations, casualties) has ≥ 2 independent sources or is marked `single-source` and worded that way |
-| `script/v<n>.md` (one file per version, never overwritten) | Claude / creator | Every factual sentence carries claim tags (`[c12]`), removed before voicing. Cue markers (`{#vote}`) |
-| `script/<format>.md` (youtube, reel, short) | Claude | Each has its own hook and structure (§7 of the brief) |
+| `script/<format>/v<n>.md` (youtube, reel, short; one file per version, never overwritten) | Claude / creator | Every factual paragraph carries claim tags (`[C12]`), removed before voicing. Cue markers (`{#vote}`). Each format has its own hook and structure (§7 of the brief). Rules: `docs/SCRIPT_STANDARD.md` |
 | `storyboard/<format>.json` | Claude | JSON Schema: every scene has the brief's required fields; every narration segment is covered; each asset exists or is listed as to-build |
 | `scenes/<format>/<scene_id>.html` | Claude | Renders alone; passes overlap and blank-frame checks |
 | `audio/` (voice takes, `timing.json`, mix) | `sw` | Hash-addressed; takes are never deleted |
@@ -302,6 +301,11 @@ or a time range with `--start/--end`.
 3. **Determinism:** GSAP, fonts and map data come from `visuals/vendor/`. Random values use a
    seeded generator. No network. Versions (HyperFrames, GSAP, Node, Chrome, font and component
    hashes) are recorded in `state.json`. `--docker` is available when strict reproducibility matters.
+   **3D scenes (7 Dec 2026):** three.js (MIT, pinned 0.159.0, the last classic-script build) is
+   vendored like GSAP, for 3D cities and terrain. A 3D scene renders its WebGL canvas synchronously
+   from a GSAP tween's `onUpdate`, and everything in it is a pure function of the scene's time, so
+   any frame renders on its own. Headless Chromium renders WebGL with SwiftShader (about 20 ms a
+   frame with soft shadows at 1080p, measured 7 Dec).
 4. **Two aspect ratios:** the landscape and portrait storyboards are written separately. A scene
    can share drawings (the same building SVG) but has its own layout per format. Portrait is never
    a crop of landscape. QA checks safe zones for each platform from `platforms.json`.
@@ -315,6 +319,8 @@ or a time range with `--start/--end`.
 Render time to expect: TCM reports about 4 minutes per 60 s of portrait video. A 10-minute
 landscape documentary could take 40 minutes or more on this machine **(unverified; measure in the
 WP7 spike)**. Scene caching matters for that reason.
+**Longer renders are accepted** (the creator, 7 Dec 2026): richer 3D scenes (soft shadows, haze,
+textures, more detail) come before render speed.
 
 ---
 
@@ -351,6 +357,8 @@ WP7 spike)**. Scene caching matters for that reason.
 6. **Rights:** every music, ambience and SFX file has an entry in `visuals/vendor/audio_licences.json`
    (source, licence, attribution text). QA fails any file without one. The source library is an
    open decision (D5).
+   Effects synthesised in code from the scene's hit times are allowed (7 Dec 2026) and recorded
+   as "generated in-house".
 
 ---
 

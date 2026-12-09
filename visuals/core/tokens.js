@@ -29,6 +29,10 @@ window.SW.tokens = {
       5
     ]
   },
+  "regression": {
+    "thumb_px": 96,
+    "max_mean_diff": 0.01
+  },
   "rules": {
     "max_red_focus_per_frame": 1,
     "idle_loops": false

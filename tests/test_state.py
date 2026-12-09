@@ -265,3 +265,16 @@ def test_format_rules(root):
         ep.run("script", None, writer("x"))
     with pytest.raises(ValueError, match="shared"):
         ep.run("research", "reel", writer("x"))
+
+
+# ---------- several Reels per episode ----------
+def test_reel_variants_follow_their_base_format(root):
+    from sw.state import base_format, gate_subject, is_format, spec
+    assert base_format("reel-r5") == "reel" and base_format("youtube") == "youtube"
+    assert is_format("short-a1") and not is_format("youtube-x") and not is_format("reel-") and not is_format("tiktok")
+    assert spec("script", "reel-r5").outputs == ("script/reel-r5",)
+    assert gate_subject("script:reel-r5") == ("script:reel-r5", ("research", "script/reel-r5"))
+    ep = episodes.create(root, "Variant topic", category="history", formats=["youtube", "reel", "reel-r5"])
+    assert ep.phase("reel-r5") == "NEW"
+    with pytest.raises(StateError, match="no platform settings"):
+        episodes.create(root, "Bad variant", category="history", formats=["youtube-x"])

@@ -1,0 +1,675 @@
+1
+00:00:00,000 --> 00:00:02,530
+Imagine a town with fifty voters.
+
+2
+00:00:02,720 --> 00:00:04,497
+Half of them support the Yellow party.
+
+3
+00:00:04,497 --> 00:00:06,810
+The other half support the Red party.
+
+4
+00:00:07,040 --> 00:00:07,970
+Twenty-five each.
+
+5
+00:00:08,160 --> 00:00:11,905
+Now imagine an election where
+Yellow wins four seats out of five,
+
+6
+00:00:11,905 --> 00:00:14,570
+even though it has no
+more supporters than Red.
+
+7
+00:00:14,620 --> 00:00:15,930
+How is that possible?
+
+8
+00:00:16,040 --> 00:00:17,670
+Did people change their votes?
+
+9
+00:00:17,880 --> 00:00:18,950
+Was the count wrong?
+
+10
+00:00:18,980 --> 00:00:19,630
+No.
+
+11
+00:00:19,720 --> 00:00:22,270
+The answer is something
+much easier to miss.
+
+12
+00:00:22,320 --> 00:00:23,850
+The lines on the map.
+
+13
+00:00:23,960 --> 00:00:26,010
+This is called gerrymandering.
+
+14
+00:00:26,020 --> 00:00:28,930
+To see how, we need to know
+how elections are organised.
+
+15
+00:00:29,040 --> 00:00:32,970
+In many countries, the map is cut
+into areas called districts.
+
+16
+00:00:33,160 --> 00:00:36,030
+The people in each district
+vote for one representative.
+
+17
+00:00:36,320 --> 00:00:39,470
+Whoever gets the most votes
+in that district wins its seat.
+
+18
+00:00:39,520 --> 00:00:43,990
+In the United States, for example, the
+districts are redrawn after every census,
+
+19
+00:00:43,990 --> 00:00:45,716
+the count of everyone in the country,
+
+20
+00:00:45,716 --> 00:00:48,700
+so that each one keeps about
+the same number of people.
+
+21
+00:00:48,700 --> 00:00:50,454
+This is called redistricting.
+
+22
+00:00:50,454 --> 00:00:52,530
+It is normal, and it is needed.
+
+23
+00:00:52,620 --> 00:00:56,160
+But what if the people drawing
+the lines draw them to help one party?
+
+24
+00:00:56,160 --> 00:00:58,820
+Then the lines are no
+longer about the people.
+
+25
+00:00:58,820 --> 00:01:00,550
+They are about the result.
+
+26
+00:01:00,760 --> 00:01:02,510
+That is gerrymandering.
+
+27
+00:01:02,660 --> 00:01:04,130
+Let's go back to our town.
+
+28
+00:01:04,360 --> 00:01:05,140
+Five districts.
+
+29
+00:01:05,140 --> 00:01:06,530
+Ten voters in each.
+
+30
+00:01:06,920 --> 00:01:07,713
+Twenty-five Yellow.
+
+31
+00:01:07,713 --> 00:01:08,730
+Twenty-five Red.
+
+32
+00:01:08,800 --> 00:01:11,990
+Draw the lines this way,
+and Yellow wins three seats to two.
+
+33
+00:01:12,200 --> 00:01:15,830
+Now, without moving a single
+voter, draw them this way.
+
+34
+00:01:15,900 --> 00:01:17,430
+Red wins three seats to two.
+
+35
+00:01:17,660 --> 00:01:18,418
+Same town.
+
+36
+00:01:18,418 --> 00:01:19,327
+Same people.
+
+37
+00:01:19,327 --> 00:01:20,510
+Same votes.
+
+38
+00:01:20,620 --> 00:01:23,520
+Now let's draw the lines to help
+Yellow as much as possible.
+
+39
+00:01:23,520 --> 00:01:27,110
+First, put ten Red voters
+together in one district.
+
+40
+00:01:27,260 --> 00:01:28,912
+Red wins that district easily.
+
+41
+00:01:28,912 --> 00:01:30,150
+Ten votes to zero.
+
+42
+00:01:30,480 --> 00:01:34,410
+The other fifteen Red voters are spread
+across the four remaining districts.
+
+43
+00:01:34,480 --> 00:01:37,255
+In each of them, Yellow
+has six or seven voters.
+
+44
+00:01:37,255 --> 00:01:38,870
+Red has only three or four.
+
+45
+00:01:39,140 --> 00:01:40,510
+Yellow wins all four.
+
+46
+00:01:41,280 --> 00:01:42,190
+Four seats to one.
+
+47
+00:01:42,520 --> 00:01:45,650
+Both parties still have
+exactly twenty-five supporters.
+
+48
+00:01:45,840 --> 00:01:47,270
+Nobody changed their vote.
+
+49
+00:01:47,280 --> 00:01:48,890
+Only the lines moved.
+
+50
+00:01:49,140 --> 00:01:51,270
+What you just saw uses two tricks.
+
+51
+00:01:51,340 --> 00:01:52,600
+The first is called packing.
+
+52
+00:01:52,600 --> 00:01:54,875
+Packing means putting as many of the other
+
+53
+00:01:54,875 --> 00:01:57,770
+side's voters as possible
+into a few districts.
+
+54
+00:01:57,880 --> 00:02:00,320
+They win those districts by a huge margin.
+
+55
+00:02:00,320 --> 00:02:03,390
+But all those extra votes
+don't win them any more seats.
+
+56
+00:02:03,640 --> 00:02:05,550
+The second trick is called cracking.
+
+57
+00:02:05,700 --> 00:02:09,130
+Cracking means splitting a group
+of voters across many districts.
+
+58
+00:02:09,200 --> 00:02:11,960
+In each district,
+they are now too few to win.
+
+59
+00:02:11,960 --> 00:02:16,420
+So they can lose everywhere, even with
+many supporters across the whole area.
+
+60
+00:02:16,420 --> 00:02:18,300
+And the two tricks work best together.
+
+61
+00:02:18,300 --> 00:02:20,976
+Pack some voters into one place.
+
+62
+00:02:20,976 --> 00:02:23,150
+Crack the rest across the others.
+
+63
+00:02:23,300 --> 00:02:27,910
+The result is a map that can give one
+party far more seats than its votes.
+
+64
+00:02:27,958 --> 00:02:31,228
+The word is more than two
+hundred years old.
+
+65
+00:02:31,378 --> 00:02:35,059
+In 1812, in the American
+state of Massachusetts,
+
+66
+00:02:35,059 --> 00:02:38,888
+Governor Elbridge Gerry signed
+a new map of election districts.
+
+67
+00:02:39,138 --> 00:02:41,368
+The map was drawn to help his party.
+
+68
+00:02:41,438 --> 00:02:43,597
+One district had such a strange,
+
+69
+00:02:43,597 --> 00:02:48,442
+twisting shape that a newspaper cartoon
+turned it into a monster, half map,
+
+70
+00:02:48,442 --> 00:02:49,788
+half salamander.
+
+71
+00:02:49,878 --> 00:02:51,168
+They called it the Gerry-mander.
+
+72
+00:02:52,118 --> 00:02:53,097
+And it worked.
+
+73
+00:02:53,097 --> 00:02:56,570
+According to one account,
+his party won about half the votes,
+
+74
+00:02:56,570 --> 00:02:59,128
+yet took twenty-nine of the forty seats.
+
+75
+00:02:59,618 --> 00:03:01,528
+Gerry lost his own election that year.
+
+76
+00:03:01,528 --> 00:03:04,968
+But his party kept control
+of the state's law-making body.
+
+77
+00:03:05,058 --> 00:03:06,688
+And the word stayed.
+
+78
+00:03:07,038 --> 00:03:08,818
+So why does this matter?
+
+79
+00:03:08,818 --> 00:03:10,508
+People still get to vote.
+
+80
+00:03:10,538 --> 00:03:13,828
+But the link between votes
+and seats can be bent.
+
+81
+00:03:14,098 --> 00:03:17,208
+First, elections can
+become less of a contest.
+
+82
+00:03:17,338 --> 00:03:20,377
+If a district is drawn
+to strongly favour one party,
+
+83
+00:03:20,377 --> 00:03:23,588
+the result can be known
+long before election day.
+
+84
+00:03:23,798 --> 00:03:26,028
+Second, voters can lose their say.
+
+85
+00:03:26,158 --> 00:03:29,968
+Their votes can be packed into
+one place, or cracked across many.
+
+86
+00:03:30,218 --> 00:03:30,561
+Third,
+
+87
+00:03:30,561 --> 00:03:33,361
+people who hold safe seats
+may feel less pressure
+
+88
+00:03:33,361 --> 00:03:36,168
+to listen to voters
+outside their own side.
+
+89
+00:03:36,418 --> 00:03:39,248
+Democracy is not only
+about casting a vote.
+
+90
+00:03:39,318 --> 00:03:42,948
+It is also about whether that vote
+has a fair chance to count.
+
+91
+00:03:43,138 --> 00:03:45,368
+So, can gerrymandering be stopped?
+
+92
+00:03:45,538 --> 00:03:46,728
+There are several ways.
+
+93
+00:03:46,898 --> 00:03:49,410
+Some places give the job
+to independent commissions,
+
+94
+00:03:49,410 --> 00:03:51,548
+instead of leaving it to politicians.
+
+95
+00:03:52,118 --> 00:03:56,000
+Others set rules: districts must
+have about the same number of people,
+
+96
+00:03:56,000 --> 00:03:59,728
+must be joined up in one piece,
+and should keep communities together.
+
+97
+00:03:59,878 --> 00:04:01,536
+Being open matters too.
+
+98
+00:04:01,536 --> 00:04:06,188
+When people can see the maps and question
+them, it is harder to bend them quietly.
+
+99
+00:04:06,598 --> 00:04:09,050
+Courts can help, but only in some cases.
+
+100
+00:04:09,050 --> 00:04:10,304
+In the United States,
+
+101
+00:04:10,304 --> 00:04:14,148
+federal courts can still strike down
+maps drawn on the basis of race.
+
+102
+00:04:14,198 --> 00:04:18,488
+But since 2019, they no longer
+judge maps drawn to help a party.
+
+103
+00:04:18,698 --> 00:04:21,821
+And a strange shape alone
+does not prove anything.
+
+104
+00:04:21,821 --> 00:04:25,348
+Some lines follow a river,
+a city limit, or a community.
+
+105
+00:04:25,638 --> 00:04:28,348
+There is no single answer
+that works everywhere.
+
+106
+00:04:28,398 --> 00:04:30,088
+But the goal is simple.
+
+107
+00:04:30,198 --> 00:04:32,390
+The lines should represent the people.
+
+108
+00:04:32,390 --> 00:04:34,528
+Not protect the people in power.
+
+109
+00:04:34,547 --> 00:04:35,997
+Now, India.
+
+110
+00:04:36,287 --> 00:04:38,837
+India is about to redraw its lines.
+
+111
+00:04:39,147 --> 00:04:42,574
+Here, redrawing the lines
+is called delimitation.
+
+112
+00:04:42,574 --> 00:04:46,077
+It is done by a Delimitation
+Commission, using the census.
+
+113
+00:04:46,327 --> 00:04:47,598
+For fifty years,
+
+114
+00:04:47,598 --> 00:04:51,318
+the number of seats each state has
+in the Lok Sabha has been frozen,
+
+115
+00:04:51,318 --> 00:04:53,737
+based on the census of 1971.
+
+116
+00:04:54,067 --> 00:04:58,970
+Some southern states,
+such as Kerala and Tamil Nadu,
+
+117
+00:04:58,970 --> 00:05:01,366
+slowed their population growth.
+
+118
+00:05:01,366 --> 00:05:02,597
+If seats simply followed population,
+they would lose seats.
+
+119
+00:05:02,707 --> 00:05:06,297
+They argued that would punish them
+for keeping their population in check.
+
+120
+00:05:06,507 --> 00:05:10,697
+In December 2026, Parliament passed
+a change to the Constitution.
+
+121
+00:05:11,027 --> 00:05:15,377
+According to PRS Legislative Research,
+every state's seats rise by fifty percent.
+
+122
+00:05:15,987 --> 00:05:20,497
+And each state's share of the
+seats stays frozen until 2051.
+
+123
+00:05:20,587 --> 00:05:24,026
+That is a debate about how
+many seats each state gets.
+
+124
+00:05:24,026 --> 00:05:25,927
+That is not gerrymandering.
+
+125
+00:05:25,927 --> 00:05:28,567
+The gerrymandering question comes next.
+
+126
+00:05:28,567 --> 00:05:33,277
+Inside each state, the constituencies
+will be redrawn, using the latest census.
+
+127
+00:05:33,467 --> 00:05:35,517
+So, who draws those lines?
+
+128
+00:05:35,707 --> 00:05:37,519
+A new Delimitation Commission.
+
+129
+00:05:37,519 --> 00:05:41,591
+It is led by a judge who is,
+or was, on the Supreme Court,
+
+130
+00:05:41,591 --> 00:05:43,308
+chosen by the central government.
+
+131
+00:05:43,308 --> 00:05:47,297
+With it sit the Election Commission
+and the state's own Election Commissioner.
+
+132
+00:05:47,367 --> 00:05:51,655
+The law asks for compact areas
+that follow the land and existing borders.
+
+133
+00:05:51,655 --> 00:05:55,557
+Draft maps are published, and the public
+can respond before they are final.
+
+134
+00:05:55,687 --> 00:05:57,940
+Delimitation is not gerrymandering.
+
+135
+00:05:57,940 --> 00:06:02,197
+Redrawing lines as the population
+changes is a normal part of democracy.
+
+136
+00:06:02,327 --> 00:06:03,760
+It becomes gerrymandering
+only if the lines are
+
+137
+00:06:03,760 --> 00:06:07,537
+drawn to give someone an unfair edge.
+
+138
+00:06:07,627 --> 00:06:12,017
+So when India's new maps appear,
+it is worth asking four simple questions.
+
+139
+00:06:12,227 --> 00:06:14,977
+Does each area have about
+the same number of people?
+
+140
+00:06:15,147 --> 00:06:19,297
+Do the lines follow the land, and the
+towns and districts people already know?
+
+141
+00:06:19,367 --> 00:06:22,257
+Can the public see the draft
+maps and challenge them?
+
+142
+00:06:22,307 --> 00:06:24,997
+And is the process free
+from political pressure?
+
+143
+00:06:25,227 --> 00:06:29,107
+From far away, an election map
+looks like just a few lines.
+
+144
+00:06:29,107 --> 00:06:34,397
+But those lines can decide who wins,
+whose voice is heard, and who holds power.
+
+145
+00:06:34,527 --> 00:06:35,413
+Sometimes the biggest
+change to an election
+
+146
+00:06:35,413 --> 00:06:38,747
+doesn't come from how people vote.
+
+147
+00:06:38,747 --> 00:06:41,837
+It comes from deciding which
+voters are grouped together.
+
+148
+00:06:41,927 --> 00:06:43,737
+So here is the question.
+
+149
+00:06:43,947 --> 00:06:47,377
+In a democracy, should
+politicians choose their voters?
+
+150
+00:06:47,627 --> 00:06:49,877
+Or should voters choose their politicians?
+

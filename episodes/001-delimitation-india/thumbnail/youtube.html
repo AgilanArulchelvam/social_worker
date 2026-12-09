@@ -1,0 +1,48 @@
+<!doctype html>
+<!-- YouTube thumbnails (1280x720), drawn with the channel's own components. ?v=a or ?v=b.
+     Rendered to PNG by Playwright; text: 3 words or fewer; no faces, party colours or symbols. -->
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../../visuals/vendor/fonts/fonts.css">
+<link rel="stylesheet" href="../../../visuals/core/tokens.css">
+<link rel="stylesheet" href="../../../visuals/core/base.css">
+<style>
+ body{margin:0} #root{position:relative;width:1280px;height:720px;overflow:hidden;background:var(--paper)}
+ .big{position:absolute;font-family:'Fraunces Variable',serif;font-weight:800;line-height:.92;letter-spacing:-2px;color:var(--ink)}
+ .tag{position:absolute;font-family:'Inter Variable',sans-serif;font-weight:700;color:var(--paper);padding:10px 22px;border-radius:6px}
+</style></head><body><div id="root"></div>
+<script src="../../../visuals/vendor/gsap/gsap.min.js"></script>
+<script src="../../../visuals/vendor/gsap/DrawSVGPlugin.min.js"></script>
+<script src="../../../visuals/core/tokens.js"></script>
+<script src="../../../visuals/core/core.js"></script>
+<script src="../../../visuals/data/india.js"></script>
+<script src="../../../visuals/components/map.js"></script>
+<script src="../../../visuals/components/india.js"></script>
+<script src="../../../visuals/components/motifs.js"></script>
+<script>
+gsap.registerPlugin(DrawSVGPlugin);
+const v = new URLSearchParams(location.search).get('v') || 'a';
+SW.fontsReady().then(() => {
+  const SWc = SW.components, T = SW.tokens.colours, root = document.getElementById('root');
+  const tl = gsap.timeline({ paused: true });
+  const svg = SW.svg(1280, 720, root);
+  // the right half is for the words: a paper panel over the map's neighbours
+  const panel = () => SW.el('rect', { x: 630, y: 0, width: 650, height: 720, fill: T.paper }, svg);
+  const map = SWc.indiaMap(svg, { x: -40, y: -60, scale: 0.78, id: 'th-map', water: false });
+  const txt = (html, css) => { const e = document.createElement('div'); e.className = 'big'; e.innerHTML = html; Object.assign(e.style, css); root.appendChild(e); return e; };
+  if (v === 'a') {
+    panel();
+    ['Tamil Nadu', 'Kerala'].forEach((n) => map.fill(tl, n, 0, T.teal));
+    ['Uttar Pradesh', 'Bihar'].forEach((n) => map.fill(tl, n, 0, T.ochre));
+    const f = SWc.freezeLock(svg, { x: 0, y: 0, w: 640, h: 720, seed: 7, lockSize: 170 });
+    f.settle(tl, 0, 0.5);
+    txt('FROZEN<br>SINCE<br><span style="color:' + T.signal_red + '">1976</span>', { left: '660px', top: '120px', fontSize: '146px' });
+  } else {
+    panel();
+    ['Uttar Pradesh', 'Bihar'].forEach((n) => map.fill(tl, n, 0, T.ochre));
+    ['Tamil Nadu', 'Kerala'].forEach((n) => map.fill(tl, n, 0, T.teal));
+    txt('<span style="color:' + T.ochre + '">NORTH</span><br><span style="font-size:110px">vs</span><br><span style="color:' + T.teal + '">SOUTH?</span>', { left: '650px', top: '110px', fontSize: '138px' });
+  }
+  tl.seek(tl.duration() + 5, false);
+  window.__ready = true;
+});
+</script></body></html>

@@ -17,5 +17,8 @@ with HTML/CSS/SVG + GSAP scenes, HyperFrames rendering, ElevenLabs narration and
 - **Approvals:** the creator approves the topic, research + script, storyboard, final video and every
   publish. Never change an approved script: create a new version.
 - **Honesty:** never say a feature works without a test or a real run; never claim a commit or push
-  that didn't happen. Commit only when asked.
+  that didn't happen.
+- **Git:** commit and push when the creator asks, and whenever the creator approves something
+  (after `sw approve` or any other recorded approval), commit and push that work at once. Never
+  commit otherwise.
 - **Recording decisions:** update docs/DECISIONS.md and the one file that defines the rule.

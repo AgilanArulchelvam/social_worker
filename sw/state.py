@@ -12,6 +12,7 @@ lapses on its own and the stages that need it refuse to run.
 from __future__ import annotations
 
 import os
+import re
 import time
 from contextlib import contextmanager
 from dataclasses import dataclass, field
@@ -19,10 +20,26 @@ from pathlib import Path
 from typing import Callable
 
 from . import config as cfg
-from .jsonio import hash_obj, hash_path, now, read_json, write_json_atomic
+from .jsonio import files_under, hash_obj, hash_path, now, read_json, sha256_file, write_json_atomic
 
 STATE_SCHEMA = 1
 FORMATS = ("youtube", "reel", "short")
+# One episode can have several Reels or Shorts: a variant is "<base>-<name>", e.g. "reel-r5". It has
+# its own script, storyboard, narration, render and approvals, and the base format's platform settings.
+VARIANT = re.compile(r"^(reel|short)-[a-z0-9]{1,12}$")
+
+
+def is_format(f) -> bool:
+    return f in FORMATS or bool(f and VARIANT.match(f))
+
+
+def base_format(f: str) -> str:
+    """The platform format a format or variant follows: "reel-r5" -> "reel"."""
+    if f in FORMATS:
+        return f
+    if f and VARIANT.match(f):
+        return f.partition("-")[0]
+    raise ValueError(f"unknown format {f!r}: one of {', '.join(FORMATS)}, or a variant like reel-r5")
 SHARED_STAGES = ("topic", "research")
 FORMAT_STAGES = ("script", "storyboard", "scenes", "voice", "timing", "render", "qa", "package",
                  "publish", "analytics")
@@ -44,8 +61,8 @@ def spec(stage: str, fmt: str | None = None) -> Spec:
         if fmt is not None:
             raise ValueError(f"stage {stage} is shared by all formats: don't give a format")
     elif stage in FORMAT_STAGES:
-        if fmt not in FORMATS:
-            raise ValueError(f"stage {stage} needs a format: one of {', '.join(FORMATS)}")
+        if not is_format(fmt):
+            raise ValueError(f"stage {stage} needs a format: one of {', '.join(FORMATS)}, or a variant like reel-r5")
     else:
         raise ValueError(f"unknown stage {stage!r}: one of {', '.join(STAGES)}")
     f = fmt
@@ -80,7 +97,7 @@ def gate_subject(gate: str) -> tuple[str, tuple[str, ...]]:
     name, _, f = gate.partition(":")
     if name == "topic" and not f:
         return "topic", ("topic.md",)
-    if f in FORMATS:
+    if is_format(f):
         if name == "script":
             return f"script:{f}", ("research", f"script/{f}")        # research is approved with the script
         if name == "storyboard":
@@ -287,7 +304,9 @@ class Episode:
         stale = [k for k in needed if not self.is_fresh(k)]
         if stale:
             raise StateError(f"can't approve {gate}: {', '.join(stale)} not done or changed since it ran")
-        a = {"subject": self._hashes(subject), "at": now(), "by": by, "note": note}
+        files = {f.relative_to(self.dir).as_posix(): sha256_file(f)       # so a changed version can be named
+                 for rel in subject for f in files_under(self.dir / rel)}
+        a = {"subject": self._hashes(subject), "files": files, "at": now(), "by": by, "note": note}
         self.state["approvals"][gate] = a
         self.log("approved", gate, by=by, note=note)
         self.save()

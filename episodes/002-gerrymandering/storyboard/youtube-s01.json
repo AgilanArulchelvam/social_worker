@@ -1,0 +1,18 @@
+{
+ "_about": "Scene 1 stills test.",
+ "episode": "002-gerrymandering",
+ "format": "youtube-s01",
+ "script_version": "v1",
+ "scenes": [
+  {
+   "id": "s01_hook",
+   "title": "Hook",
+   "paragraphs": {
+    "from": 1,
+    "to": 11
+   },
+   "transition_in": "cut",
+   "hold_after": 1.5
+  }
+ ]
+}

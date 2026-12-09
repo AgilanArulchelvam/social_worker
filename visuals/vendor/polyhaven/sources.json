@@ -1,0 +1,230 @@
+{
+  "_about": "CC0 assets approved by the creator (7 Dec 2026), fetched by scripts/fetch_assets.py.",
+  "files": [
+    {
+      "path": "polyhaven/asphalt_02/asphalt_02_diff_1k.jpg",
+      "asset": "asphalt_02",
+      "use": "roads",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_02/asphalt_02_diff_1k.jpg",
+      "md5": "fa19772d4817754c3efab708c651f5a8",
+      "source": "https://polyhaven.com/a/asphalt_02",
+      "licence": "CC0 1.0 (Poly Haven, https://polyhaven.com/license)"
+    },
+    {
+      "path": "polyhaven/asphalt_02/asphalt_02_nor_gl_1k.jpg",
+      "asset": "asphalt_02",
+      "use": "roads",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_02/asphalt_02_nor_gl_1k.jpg",
+      "md5": "338da8de636ea36133170578cac82e8e",
+      "source": "https://polyhaven.com/a/asphalt_02",
+      "licence": "CC0 1.0 (Poly Haven, https://polyhaven.com/license)"
+    },
+    {
+      "path": "polyhaven/asphalt_02/asphalt_02_arm_1k.jpg",
+      "asset": "asphalt_02",
+      "use": "roads",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_02/asphalt_02_arm_1k.jpg",
+      "md5": "33820445f43af5e5ee484674b6939271",
+      "source": "https://polyhaven.com/a/asphalt_02",
+      "licence": "CC0 1.0 (Poly Haven, https://polyhaven.com/license)"
+    },
+    {
+      "path": "polyhaven/concrete_pavement/concrete_pavement_diff_1k.jpg",
+      "asset": "concrete_pavement",
+      "use": "pavements and blocks",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_pavement/concrete_pavement_diff_1k.jpg",
+      "md5": "b7a0d071a3406d55a1c3e9a73a06df03",
+      "source": "https://polyhaven.com/a/concrete_pavement",
+      "licence": "CC0 1.0 (Poly Haven, https://polyhaven.com/license)"
+    },
+    {
+      "path": "polyhaven/concrete_pavement/concrete_pavement_nor_gl_1k.jpg",
+      "asset": "concrete_pavement",
+      "use": "pavements and blocks",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_pavement/concrete_pavement_nor_gl_1k.jpg",
+      "md5": "025a1d4e910cf3e5b3d63ada43a791d8",
+      "source": "https://polyhaven.com/a/concrete_pavement",
+      "licence": "CC0 1.0 (Poly Haven, https://polyhaven.com/license)"
+    },
+    {
+      "path": "polyhaven/concrete_pavement/concrete_pavement_arm_1k.jpg",
+      "asset": "concrete_pavement",
+      "use": "pavements and blocks",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_pavement/concrete_pavement_arm_1k.jpg",
+      "md5": "92d5d1f6449deacd7dbd13d1dff26741",
+      "source": "https://polyhaven.com/a/concrete_pavement",
+      "licence": "CC0 1.0 (Poly Haven, https://polyhaven.com/license)"
+    },
+    {
+      "path": "polyhaven/white_plaster_02/white_plaster_02_diff_1k.jpg",
+      "asset": "white_plaster_02",
+      "use": "light walls",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_plaster_02/white_plaster_02_diff_1k.jpg",
+      "md5": "7b10c2686bcfd76d1f309a20fd06b57e",
+      "source": "https://polyhaven.com/a/white_plaster_02",
+      "licence": "CC0 1.0 (Poly Haven, https://polyhaven.com/license)"
+    },
+    {
+      "path": "polyhaven/white_plaster_02/white_plaster_02_nor_gl_1k.jpg",
+      "asset": "white_plaster_02",
+      "use": "light walls",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_plaster_02/white_plaster_02_nor_gl_1k.jpg",
+      "md5": "55fc03203ebf1dc703a380fde93ff502",
+      "source": "https://polyhaven.com/a/white_plaster_02",
+      "licence": "CC0 1.0 (Poly Haven, https://polyhaven.com/license)"
+    },
+    {
+      "path": "polyhaven/white_plaster_02/white_plaster_02_arm_1k.jpg",
+      "asset": "white_plaster_02",
+      "use": "light walls",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_plaster_02/white_plaster_02_arm_1k.jpg",
+      "md5": "4a5a080e2421fac4fa602680bef4c8b1",
+      "source": "https://polyhaven.com/a/white_plaster_02",
+      "licence": "CC0 1.0 (Poly Haven, https://polyhaven.com/license)"
+    },
+    {
+      "path": "polyhaven/plaster_grey_04/plaster_grey_04_diff_1k.jpg",
+      "asset": "plaster_grey_04",
+      "use": "grey walls",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plaster_grey_04/plaster_grey_04_diff_1k.jpg",
+      "md5": "bc8a1530a637d36865f90c86391c75c4",
+      "source": "https://polyhaven.com/a/plaster_grey_04",
+      "licence": "CC0 1.0 (Poly Haven, https://polyhaven.com/license)"
+    },
+    {
+      "path": "polyhaven/plaster_grey_04/plaster_grey_04_nor_gl_1k.jpg",
+      "asset": "plaster_grey_04",
+      "use": "grey walls",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plaster_grey_04/plaster_grey_04_nor_gl_1k.jpg",
+      "md5": "d1ada132c3eea7bee3abe7624c592391",
+      "source": "https://polyhaven.com/a/plaster_grey_04",
+      "licence": "CC0 1.0 (Poly Haven, https://polyhaven.com/license)"
+    },
+    {
+      "path": "polyhaven/plaster_grey_04/plaster_grey_04_arm_1k.jpg",
+      "asset": "plaster_grey_04",
+      "use": "grey walls",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plaster_grey_04/plaster_grey_04_arm_1k.jpg",
+      "md5": "e58082a93ecd66ba5601b181bfa9e98d",
+      "source": "https://polyhaven.com/a/plaster_grey_04",
+      "licence": "CC0 1.0 (Poly Haven, https://polyhaven.com/license)"
+    },
+    {
+      "path": "polyhaven/red_brick_03/red_brick_03_diff_1k.jpg",
+      "asset": "red_brick_03",
+      "use": "brick walls (desaturated in the scene)",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_brick_03/red_brick_03_diff_1k.jpg",
+      "md5": "d157c6d6dd774762b4269927a87fe9b5",
+      "source": "https://polyhaven.com/a/red_brick_03",
+      "licence": "CC0 1.0 (Poly Haven, https://polyhaven.com/license)"
+    },
+    {
+      "path": "polyhaven/red_brick_03/red_brick_03_nor_gl_1k.jpg",
+      "asset": "red_brick_03",
+      "use": "brick walls (desaturated in the scene)",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_brick_03/red_brick_03_nor_gl_1k.jpg",
+      "md5": "e89ce432d9160edb7c902f901756865f",
+      "source": "https://polyhaven.com/a/red_brick_03",
+      "licence": "CC0 1.0 (Poly Haven, https://polyhaven.com/license)"
+    },
+    {
+      "path": "polyhaven/red_brick_03/red_brick_03_arm_1k.jpg",
+      "asset": "red_brick_03",
+      "use": "brick walls (desaturated in the scene)",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_brick_03/red_brick_03_arm_1k.jpg",
+      "md5": "1b5472dd06888c7cf7db63e692e03978",
+      "source": "https://polyhaven.com/a/red_brick_03",
+      "licence": "CC0 1.0 (Poly Haven, https://polyhaven.com/license)"
+    },
+    {
+      "path": "polyhaven/grey_roof_01/grey_roof_01_diff_1k.jpg",
+      "asset": "grey_roof_01",
+      "use": "flat roofs",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grey_roof_01/grey_roof_01_diff_1k.jpg",
+      "md5": "f58db8b990cc7ad0405ad86d6427b923",
+      "source": "https://polyhaven.com/a/grey_roof_01",
+      "licence": "CC0 1.0 (Poly Haven, https://polyhaven.com/license)"
+    },
+    {
+      "path": "polyhaven/grey_roof_01/grey_roof_01_nor_gl_1k.jpg",
+      "asset": "grey_roof_01",
+      "use": "flat roofs",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grey_roof_01/grey_roof_01_nor_gl_1k.jpg",
+      "md5": "dc0fd84b608c1329fe60a6f304a680eb",
+      "source": "https://polyhaven.com/a/grey_roof_01",
+      "licence": "CC0 1.0 (Poly Haven, https://polyhaven.com/license)"
+    },
+    {
+      "path": "polyhaven/grey_roof_01/grey_roof_01_arm_1k.jpg",
+      "asset": "grey_roof_01",
+      "use": "flat roofs",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grey_roof_01/grey_roof_01_arm_1k.jpg",
+      "md5": "3ac580563f88ff80b499e6954836ea04",
+      "source": "https://polyhaven.com/a/grey_roof_01",
+      "licence": "CC0 1.0 (Poly Haven, https://polyhaven.com/license)"
+    },
+    {
+      "path": "polyhaven/roof_slates_03/roof_slates_03_diff_1k.jpg",
+      "asset": "roof_slates_03",
+      "use": "pitched roofs",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/roof_slates_03/roof_slates_03_diff_1k.jpg",
+      "md5": "b416c53d9720ff8b057631ccc6331bf3",
+      "source": "https://polyhaven.com/a/roof_slates_03",
+      "licence": "CC0 1.0 (Poly Haven, https://polyhaven.com/license)"
+    },
+    {
+      "path": "polyhaven/roof_slates_03/roof_slates_03_nor_gl_1k.jpg",
+      "asset": "roof_slates_03",
+      "use": "pitched roofs",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/roof_slates_03/roof_slates_03_nor_gl_1k.jpg",
+      "md5": "bc28f302d4f9345ba462e19436aed93a",
+      "source": "https://polyhaven.com/a/roof_slates_03",
+      "licence": "CC0 1.0 (Poly Haven, https://polyhaven.com/license)"
+    },
+    {
+      "path": "polyhaven/roof_slates_03/roof_slates_03_arm_1k.jpg",
+      "asset": "roof_slates_03",
+      "use": "pitched roofs",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/roof_slates_03/roof_slates_03_arm_1k.jpg",
+      "md5": "3a24a4e9ac51277bcd7423f46c5bb689",
+      "source": "https://polyhaven.com/a/roof_slates_03",
+      "licence": "CC0 1.0 (Poly Haven, https://polyhaven.com/license)"
+    },
+    {
+      "path": "polyhaven/leafy_grass/leafy_grass_diff_1k.jpg",
+      "asset": "leafy_grass",
+      "use": "parks and river banks",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/leafy_grass/leafy_grass_diff_1k.jpg",
+      "md5": "0dbc071e91d6905edfcfbe8eb785a1ab",
+      "source": "https://polyhaven.com/a/leafy_grass",
+      "licence": "CC0 1.0 (Poly Haven, https://polyhaven.com/license)"
+    },
+    {
+      "path": "polyhaven/leafy_grass/leafy_grass_nor_gl_1k.jpg",
+      "asset": "leafy_grass",
+      "use": "parks and river banks",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/leafy_grass/leafy_grass_nor_gl_1k.jpg",
+      "md5": "8279e096e204ea326d57a318869f99df",
+      "source": "https://polyhaven.com/a/leafy_grass",
+      "licence": "CC0 1.0 (Poly Haven, https://polyhaven.com/license)"
+    },
+    {
+      "path": "polyhaven/leafy_grass/leafy_grass_arm_1k.jpg",
+      "asset": "leafy_grass",
+      "use": "parks and river banks",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/leafy_grass/leafy_grass_arm_1k.jpg",
+      "md5": "44fb4e40ef0f3425a7d1a14bc328e4d8",
+      "source": "https://polyhaven.com/a/leafy_grass",
+      "licence": "CC0 1.0 (Poly Haven, https://polyhaven.com/license)"
+    },
+    {
+      "path": "polyhaven/kloppenheim_06_puresky/kloppenheim_06_puresky_2k.hdr",
+      "asset": "kloppenheim_06_puresky",
+      "use": "sky light and reflections",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/kloppenheim_06_puresky_2k.hdr",
+      "md5": "590a829b3cf71216451655e601d542c6",
+      "source": "https://polyhaven.com/a/kloppenheim_06_puresky",
+      "licence": "CC0 1.0 (Poly Haven, https://polyhaven.com/license)"
+    }
+  ]
+}

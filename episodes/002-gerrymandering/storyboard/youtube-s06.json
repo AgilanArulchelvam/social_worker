@@ -1,0 +1,18 @@
+{
+ "_about": "Scene 6 stills test.",
+ "episode": "002-gerrymandering",
+ "format": "youtube-s06",
+ "script_version": "v1",
+ "scenes": [
+  {
+   "id": "s06_why",
+   "title": "Why it matters",
+   "paragraphs": {
+    "from": 58,
+    "to": 66
+   },
+   "transition_in": "cut",
+   "hold_after": 2.0
+  }
+ ]
+}

@@ -1,0 +1,460 @@
+ 
+ Redistricting commission - Wikipedia 
+ Jump to content 
+ Main menu 
+ Main menu 
+ move to sidebar 
+ hide 
+ Navigation
+ Main page Contents Current events Random article About Wikipedia Contact us 
+ Contribute
+ Help Learn to edit Community portal Recent changes Upload file Special pages 
+ Search 
+ Search 
+ Appearance 
+ Donate 
+ Create account 
+ Log in 
+ Personal tools 
+ Donate 
+ Create account 
+ Log in 
+ Contents 
+ move to sidebar 
+ hide 
+ (Top) 
+ 1 
+ Nonpartisan or bipartisan commissions 
+ 2 
+ 2021 redistricting 
+ 3 
+ See also 
+ 4 
+ References 
+ Toggle the table of contents 
+ Redistricting commission 
+ Add languages 
+ Add links 
+ Article 
+ Talk 
+ English 
+ Read 
+ Edit 
+ View history 
+ Save 
+ Tools 
+ Tools 
+ move to sidebar 
+ hide 
+ Actions
+ Read 
+ Edit 
+ View history 
+ Save 
+ General
+ What links here Related changes Upload file Permanent link Page information Cite this page Get shortened URL Switch to legacy parser 
+ Print/export
+ Download as PDF Printable version 
+ In other projects
+ Wikidata item 
+ Appearance 
+ move to sidebar 
+ hide 
+ From Wikipedia, the free encyclopedia 
+ Body established to draw electoral district boundaries 
+ Congressional redistricting methods by state after the 2020 census :
+     Independent commission 
+     Politician commission 
+     Passed by legislature with gubernatorial approval 
+     Passed by legislature, governor plays no role 
+     Passed by legislature, simple majority veto override 
+     Not applicable due to having one at-large district 
+ {{cite news |url=https://www.nytimes.com/2024/07/11/us/utah-supreme-court-gerrymandering.html |title=Utah’s Gerrymandered House Map Ignored Voters’ Will, State Supreme Court Says |author=Michael Wines |date=July 11, 2024 |newspaper=[[The New York Times]]}}</ref>\n"}},"i":0}}]}'> The Ohio Constitution requires that redistricting votes in the Ohio Legislature be bipartisan, with a minimum number of votes required from both parties for a redistricting act to pass Legislative reversal of the redistricting commission created by 2018 Utah Proposition 4 is the subject of a constitutionality lawsuit. [ 1 ] 
+Congressional redistricting methods by state after the 2010 census :
+   State legislatures control redistricting
+   Commissions control redistricting
+   Nonpartisan staff develop the maps, which are then voted on by the state legislature
+   No redistricting due to having only one congressional district
+ In the United States, a redistricting commission is a body, other than the usual state legislative bodies, established to draw electoral district boundaries. Generally the intent is to avoid gerrymandering , or at least the appearance of gerrymandering, by specifying a nonpartisan or bipartisan body to compose the commission that draws district boundaries. 
+ Nonpartisan or bipartisan commissions [ edit ] 
+ As of 2010, [ needs update ] 21 U.S. states have some form of non-partisan or bipartisan redistricting commission. [ 2 ] Of these 21 states, 13 use redistricting commissions to exclusively draw electoral district boundaries (see below). [ 2 ] A 14th state, Iowa, uses a special redistricting process that uses neither the state legislature nor an independent redistricting commission to draw electoral district boundaries (see below). 
+ In 2015, the U.S. Supreme Court ruled in Arizona State Legislature v. Arizona Independent Redistricting Commission that redistricting commissions such as Arizona's, whose redistricting commission process is independent of the state legislature, were constitutional. [ 3 ] 
+ Table key 
+ For purposes of these tables: 
+ Bipartisan means a substantial majority of the commission's membership is reserved for members of the two major U.S. political parties. 
+ Non-partisan means that either, a) the partisan makeup of the commission is not specified beforehand, or b) a substantial portion (i.e. more than one) of the membership of the commission is reserved for political independents or members of so-called third parties . 
+ States currently with commissions or non-legislature systems for redistricting 
+ Type 
+ State & commission 
+ Commission jurisdiction 
+ Commission type & voting 
+ No. of members 
+ Member selection criteria & process [ 2 ] 
+ Legal authority 
+ Commissions responsible for congressional & legislative redistricting 
+ Arizona Independent Redistricting Commission 
+ Congressional & legislative districts 
+ Bipartisan; majority-rules 
+ 5 
+ The commission on appellate court appointees creates a pool of 25 nominees, ten from each of the two largest parties and five not from either of the two largest parties. The highest-ranking officer of the House appoints one from the pool, then the minority leader of the House appoints one, then the highest-ranking officer of the Senate appoints one, then the minority leader of the Senate appoints one. These four appoint a fifth from the pool, not a member of any party already represented on the commission, as chair. If the four deadlock, the commission on appellate court appointments appoints the chair. 
+ Arizona Constitution Article 4, pt. 2, § 1 [ 4 ] 
+ California Citizens Redistricting Commission 
+ Congressional, legislative, BoE districts 
+ Non-partisan; super-majority (majority of each group) needed 
+ 14 
+ The commission was established in 2010 and consists of 14 members: 5 Democrats, 5 Republicans, and 4 members from neither party. Government auditors select 60 registered voters from an applicant pool. Legislative leaders can reduce the pool; the auditors then pick 8 commission members by lottery, and those commissioners pick six additional members for the 14 total. For approval, district boundaries need votes from 3 Democratic commissioners, 3 Republican commissioners, and 3 commissioners from neither party. 
+ California Constitution Article XXI [ 5 ] 
+ Hawaii 
+ Congressional & legislative districts 
+ Bipartisan; majority-rules 
+ 9 
+ No commission member may run for the legislature in the two elections following redistricting. President of the Senate selects two; Speaker of the House selects two. Members of each house belonging to the party or parties different from that of the president or the speaker shall designate one of their number for each house, and the two so designated shall each select two [more?] members of the commission. These eight select the ninth member, who is the chair. 
+ Hawaii Constitution Article IV [ 6 ] 
+ Idaho 
+ Congressional & legislative districts 
+ Bipartisan; 2/3 super-majority required 
+ 6 
+ Leaders of two largest political parties in each house of the legislature each designate one member; chairs of the two parties whose candidates for governor received the most votes in the last election each designate one member. No member may be an elected or appointed official in the state at the time of designation. 
+ Idaho Constitution Article III, § 2 [ 7 ] 
+ Montana 
+ Legislative & congressional districts 
+ Bipartisan; majority-rules(?) 
+ 5 
+ No member may be a public employee or official; members cannot run for public office in the two years after the completion of redistricting. Majority and minority leaders of both houses of the Legislature each select one member; those four select a fifth, who is the chair of the commission. 
+ Montana Constitution Article IV, § 14 [ 8 ] 
+ New Jersey Redistricting Commission (Congressional) & Apportionment Commission (Legislative) 
+ Congressional & legislative districts 
+ Bipartisan; majority rules 
+ Congressional: 13 Legislative: 10 (or 11) 
+ Redistricting Commission: The commission has 13 members. The President of the Senate and Assembly Speaker each name two members; the minority leaders of both houses each name two members; and the state's Democratic and Republican party chairpersons each name two members. The 12 members then select a 13th "tie-breaking" member to chair the commission; if they cannot agree on the 13th member, then each party submits a name to the state's Supreme Court, which then chooses one of the submissions as the 13th member. Apportionment Commission: The chairs of the two major parties each select five members. If these 10 members cannot develop a plan in the allotted time, the chief justice of the state Supreme Court will appoint an 11th member. 
+ New Jersey Constitution Article II, Sec. II [ 9 ] & Article IV, Sec. III [ 10 ] 
+ Washington State Redistricting Commission 
+ Congressional & legislative districts 
+ Bipartisan; majority (of 4) rules 
+ 5 (only 4 voting) 
+ No elected official and no person elected to legislative district, county, or state political party office may serve on the commission. Majority and minority leaders of the House and Senate each select one member. These four select a non-voting fifth member to chair the commission. If they fail to do so by January 31, the state Supreme Court will select the fifth member within five days. No commission member may be a public official. 
+ Washington Constitution Article II, § 43 [ 11 ] 
+ Commissions responsible for legislative redistricting only 
+ Alaska 
+ Legislative districts 
+ Non-partisan; majority-rules 
+ 5 
+ No member may be a public employee or official. Governor appoints two; president of the Senate appoints one; speaker of the House appoints one; chief justice of the Supreme Court appoints one. At least one member must be a resident of each judicial district. 
+ Alaska Constitution Article 6 [ 12 ] 
+ Arkansas 
+ Legislative districts 
+ Non-partisan; majority-rules 
+ 3 
+ Commission consists of the state's governor, secretary of state, and attorney general. 
+ Arkansas Constitution Article 6 [ 13 ] 
+ Colorado 
+ Legislative districts 
+ Non-partisan; Colorado Supreme Court must approve 
+ 11 
+ Legislature selects four: (speaker of the House; House minority leader; Senate majority and minority leaders; or their delegates). Governor selects three. Judiciary selects four. Maximum of four from the legislature. Each congressional district must have at least one person, but no more than two people representing it on the commission. At least one member must live west of the Continental Divide. 
+ Colorado Constitution Article 5, § 48 [ 14 ] 
+ Missouri 
+ Legislative districts 
+ Bipartisan; super-majorities required 
+ Senate: 10 House: 18 
+ No commission member may hold office in the legislature for four years after redistricting. There are two separate redistricting committees, one for each chamber of the legislature. Governor picks one person from each list of two submitted by the two main political parties in each congressional district to form the House committee; governor picks five people from two lists of 10 submitted by the two major political parties in the state to form the Senate committee. 
+ Missouri Constitution Article III, § 2 [ 15 ] & § 7 [ 16 ] 
+ Ohio 
+ Legislative districts 
+ Non-partisan; majority rules 
+ 5 
+ Board consists of the governor, auditor, secretary of state, and two people selected by the legislative leaders of each major political party. 
+ Ohio Constitution Article XI, § 1 [ 17 ] 
+ Pennsylvania 
+ Legislative districts 
+ Bipartisan; majority rules 
+ 5 
+ Majority and minority leaders of the legislative houses each select one member. These four select a fifth to chair. If they fail to do so within 45 days, a majority of the state Supreme Court will select the fifth member. The chair cannot be a public official. 
+ Pennsylvania Constitution Article II, § 17 [ 18 ] 
+ Iowa is a special case: 
+ Redistricting process for Iowa 
+ State 
+ Redistricting jurisdiction 
+ Redistricting type 
+ Redistricting process [ 2 ] 
+ Legal authority 
+ Iowa 
+ Congressional & legislative districts 
+ Non-partisan 
+ Iowa conducts redistricting unlike any other state. The Iowa system does not put the task in the hands of a commission, but rather non-partisan legislative staff develop maps for the Iowa House and Senate, as well as U.S. House districts, without any political or election data (including the addresses of incumbents). A 5-person advisory commission is also formed. This is different from all other states. [ 2 ] The redistricting plans from the non-partisan legislative staff are then presented to the Iowa legislature for a straight "Up" or "Down" vote; if the Legislature rejects the redistricting plans, the process starts over. (Eventually, the Iowa Supreme Court will enter the process if the Legislature fails to adopt a plan three times.) Detailed descriptions of the Iowa system are available from the Iowa legislature. [ 19 ] [ 20 ] 
+ Iowa Constitution Article III, § 37, [ 21 ] and Article III, § 34, § 35, § 36 & § 38 [ 21 ] 
+ Additionally, Maine and Vermont use advisory committees for redistricting. [ 2 ] Connecticut, Illinois, Mississippi, Oklahoma, and Texas have backup redistricting commissions, if efforts at redistricting via the usual legislative process fail. [ 2 ] 
+ 2021 redistricting [ edit ] 
+ In 2021, following the 2020 census , a number of states will begin using new, non-partisan commissions or systems to redraw their legislative and/or congressional districts 
+ States with planned new or changed systems for redistricting 
+ Type 
+ State 
+ Commission jurisdiction 
+ Commission type 
+ No. of members 
+ Appointment procedures and process 
+ Ballot name 
+ Commissions 
+ Colorado 
+ Congressional districts 
+ Non-partisan 
+ 12 
+ 4 Republicans, 4 Democrats, 4 unaffiliated voters; every congressional district will be represented; half will be chosen randomly; half will be chosen by a panel of judges considering factors such as gender, geography, ethnicity 
+ District boundaries will be drawn by independent legislative staff. 
+ To approve a new map, eight of the 12 members must vote in favor of it, including at least 2 unaffiliated members. [ 22 ] 
+ Amendment Y (2018) 
+ Legislative districts 
+ Non-partisan 
+ 12 
+ 4 Republicans, 4 Democrats, 4 unaffiliated voters; every congressional district will be represented; half will be chosen randomly; half will be chosen by a panel of judges considering factors such as gender, geography, ethnicity 
+ District boundaries will be drawn by independent legislative staff. 
+ To approve a new map, eight of the 12 members must vote in favor of it, including at least 2 unaffiliated members. [ 22 ] 
+ Amendment Z (2018) 
+ Michigan 
+ Congressional and legislative districts 
+ Non-partisan 
+ 13 
+ 4 Republicans, 4 Democrats, and 5 members who identify with neither party; no member can be a partisan officeholder, an employee of such an officeholder, or a lobbyist 
+ Citizens can apply, and the Secretary of State picks 200 at random, with party and geographic diversity. Republican and Democratic leaders in the Michigan House and Senate can each reject five names, up to 20 in total. Then the Secretary of State picks the 13 members at random. [ 23 ] 
+The commission will have final say over the entire process of redistricting. [ 24 ] 
+ Proposal 2 (2018) 
+ New York 
+ Congressional and legislative districts 
+ Bipartisan 
+ 10 
+ 2 Members appointed by the Temporary President of the State Senate , 2 appointed by the Speaker of the Assembly , 2 appointed by the Minority leader of the State Senate, 2 appointed by the Minority leader of the Assembly, 2 appointed by the 8 legislatively appointed members. Neither member appointed by the 8 legislative appointees can be members of the 2 largest parties in the New York State Legislature . No member can be an elected partisan official, a partisan officer or employee, a lobbyist, be the chairman of a political party, or the spouse of a partisan elected official 
+ The commission must hold 12 open public meetings, and to create maps, that meet the standards in Article III, §4(c). The maps must then be voted on, by the legislature, and signed by the governor . In the event the legislature rejects, or the governor vetoes the initial plan, and this veto is not overridden by the legislature, the commission must be notified within 15 days of the rejection. If a second proposal is rejected by the legislature, or vetoed by the governor, and not overridden by the legislature, each house of the legislature retains the right to add any amendment, which shall comply with the provisions in the article, to the legislation, which is then sent to the governor, to be signed. [ 25 ] 
+ Proposal 1 (2014) 
+ Virginia 
+ Congressional and legislative districts 
+ Non-partisan 
+ 16 
+ 4 Republicans, 4 Democrats, (2 delegates and 2 senators from each party) and 8 citizens 
+ Citizens can apply, and then a panel of 5 retired judges selects. Congressional maps must be approved by 6 of 8 citizens and 6 of 8 legislators. The state legislative maps must be approved by 6 of 8 citizens and 6 of 8 legislators and 3 out of 4 legislators from the chamber whose maps is being drawn. The legislature must approve commission maps but cannot modify them. If the legislature rejects 2 maps or the commission fails to agree on a map the state supreme court draws the map. [ 26 ] 
+ Question 1 (2020) 
+ Utah 
+ Congressional, legislative, and state school board districts 
+ Non-partisan 
+ 7 
+ 1 member appointed by the governor ; 3 appointed by the Republican leaders of the Utah legislature, 3 appointed by the Democratic leaders of the legislature; members cannot have participated in certain political activities for four or five years prior to their appointment 
+ The commission is required to hold open, public meetings and to create maps that meet the standards set out in Proposition 4 . They would then send their proposal(s) to the state legislature , which can choose to accept or reject the map(s). The chief justice of the Utah Supreme Court will recommend one or more maps to the legislature. The legislature is still allowed to propose maps, but the commission retains the right to review them, and voters could sue to block the implementation of a plan in violation of Prop 4's requirements. [ 27 ] [ 28 ] 
+ Proposition 4 (2018) 
+ Non-commission processes 
+ Ohio 
+ Congressional districts 
+ Bipartisan 
+ a) entire legislature
+ b) 7-member commission 
+ Redistricted maps for congressional districts will require support of 60% of members in both the Ohio House and Senate , including 1/2 of members in the minority party.
+ If the legislature cannot agree, a 7-member commission including the governor , auditor , secretary of state , and 4 legislators (2 from each party), will take responsibility. 
+ Should that commission be unable to reach an agreement, the legislature resumes control of the process, but will have lower thresholds for passing a plan (albeit with stricter rules). [ 29 ] 
+ Issue 1 (2018) 
+ See also [ edit ] 
+ Redistricting 
+ Boundary commissions (United Kingdom) , four bodies in the United Kingdom having equivalent function to state redistricting commissions 
+ References [ edit ] 
+ ↑ Michael Wines (July 11, 2024). "Utah's Gerrymandered House Map Ignored Voters' Will, State Supreme Court Says" . The New York Times . 
+ 1 2 3 4 5 6 7 "2009 Redistricting Commission Table" . National Conference of State Legislatures (NCSL). June 28, 2008 . Retrieved September 6, 2013 . 
+ ↑ "ARIZONA STATE LEGISLATURE v. ARIZONA INDEPENDENT REDISTRICTING COMMISSION ET AL" (PDF) . Supreme Court of the United States. June 29, 2015 . Retrieved June 29, 2015 . 
+ ↑ "Arizona State Legislature" . Retrieved September 7, 2013 . 
+ ↑ "CALIFORNIA CONSTITUTION ARTICLE 21 REDISTRICTING OF SENATE, ASSEMBLY, CONGRESSIONAL AND BOARD OF EQUALIZATION DISTRICTS" . Retrieved September 7, 2013 . 
+ ↑ "THE CONSTITUTION OF THE STATE OF HAWAII ARTICLE IV REAPPORTIONMENT" . Retrieved September 7, 2013 . 
+ ↑ "CONSTITUTION OF THE STATE OF IDAHO ARTICLE III LEGISLATIVE DEPARTMENT" . Retrieved September 7, 2013 . 
+ ↑ "Constitution of Montana -- Article V -- THE LEGISLATURE – Section 14" . Retrieved September 7, 2013 . 
+ ↑ "NEW JERSEY STATE CONSTITUTION 1947 (UPDATED THROUGH AMENDMENTS ADOPTED IN NOVEMBER, 2012) ARTICLE II ELECTIONS AND SUFFRAGE SECTION II" . Retrieved September 7, 2013 . 
+ ↑ "NEW JERSEY STATE CONSTITUTION 1947 (UPDATED THROUGH AMENDMENTS ADOPTED IN NOVEMBER, 2012) ARTICLE IV LEGISLATIVE SECTION III" . Retrieved September 7, 2013 . 
+ ↑ "Washington State Constitution" . Retrieved September 7, 2013 . 
+ ↑ "Alaska Constitution - Article 6 - Legislative Apportionment" . Archived from the original on December 22, 2010 . Retrieved September 7, 2013 . 
+ ↑ "Constitution of the State of Arkansas of 1874" (PDF) . pp.   38– 39. Archived from the original (PDF) on December 21, 2008 . Retrieved September 7, 2013 . 
+ ↑ "Colo. Const. Art. V, Section 48 - COLORADO REVISED STATUTES" . Retrieved September 7, 2013 . 
+ ↑ "Missouri Constitution Article III LEGISLATIVE DEPARTMENT Section 2" . Retrieved September 7, 2013 . 
+ ↑ "Missouri Constitution Article III LEGISLATIVE DEPARTMENT Section 7" . Retrieved September 7, 2013 . 
+ ↑ "The Ohio Constitution [ The 1851 Constitution with Amendments to 2011 ] " . Retrieved September 7, 2013 . 
+ ↑ "Constitution of the Commonwealth of Pennsylvania" . Retrieved September 7, 2013 . 
+ ↑ "The Iowa Legislature - Iowa Redistricting - About Redistricting in Iowa" . The Iowa Legislature . Retrieved September 7, 2013 . 
+ ↑ "LEGISLATIVE GUIDE TO REDISTRICTING IN IOWA" (PDF) . The Iowa Legislature . Retrieved January 19, 2018 . 
+ 1 2 "Constitution of the State of Iowa" (PDF) . Retrieved September 20, 2021 . 
+ 1 2 "Colorado election: Amendments Y and Z pass, changing the way Colorado does redistricting" . Coloradoan . Retrieved February 20, 2019 . 
+ ↑ Egan, Paul (September 21, 2018). "Proposal 2 in Michigan: Pros and cons, what gerrymandering is" . Retrieved August 31, 2020 . 
+ ↑ "Michigan voters approve anti-gerrymandering Proposal 2" . Detroit Free Press . Retrieved February 20, 2019 . 
+ ↑ "Ballotpedia, New York Redistricting Commission Amendment, Proposal 1 (2014)" . 
+ ↑ "Ballotpedia, Virginia Redistricting Commission Amendment" . 
+ ↑ "A voter's guide to Proposition 4: redistricting in Utah" . KSLNewsRadio . November 2, 2018 . Retrieved February 20, 2019 . 
+ ↑ "They've wiped out Prop 2 and Prop 3, but lawmakers say Utah's anti-gerrymandering initiative may survive — for now" . The Salt Lake Tribune . Retrieved February 20, 2019 . 
+ ↑ "Ohio voters just approved Issue 1 to curb gerrymandering in Congress" . Cincinnati.com . Retrieved February 20, 2019 . 
+ v t e Redistricting in the United States By cycle 
+ 1950 
+ 1960 
+ 1970 
+ 1980 
+ 1990 
+ 2000 
+ 2010 
+ 2020 
+ 2025–26 
+ 2027–28 
+ By state 
+ Alabama 
+ Arizona 
+ Arkansas 
+ California 
+ 2025 
+ Florida 
+ 2026 
+ Georgia 
+ Indiana
+ 2025 attempt 
+ Michigan 
+ Missouri 
+ 2025 
+ North Carolina 
+ Ohio 
+ 19th century 
+ Pennsylvania 
+ Tennessee 
+ 2026 
+ Texas 
+ 2003 
+ 2025 
+ Virginia 
+ 2026 
+ Wisconsin 
+ Organizations 
+ California Citizens Redistricting Commission 
+ National Democratic Redistricting Committee 
+ National Republican Redistricting Trust 
+ New Jersey Apportionment Commission 
+ New Jersey Redistricting Commission 
+ Ohio Redistricting Commission 
+ REDMAP 
+ Washington State Redistricting Commission 
+ Related articles 
+ Case law 
+ Congressional apportionment 
+ Gerrymandering 
+ Redistricting commission 
+ v t e Case law related to redistricting in the United States Equal population 
+ Colegrove v. Green (1946) 
+ Baker v. Carr (1962) 
+ Gray v. Sanders (1963) 
+ Wesberry v. Sanders (1964) 
+ Reynolds v. Sims (1964) 
+ Davis v. Mann (1964) 
+ Lucas v. Forty-Fourth Gen. Assembly of Colorado (1964) 
+ Fortson v. Toomb (1965) 
+ Burns v. Richardson (1966) 
+ Avery v. Midland County (1968) 
+ Kirkpatrick v. Preisler (1969) 
+ Wells v. Rockefeller (1969) 
+ Hadley v. Junior College District (1970) 
+ Mahan v. Howell (1973) 
+ Salyer Land Co. v. Tulare Water District (1973) 
+ Gaffney v. Cummings (1973) 
+ White v. Weiser (1973) 
+ Chapman v. Meier (1975) 
+ East Carroll Parish Sch. Bd. v. Marshall (1976) 
+ Ball v. James (1981) 
+ Karcher v. Daggett (1983) 
+ Brown v. Thomson (1983) 
+ Board of Estimate of City of New York v. Morris (1989) 
+ Cox v. Larios (2004) 
+ Tennant v. Jefferson County (2012) 
+ Evenwel v. Abbott (2016) 
+ Harris v. Arizona Independent Redistricting Commission (2016) 
+ Partisan gerrymandering 
+ Gaffney v. Cummings (1973) 
+ Davis v. Bandemer (1986) 
+ Vieth v. Jubelirer (2004) 
+ League of United Latin American Citizens v. Perry (2006) 
+ Gill v. Whitford (2018) 
+ Benisek v. Lamone (2018) 
+ Rucho v. Common Cause / Lamone v. Benisek (2019) 
+ Racial gerrymandering 
+ Gomillion v. Lightfoot (1960) 
+ Wright v. Rockefeller (1964) 
+ Turner v. Fouche (1970) 
+ Connor v. Johnson (1971) 
+ Ely v. Klahr (1971) 
+ Whitcomb v. Chavis (1971) 
+ City of Richmond v. United States (1975) 
+ East Carroll Parish Sch. Bd. v. Marshall 
+ Beer v. United States (1976) 
+ United Jewish Organizations v. Carey (1977) 
+ Wise v. Lipscomb (1978) 
+ Mobile v. Bolden (1980) 
+ City of Rome v. United States (1980) 
+ Rogers v. Lodge (1982) 
+ Escambia County v. McMillan (1984) 
+ Mississippi Republican Executive Committee v. Brooks (1984) 
+ Thornburg v. Gingles (1986) 
+ Clark v. Roemer (1991) 
+ Chisom v. Roemer (1991) 
+ Houston Lawyers' Association v. Attorney General of Texas (1991) 
+ Presley v. Etowah County Comm'n (1992) 
+ Growe v. Emison (1993) 
+ Voinovich v. Quilter (1993) 
+ Shaw v. Reno (1993) 
+ Holder v. Hall (1994) 
+ Johnson v. De Grandy (1994) 
+ United States v. Hays (1995) 
+ Miller v. Johnson (1995) 
+ Shaw v. Hunt (1996) 
+ Bush v. Vera (1996) 
+ Lopez v. Monterey County (1996) 
+ Reno v. Bossier Parish School Board (1997) 
+ Abrams v. Johnson (1997) 
+ Lopez v. Monterey County (1999) 
+ Hunt v. Cromartie (1999) 
+ Reno v. Bossier Parish School Board (2000) 
+ Sinkfield v. Kelley (2000) 
+ Easley v. Cromartie (2001) 
+ Georgia v. Ashcroft (2003) 
+ League of United Latin American Citizens v. Perry (2006) 
+ Bartlett v. Strickland (2009) 
+ Alabama Legislative Black Caucus v. Alabama (2015) 
+ Bethune-Hill v. Virginia State Bd. of Elections (2017) 
+ Cooper v. Harris (2017) 
+ North Carolina v. Covington (2017) 
+ Abbott v. Perez (2018) 
+ North Carolina v. Covington (2018) 
+ Wisconsin Legislature v. Wisconsin Elections Commission (2022) 
+ Allen v. Milligan (2023) 
+ Alexander v. South Carolina State Conference of the NAACP (2024) 
+ Louisiana v. Callais (2026) 
+ Other 
+ Chappelle v. Greater Baton Rouge Airport Dist. (1977) 
+ Upham v. Seamon (1982) 
+ Quinn v. Millsap (1989) 
+ Utah v. Evans (2002) 
+ Branch v. Smith (2003) 
+ Lance v. Dennis (2006) 
+ Lance v. Coffman (2007) 
+ Perry v. Perez (2012) 
+ Arizona State Legislature v. Arizona Independent Redistricting Commission (2015) 
+ Shapiro v. McManus (2015) 
+ Wittman v. Personhuballah (2016) 
+ Virginia House of Delegates v. Bethune-Hill (2019) 
+ Moore v. Harper (2023) 
+ Retrieved from " https://en.wikipedia.org/w/index.php?title=Redistricting_commission&oldid=1384614390 " 
+ Categories : Redistricting commissions Redistricting in the United States Hidden categories: Articles with short description Short description is different from Wikidata Use mdy dates from September 2020 Wikipedia articles in need of updating from October 2026 All Wikipedia articles in need of updating 
+ This page was last edited on 9 November 2026, at 03:50  (UTC) . 
+ Page was rendered with Parsoid . 
+ Text is available under the Creative Commons Attribution-ShareAlike 4.0 License ;
+additional terms may apply. By using this site, you agree to the Terms of Use and Privacy Policy . Wikipedia® is a registered trademark of the Wikimedia Foundation, Inc. , a non-profit organization. 
+ Privacy policy 
+ About Wikipedia 
+ Disclaimers 
+ Contact Wikipedia 
+ Legal & safety contacts 
+ Code of Conduct 
+ Developers 
+ Statistics 
+ Cookie statement 
+ Mobile view 
+ Search 
+ Search 
+ Toggle the table of contents 
+ Redistricting commission 
+ Add languages 
+ Add topic 
+ 

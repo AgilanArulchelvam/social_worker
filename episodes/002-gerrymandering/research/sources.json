@@ -1,0 +1,500 @@
+{
+  "_about": "One entry per source. excerpt: words copied from the source, word for word.",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://blogs.loc.gov/law/2017/02/elbridge-gerry-and-the-monstrous-gerrymander/",
+      "title": "Elbridge Gerry and the Monstrous Gerrymander",
+      "publisher": "Library of Congress",
+      "accessed": "2026-12-06",
+      "kind": "official",
+      "excerpt": "The first “gerrymander” was drawn on a map and signed into law on February 11, 1812. Elbridge Gerry, then governor of Massachusetts, signed into law a redistricting plan designed to keep his political party in power in the upcoming election.",
+      "archive": "archive/loc2017.txt",
+      "published": "2017-02-10"
+    },
+    {
+      "id": "S2",
+      "url": "https://blogs.loc.gov/law/2017/02/elbridge-gerry-and-the-monstrous-gerrymander/",
+      "title": "Elbridge Gerry and the Monstrous Gerrymander",
+      "publisher": "Library of Congress",
+      "accessed": "2026-12-06",
+      "kind": "official",
+      "excerpt": "the picture of the cartoon gerrymander map was published in the Boston Gazette on March 26, 1812",
+      "archive": "archive/loc2017.txt"
+    },
+    {
+      "id": "S3",
+      "url": "https://blogs.loc.gov/law/2017/02/elbridge-gerry-and-the-monstrous-gerrymander/",
+      "title": "Elbridge Gerry and the Monstrous Gerrymander",
+      "publisher": "Library of Congress",
+      "accessed": "2026-12-06",
+      "kind": "official",
+      "excerpt": "Elbridge Gerry did run for reelection as Massachusetts governor in 1812 and lost to Caleb Strong.",
+      "archive": "archive/loc2017.txt"
+    },
+    {
+      "id": "S4",
+      "url": "https://blogs.loc.gov/loc/2024/07/gerrymandering-the-origin-story/",
+      "title": "Gerrymandering: The Origin Story",
+      "publisher": "Library of Congress",
+      "accessed": "2026-12-06",
+      "kind": "official",
+      "excerpt": "The term, originally written as “Gerry-mander,” first was used on March 26, 1812, in the Boston Gazette — a reaction to the redrawing of Massachusetts state senate election districts under Gov. Elbridge Gerry.",
+      "archive": "archive/loc2024.txt",
+      "published": "2024-07"
+    },
+    {
+      "id": "S5",
+      "url": "https://blogs.loc.gov/loc/2024/07/gerrymandering-the-origin-story/",
+      "title": "Gerrymandering: The Origin Story",
+      "publisher": "Library of Congress",
+      "accessed": "2026-12-06",
+      "kind": "official",
+      "excerpt": "He lost the next election, but the redistricting was a success: His party retained control of the legislature.",
+      "archive": "archive/loc2024.txt"
+    },
+    {
+      "id": "S6",
+      "url": "https://www.history.com/articles/gerrymandering-origins-voting",
+      "title": "Gerrymandering origins",
+      "publisher": "History.com",
+      "accessed": "2026-12-06",
+      "kind": "news",
+      "excerpt": "In March 1812, the Boston Gazette ran a political cartoon depicting “a new species of monster”: “The Gerry-mander.”",
+      "archive": "archive/history.txt"
+    },
+    {
+      "id": "S7",
+      "url": "https://www.history.com/articles/gerrymandering-origins-voting",
+      "title": "Gerrymandering origins",
+      "publisher": "History.com",
+      "accessed": "2026-12-06",
+      "kind": "news",
+      "excerpt": "Even though the Jeffersonian Republicans received roughly 49 percent of the vote, they won 29 of the 40 seats in the state Senate.",
+      "archive": "archive/history.txt"
+    },
+    {
+      "id": "S8",
+      "url": "https://en.wikipedia.org/wiki/Gerrymandering",
+      "title": "Gerrymandering",
+      "publisher": "Wikipedia",
+      "accessed": "2026-12-06",
+      "kind": "reference",
+      "excerpt": "\"Packing\" is the practice of concentrating a large number of similar voters into a single district, thereby limiting their influence in other districts.",
+      "archive": "archive/wiki_gerry.txt"
+    },
+    {
+      "id": "S9",
+      "url": "https://en.wikipedia.org/wiki/Gerrymandering",
+      "title": "Gerrymandering",
+      "publisher": "Wikipedia",
+      "accessed": "2026-12-06",
+      "kind": "reference",
+      "excerpt": "\"Cracking\" involves spreading voters of a particular type among many districts in order to deny them a sufficiently large voting bloc in any particular district.",
+      "archive": "archive/wiki_gerry.txt"
+    },
+    {
+      "id": "S10",
+      "url": "https://www.supremecourt.gov/opinions/16pdf/15-1262_db8e.pdf",
+      "title": "Cooper v. Harris, 581 U.S. ___ (2017), opinion and syllabus",
+      "publisher": "Supreme Court of the United States",
+      "accessed": "2026-12-06",
+      "kind": "primary",
+      "excerpt": "This case concerns North Carolina’s redrawing of two congressional districts, District 1 and District 12, after the 2010 census.",
+      "archive": "archive/cooper.txt",
+      "published": "2017-05-22"
+    },
+    {
+      "id": "S11",
+      "url": "https://www.supremecourt.gov/opinions/16pdf/15-1262_db8e.pdf",
+      "title": "Cooper v. Harris, 581 U.S. ___ (2017), opinion and syllabus",
+      "publisher": "Supreme Court of the United States",
+      "accessed": "2026-12-06",
+      "kind": "primary",
+      "excerpt": "No. 15–1262. Argued December 5, 2016—Decided May 22, 2017",
+      "archive": "archive/cooper.txt"
+    },
+    {
+      "id": "S12",
+      "url": "https://www.supremecourt.gov/opinions/16pdf/15-1262_db8e.pdf",
+      "title": "Cooper v. Harris, 581 U.S. ___ (2017), opinion and syllabus",
+      "publisher": "Supreme Court of the United States",
+      "accessed": "2026-12-06",
+      "kind": "primary",
+      "excerpt": "A three-judge District Court held both districts unconstitutional",
+      "archive": "archive/cooper.txt",
+      "notes": "The Court affirmed: \"159 F. Supp. 3d 600, affirmed.\""
+    },
+    {
+      "id": "S13",
+      "url": "https://en.wikipedia.org/wiki/Delimitation_Commission_of_India",
+      "title": "Delimitation Commission of India",
+      "publisher": "Wikipedia",
+      "accessed": "2026-12-03",
+      "kind": "reference",
+      "excerpt": "tasked with redrawing the boundaries of legislative assembly and Lok Sabha constituencies based on the last census",
+      "archive": "archive/wiki_dc.txt"
+    },
+    {
+      "id": "S14",
+      "url": "https://en.wikipedia.org/wiki/Delimitation_Commission_of_India",
+      "title": "Delimitation Commission of India",
+      "publisher": "Wikipedia",
+      "accessed": "2026-12-08",
+      "kind": "reference",
+      "excerpt": "The Commission is an independent body whose orders cannot be challenged in any court of law",
+      "archive": "archive/wiki_dc.txt",
+      "notes": "Not used: Article 329(a) bars court challenges to delimitation laws, but how far courts can review Commission orders is a legal question this episode does not go into."
+    },
+    {
+      "id": "S15",
+      "url": "https://www.supremecourt.gov/opinions/18pdf/18-422_9ol1.pdf",
+      "title": "Rucho v. Common Cause, 588 U.S. ___ (2019), opinion and syllabus",
+      "publisher": "Supreme Court of the United States",
+      "accessed": "2026-12-08",
+      "kind": "primary",
+      "excerpt": "We conclude that partisan gerrymandering claims present political questions beyond the reach of the federal courts.",
+      "archive": "archive/rucho.txt",
+      "published": "2019-06-27"
+    },
+    {
+      "id": "S16",
+      "url": "https://www.supremecourt.gov/opinions/18pdf/18-422_9ol1.pdf",
+      "title": "Rucho v. Common Cause, 588 U.S. ___ (2019), opinion and syllabus",
+      "publisher": "Supreme Court of the United States",
+      "accessed": "2026-12-08",
+      "kind": "primary",
+      "excerpt": "Argued March 26, 2019—Decided June 27, 2019",
+      "archive": "archive/rucho.txt"
+    },
+    {
+      "id": "S17",
+      "url": "https://www.brennancenter.org/our-work/research-reports/gerrymandering-explained",
+      "title": "Gerrymandering, Explained",
+      "publisher": "Brennan Center for Justice",
+      "accessed": "2026-12-08",
+      "kind": "research",
+      "excerpt": "Every 10 years, after the census, states redraw the boundaries of congressional and state legislative districts to reflect population changes, a process known as redistricting.",
+      "archive": "archive/brennan.txt"
+    },
+    {
+      "id": "S18",
+      "url": "https://www.brennancenter.org/our-work/research-reports/gerrymandering-explained",
+      "title": "Gerrymandering, Explained",
+      "publisher": "Brennan Center for Justice",
+      "accessed": "2026-12-08",
+      "kind": "research",
+      "excerpt": "Cracking splits groups of disfavored voters among multiple districts.",
+      "archive": "archive/brennan.txt"
+    },
+    {
+      "id": "S19",
+      "url": "https://www.brennancenter.org/our-work/research-reports/gerrymandering-explained",
+      "title": "Gerrymandering, Explained",
+      "publisher": "Brennan Center for Justice",
+      "accessed": "2026-12-08",
+      "kind": "research",
+      "excerpt": "With packing, map drawers cram members of disfavored groups or parties into as few districts as possible.",
+      "archive": "archive/brennan.txt"
+    },
+    {
+      "id": "S20",
+      "url": "https://www.brennancenter.org/our-work/research-reports/gerrymandering-explained",
+      "title": "Gerrymandering, Explained",
+      "publisher": "Brennan Center for Justice",
+      "accessed": "2026-12-08",
+      "kind": "research",
+      "excerpt": "While gerrymandering sometimes results in oddly shaped districts, that isn’t always the case .",
+      "archive": "archive/brennan.txt"
+    },
+    {
+      "id": "S21",
+      "url": "https://www.brennancenter.org/our-work/research-reports/gerrymandering-explained",
+      "title": "Gerrymandering, Explained",
+      "publisher": "Brennan Center for Justice",
+      "accessed": "2026-12-08",
+      "kind": "research",
+      "excerpt": "odd-looking districts may be so shaped simply because they follow a geographic feature such as a river or city boundaries or because they keep together communities that have common identities or important shared representational needs.",
+      "archive": "archive/brennan.txt"
+    },
+    {
+      "id": "S22",
+      "url": "https://www.brennancenter.org/our-work/research-reports/gerrymandering-explained",
+      "title": "Gerrymandering, Explained",
+      "publisher": "Brennan Center for Justice",
+      "accessed": "2026-12-08",
+      "kind": "research",
+      "excerpt": "In extreme cases, the party drawing the maps may even be able to win a majority of seats even though it wins only a minority of the vote.",
+      "archive": "archive/brennan.txt"
+    },
+    {
+      "id": "S23",
+      "url": "https://www.brennancenter.org/our-work/research-reports/gerrymandering-explained",
+      "title": "Gerrymandering, Explained",
+      "publisher": "Brennan Center for Justice",
+      "accessed": "2026-12-08",
+      "kind": "research",
+      "excerpt": "The result is skewed, unrepresentative maps where electoral outcomes are virtually guaranteed, even when voters’ preferences at the polls shift dramatically.",
+      "archive": "archive/brennan.txt"
+    },
+    {
+      "id": "S24",
+      "url": "https://en.wikipedia.org/wiki/Redistricting_in_the_United_States",
+      "title": "Redistricting in the United States",
+      "publisher": "Wikipedia",
+      "accessed": "2026-12-08",
+      "kind": "reference",
+      "excerpt": "For the United States House of Representatives , and state legislatures, redistricting occurs after each ten-year census .",
+      "archive": "archive/wiki_rus.txt"
+    },
+    {
+      "id": "S25",
+      "url": "https://en.wikipedia.org/wiki/Redistricting_in_the_United_States",
+      "title": "Redistricting in the United States",
+      "publisher": "Wikipedia",
+      "accessed": "2026-12-08",
+      "kind": "reference",
+      "excerpt": "criteria may include attempting to create compact, contiguous districts, trying to keep political units and communities within a single district",
+      "archive": "archive/wiki_rus.txt"
+    },
+    {
+      "id": "S26",
+      "url": "https://en.wikipedia.org/wiki/Redistricting_commission",
+      "title": "Redistricting commission",
+      "publisher": "Wikipedia",
+      "accessed": "2026-12-08",
+      "kind": "reference",
+      "excerpt": "In 2015, the U.S. Supreme Court ruled in Arizona State Legislature v. Arizona Independent Redistricting Commission that redistricting commissions such as Arizona's, whose redistricting commission process is independent of the state legislature, were constitutional.",
+      "archive": "archive/wiki_rc.txt"
+    },
+    {
+      "id": "S27",
+      "url": "https://en.wikipedia.org/wiki/Gerrymandering",
+      "title": "Gerrymandering",
+      "publisher": "Wikipedia",
+      "accessed": "2026-12-08",
+      "kind": "reference",
+      "excerpt": "Even though gerrymandering can be used in other voting systems, it has the most significant impact on voting outcomes in first-past-the-post systems.",
+      "archive": "archive/wiki_gerry.txt"
+    },
+    {
+      "id": "S28",
+      "url": "https://scroll.in/latest/1079712/amit-shahs-assurances-to-southern-states-about-delimitation-not-trustworthy-karnataka-cm",
+      "title": "Amit Shah’s assurances to southern states about delimitation not trustworthy: Karnataka CM",
+      "publisher": "Scroll",
+      "accessed": "2026-12-06",
+      "kind": "news",
+      "excerpt": "However, southern states have expressed concerns that population-based delimitation could give an undue advantage to northern and central states in the Lok Sabha.",
+      "archive": "archive/scroll_ka.txt",
+      "published": "2025-02-27"
+    },
+    {
+      "id": "S29",
+      "url": "https://prsindia.org/billtrack/the-constitution-132nd-amendment-bill-2026",
+      "title": "The Constitution (132nd Amendment) Bill, 2026 [Delimitation Bills of November 2026]",
+      "publisher": "PRS Legislative Research",
+      "accessed": "2026-12-03",
+      "kind": "research",
+      "excerpt": "Through the 42 nd Constitution Amendment in 1976, the total number of seats of each state in Lok Sabha and the total number of seats in State Assemblies was frozen for 25 years based on the 1971 census. The 84 th Constitution Amendment in 2001 extended this freeze until the publication of the first census after 2026.",
+      "archive": "archive/prs132.txt",
+      "notes": "Reused from episode 001 (S2)."
+    },
+    {
+      "id": "S30",
+      "url": "https://prsindia.org/billtrack/the-constitution-132nd-amendment-bill-2026",
+      "title": "The Constitution (132nd Amendment) Bill, 2026 [Delimitation Bills of November 2026]",
+      "publisher": "PRS Legislative Research",
+      "accessed": "2026-12-03",
+      "kind": "research",
+      "excerpt": "The 42 nd Constitution Amendment (1976) deviated from this principle and froze the share of states in Lok Sabha seats based on the 1971 census until 2001. This was done to motivate states to pursue population control policies.",
+      "archive": "archive/prs132.txt",
+      "notes": "Reused from episode 001 (S3)."
+    },
+    {
+      "id": "S31",
+      "url": "https://prsindia.org/billtrack/the-constitution-132nd-amendment-bill-2026",
+      "title": "The Constitution (132nd Amendment) Bill, 2026 [Delimitation Bills of November 2026]",
+      "publisher": "PRS Legislative Research",
+      "accessed": "2026-12-03",
+      "kind": "research",
+      "excerpt": "The share of each state in Lok Sabha seats is currently based on the 1971 census. The Constitution provides that readjustment of the share is not necessary until the relevant figures for the first census after 2026 are published. The Constitution Amendment Bill extends this freeze until 2051.",
+      "archive": "archive/prs132.txt",
+      "notes": "Reused from episode 001 (S8)."
+    },
+    {
+      "id": "S32",
+      "url": "https://prsindia.org/billtrack/the-constitution-132nd-amendment-bill-2026",
+      "title": "The Constitution (132nd Amendment) Bill, 2026 [Delimitation Bills of November 2026]",
+      "publisher": "PRS Legislative Research",
+      "accessed": "2026-12-03",
+      "kind": "research",
+      "excerpt": "Thus, the share of states in Lok Sabha seats would continue to reflect their share in population as per the 1971 census. While the Bill provides for an increase of 50% in the number of seats, the share of states in seats remains largely unchanged.",
+      "archive": "archive/prs132.txt",
+      "notes": "Reused from episode 001 (S9)."
+    },
+    {
+      "id": "S33",
+      "url": "https://prsindia.org/billtrack/the-constitution-132nd-amendment-bill-2026",
+      "title": "The Constitution (132nd Amendment) Bill, 2026 [Delimitation Bills of November 2026]",
+      "publisher": "PRS Legislative Research",
+      "accessed": "2026-12-03",
+      "kind": "research",
+      "excerpt": "The Constitution Amendment Bill provides that the first delimitation after its commencement must increase Lok Sabha seats of each state and union territory (UT) by 50%. It must also increase the number of seats in every State and UT Assembly by 50%.",
+      "archive": "archive/prs132.txt",
+      "notes": "Reused from episode 001 (S17)."
+    },
+    {
+      "id": "S34",
+      "url": "https://prsindia.org/billtrack/the-constitution-132nd-amendment-bill-2026",
+      "title": "The Constitution (132nd Amendment) Bill, 2026 [Delimitation Bills of November 2026]",
+      "publisher": "PRS Legislative Research",
+      "accessed": "2026-12-03",
+      "kind": "research",
+      "excerpt": "Introduced Lok Sabha Nov 30, 2026 Passed Lok Sabha Dec 01, 2026 Passed Rajya Sabha Dec 03, 2026",
+      "archive": "archive/prs132.txt",
+      "notes": "Bill status box Reused from episode 001 (S21)."
+    },
+    {
+      "id": "S35",
+      "url": "https://prsindia.org/billtrack/the-constitution-132nd-amendment-bill-2026",
+      "title": "The Constitution (132nd Amendment) Bill, 2026 [Delimitation Bills of November 2026]",
+      "publisher": "PRS Legislative Research",
+      "accessed": "2026-12-03",
+      "kind": "research",
+      "excerpt": "The Constitution Amendment Bill specifies that delimitation will be based on the latest published census when the Bill is brought into effect. If the Bill is passed, the government has the discretion to bring it into effect immediately, and the 2011 census will be used. The government has the option to wait until relevant figures from the 2027 census are published",
+      "archive": "archive/prs132.txt",
+      "notes": "Reused from episode 001 (S24)."
+    },
+    {
+      "id": "S36",
+      "url": "https://www.thehindu.com/news/national/delimitation-bill-2026-how-lok-sabha-voted-in-december-vs-april/article71767886.ece",
+      "title": "Delimitation Bill 2026: how Lok Sabha voted in December vs April",
+      "publisher": "The Hindu",
+      "accessed": "2026-12-03",
+      "kind": "news",
+      "excerpt": "As many as 363 MPs voted in favour of it, while 166 voted against it while one member abstained",
+      "archive": "archive/th_ls.txt",
+      "notes": "Reused from episode 001 (S44)."
+    },
+    {
+      "id": "S37",
+      "url": "https://www.thehindu.com/news/national/delimitation-bill-women-quota-rajya-sabha-voting-parliament-special-session/article71772502.ece",
+      "title": "Delimitation Bill, women's quota: Rajya Sabha voting",
+      "publisher": "The Hindu",
+      "accessed": "2026-12-03",
+      "kind": "news",
+      "excerpt": "The Rajya Sabha cleared the landmark Bill with 177 members voting in favour and 65 against it",
+      "archive": "archive/th_rs.txt",
+      "notes": "Reused from episode 001 (S45)."
+    },
+    {
+      "id": "S38",
+      "url": "https://www.hindustantimes.com/india-news/lok-sabha-passes-delimitation-constitution-amendment-bills-bjp-congress-dmk-vote-results-101796121206202.html",
+      "title": "363-166: Lok Sabha passes Constitution amendment bill to implement delimitation-linked women's quota",
+      "publisher": "Hindustan Times",
+      "published": "2026-12-01",
+      "accessed": "2026-12-03",
+      "kind": "news",
+      "excerpt": "The final tally in the Lok Sabha for the 132nd Constitution amendment bill stood at 363-166 with one abstention",
+      "archive": "archive/ht_ls.txt",
+      "notes": "Reused from episode 001 (S46)."
+    },
+    {
+      "id": "S39",
+      "url": "https://www.hindustantimes.com/india-news/delimitation-bill-passed-rajya-sabha-womens-reservation-constitutional-amendment-parliament-pm-modi-mallikarjun-kharge-amit-shah-rahul-gandhi-101796289371731.html",
+      "title": "Delimitation bill passed in Rajya Sabha",
+      "publisher": "Hindustan Times",
+      "published": "2026-12-03",
+      "accessed": "2026-12-03",
+      "kind": "news",
+      "excerpt": "with 177 votes polled in favour and 65 against it",
+      "archive": "archive/ht_rs.txt",
+      "notes": "Reused from episode 001 (S47)."
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Delimitation_Commission_of_India",
+      "title": "Delimitation Commission of India",
+      "publisher": "Wikipedia",
+      "accessed": "2026-12-03",
+      "kind": "reference",
+      "archive": "archive/wiki_dc.txt",
+      "id": "S40",
+      "excerpt": "states which had implemented family planning widely like Kerala , Tamil Nadu and Punjab would stand to lose many parliamentary seats and states with poor family planning programs and higher fertility rates like Uttar Pradesh , Bihar and Rajasthan would gain many of the seats",
+      "notes": "Why the freeze was extended: which states would lose and gain Reused from episode 001 (S53)."
+    },
+    {
+      "url": "https://lawstreet.co/executive/lok-sabha-rejects-constitution-131st-amendment-bill-2026-delimitation-package-falls-short-of-two-thirds-majority",
+      "title": "Lok Sabha Rejects Constitution 131st Amendment Bill 2026: Delimitation Package Falls Short of Two-Thirds Majority",
+      "publisher": "LawStreet Journal",
+      "accessed": "2026-12-03",
+      "kind": "news",
+      "archive": "archive/lawstreet.txt",
+      "published": "2026-04-18",
+      "id": "S41",
+      "excerpt": "which rewards higher population growth and penalises states that have achieved demographic stabilisation",
+      "notes": "The southern states' argument Reused from episode 001 (S54)."
+    },
+    {
+      "url": "https://lawstreet.co/executive/lok-sabha-rejects-constitution-131st-amendment-bill-2026-delimitation-package-falls-short-of-two-thirds-majority",
+      "title": "Lok Sabha Rejects Constitution 131st Amendment Bill 2026: Delimitation Package Falls Short of Two-Thirds Majority",
+      "publisher": "LawStreet Journal",
+      "accessed": "2026-12-03",
+      "kind": "news",
+      "archive": "archive/lawstreet.txt",
+      "published": "2026-04-18",
+      "id": "S42",
+      "excerpt": "These projections drove sharp opposition from southern states",
+      "notes": "Southern opposition to the April Bill Reused from episode 001 (S55)."
+    },
+    {
+      "id": "S43",
+      "url": "https://prsindia.org/billtrack/the-constitution-132nd-amendment-bill-2026",
+      "title": "The Constitution (132nd Amendment) Bill, 2026 [Delimitation Bills of November 2026]",
+      "publisher": "PRS Legislative Research",
+      "accessed": "2026-12-03",
+      "kind": "research",
+      "excerpt": "Further, constituencies within each state should have roughly the same population.",
+      "archive": "archive/prs132.txt"
+    },
+    {
+      "id": "S44",
+      "url": "https://prsindia.org/billtrack/the-delimitation-second-bill-2026",
+      "title": "The Delimitation (Second) Bill, 2026",
+      "publisher": "PRS Legislative Research",
+      "accessed": "2026-12-08",
+      "kind": "research",
+      "excerpt": "Introduced Lok Sabha Nov 30, 2026 Passed Lok Sabha Dec 01, 2026 Passed Rajya Sabha Dec 03, 2026",
+      "archive": "archive/prs_del2.txt"
+    },
+    {
+      "id": "S45",
+      "url": "https://prsindia.org/billtrack/the-delimitation-second-bill-2026",
+      "title": "The Delimitation (Second) Bill, 2026",
+      "publisher": "PRS Legislative Research",
+      "accessed": "2026-12-08",
+      "kind": "research",
+      "excerpt": "It will comprise: (i) a Chairperson who is or has been a Supreme Court Judge, (ii) the Chief Election Commissioner or an Election Commissioner nominated by the Chief Election Commissioner, and (iii) the State Election Commissioner of the concerned state. The central government will appoint the Chairperson and fix the Commission's term.",
+      "archive": "archive/prs_del2.txt"
+    },
+    {
+      "id": "S46",
+      "url": "https://prsindia.org/billtrack/the-delimitation-second-bill-2026",
+      "title": "The Delimitation (Second) Bill, 2026",
+      "publisher": "PRS Legislative Research",
+      "accessed": "2026-12-08",
+      "kind": "research",
+      "excerpt": "The Commission will try to ensure that each constituency is geographically compact, and take into account physical features and administrative units.",
+      "archive": "archive/prs_del2.txt"
+    },
+    {
+      "id": "S47",
+      "url": "https://prsindia.org/billtrack/the-delimitation-second-bill-2026",
+      "title": "The Delimitation (Second) Bill, 2026",
+      "publisher": "PRS Legislative Research",
+      "accessed": "2026-12-08",
+      "kind": "research",
+      "excerpt": "The Commission will publish a draft report for every state, and after receiving proposals and holding public sittings, finalise the report.",
+      "archive": "archive/prs_del2.txt"
+    }
+  ]
+}

@@ -7,7 +7,7 @@ from pathlib import Path
 
 from . import config as cfg
 from .jsonio import now, write_json_atomic
-from .state import Episode, StateError
+from .state import Episode, StateError, base_format, is_format
 
 TOPIC_TEMPLATE = """# {title}
 
@@ -60,7 +60,7 @@ def create(root: Path, title: str, *, category: str, formats: list[str] | None =
     if category not in production["categories"]:
         raise StateError(f"unknown category {category!r}: one of {', '.join(production['categories'])}")
     formats = list(formats or production["default_formats"])
-    unknown = [f for f in formats if f not in platforms["formats"]]
+    unknown = [f for f in formats if not is_format(f) or base_format(f) not in platforms["formats"]]
     if unknown:
         raise StateError(f"no platform settings for {', '.join(unknown)} in config/platforms.json")
     slug = slugify(slug or title)

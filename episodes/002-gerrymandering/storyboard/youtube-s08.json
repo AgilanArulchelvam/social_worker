@@ -1,0 +1,18 @@
+{
+ "_about": "India redraws its lines stills test.",
+ "episode": "002-gerrymandering",
+ "format": "youtube-s08",
+ "script_version": "v1",
+ "scenes": [
+  {
+   "id": "s08_india",
+   "title": "India redraws its lines",
+   "paragraphs": {
+    "from": 78,
+    "to": 99
+   },
+   "transition_in": "cut",
+   "hold_after": 2.0
+  }
+ ]
+}

@@ -1,16 +1,17 @@
 {
-  "_about": "Narration settings (DECISIONS.md: Voice). voice_id and model stay null until the creator picks a voice after a test (D1).",
+  "_about": "Narration settings (DECISIONS.md: Voice). voice_id and model are the creator's choice (D1).",
   "provider": "elevenlabs",
-  "route": "api",
+  "route": "mcp",
   "api_key_env": "ELEVENLABS_API_KEY",
-  "voice_id": null,
-  "voice_name": null,
-  "model": null,
+  "voice_id": "KMLpM4tgKxYUlv81Ue0p",
+  "voice_name": "Christian - Warm Documentary Narrator (ElevenLabs library, American English, male)",
+  "model": "eleven_v4",
   "settings": {},
   "section_seconds": {
     "min": 45,
     "max": 180
   },
+  "words_per_minute": 150,
   "regenerate_on_failure": false,
   "pronunciations": {}
 }
