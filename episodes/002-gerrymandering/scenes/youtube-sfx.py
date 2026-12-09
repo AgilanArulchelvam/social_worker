@@ -58,5 +58,5 @@ for n in re.findall(r"^\s*\[(\d+), ", kp, re.M): c("tick", P[int(n)] + 0.15, 0.1
 
 cues.sort(key=lambda x: x["t"])
 out = EP / "audio/youtube/sfx"; out.mkdir(parents=True, exist_ok=True)
-(out / "sfx_cues.json").write_text(json.dumps({"duration": dur, "cues": cues, "room_tone": [[0, dur - 3.4]]}, indent=1))
+(out / "sfx_cues.json").write_text(json.dumps({"duration": dur, "cues": cues, "room_tone": []}, indent=1))
 print(f"{len(cues)} cues -> {out / 'sfx_cues.json'}")

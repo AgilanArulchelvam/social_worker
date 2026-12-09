@@ -35,9 +35,9 @@
     [53, `A newspaper cartoon: ${b('half map, half salamander')}`],
     [56, `Gerry lost his own election · ${b('his party kept control')}`],
     [59, `The link between ${b('votes and seats')} can be bent`],
-    [60, `${b('1')} · Elections become less of a contest`],
-    [62, `${b('2')} · Voters can lose their say`],
-    [64, `${b('3')} · Safe seats: less pressure to listen to the other side`],
+    [60, `${b('1')} · Elections become less of a contest`, 'stack'],
+    [62, `${b('2')} · Voters can lose their say`, 'stack'],
+    [64, `${b('3')} · Safe seats: less pressure to listen to the other side`, 'stack'],
     [66, `Does every vote have ${b('a fair chance to count?')}`],
     [69, `${b('Way 1:')} independent commissions, not politicians`],
     [70, `${b('Way 2:')} rules every district must follow`],
@@ -79,16 +79,51 @@
     const build = SW.SCENES[id];
     SW.SCENES[id] = function (tl, ctx, layer, t) {
       build(tl, ctx, layer, t);
-      const mine = KP.filter(([n]) => { const s = t.p(n); return s >= t.start - 0.01 && s < t.end; });
+      const inScene = KP.filter(([n]) => { const s = t.p(n); return s >= t.start - 0.01 && s < t.end; });
+      const mine = inScene.filter((k) => k[2] !== 'stack');
+      // numbered points (creator, 8 Dec: "point 1 visuals go before we finish saying point 1"): one list
+      // that grows 1, 2, 3 at bottom left. Each point stays while it is explained; earlier points dim.
+      const stack = inScene.filter((k) => k[2] === 'stack');
+      if (stack.length) {
+        const box = SW.html('div', {}, layer);
+        Object.assign(box.style, { position: 'absolute', left: '96px', bottom: '130px', display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '14px' });
+        const last = stack[stack.length - 1][0];
+        const z = Math.min(t.end - 0.25, t.pEnd(last) + 1.2);
+        stack.forEach(([n, html], i) => {
+          const e = card(box, html, 'bl');
+          Object.assign(e.style, { position: 'relative', left: 'auto', bottom: 'auto' });
+          const a = t.p(n) + 0.15;
+          tl.set(e, { autoAlpha: 0 }, 0);
+          tl.fromTo(e, { autoAlpha: 0, y: 12 }, { autoAlpha: 1, y: 0, duration: 0.35, ease: 'power2.out' }, a);
+          if (i + 1 < stack.length) tl.to(e, { color: 'rgba(255,248,234,0.6)', borderLeftColor: 'rgba(230,190,102,0.45)', duration: 0.35 }, t.p(stack[i + 1][0]) + 0.15);
+          tl.to(e, { autoAlpha: 0, duration: 0.3, ease: 'power1.in' }, z - 0.3);
+        });
+      }
       mine.forEach(([n, html, pos], i) => {
         const e = card(layer, html, pos || 'bl');
         const a = t.p(n) + 0.15;
-        const next = i + 1 < mine.length ? t.p(mine[i + 1][0]) : Infinity;
+        const later = inScene.find((k) => t.p(k[0]) > t.p(n)); const next = later ? t.p(later[0]) : Infinity;
         const z = Math.min(next - 0.05, t.end - 0.25, Math.max(t.pEnd(n) + 2.5, a + 3));
         tl.set(e, { autoAlpha: 0 }, 0);
         tl.fromTo(e, { autoAlpha: 0, y: 12 }, { autoAlpha: 1, y: 0, duration: 0.35, ease: 'power2.out' }, a);
         tl.to(e, { autoAlpha: 0, duration: 0.3, ease: 'power1.in' }, Math.max(a + 0.5, z - 0.3));
       });
+      // camera drift (creator, 8 Dec: "from the 3rd minute the video goes and the voice comes in"):
+      // scenes 5 and 8 held still for 5-7 s under the voice. A slow push and sway on the picture
+      // canvas only; HTML text stays put. In Scene 8 it fades out before the question board, whose
+      // card text is placed over the canvas.
+      const DRIFT = { s05_1812: [t.start, t.end], s08_india: [t.start, t.p(95) - 0.6] };
+      const span = DRIFT[id], cv = span && layer.querySelector('canvas');
+      if (cv) {
+        cv.style.transformOrigin = '50% 50%';
+        const amp = (x) => Math.min(1, Math.max(0, (x - span[0]) / 1.5)) * Math.min(1, Math.max(0, (span[1] - x) / 1.2));
+        const set = (x) => {
+          const a = amp(x), s = 1 + a * (0.03 + 0.015 * Math.sin((2 * Math.PI * x) / 11));
+          cv.style.transform = `translate(${(a * 12 * Math.sin((2 * Math.PI * x) / 17)).toFixed(2)}px, ${(a * 6 * Math.sin((2 * Math.PI * x) / 13)).toFixed(2)}px) scale(${s.toFixed(5)})`;
+        };
+        const clock = { x: t.start };
+        tl.fromTo(clock, { x: t.start }, { x: t.end, duration: t.end - t.start, ease: 'none', onUpdate() { set(clock.x); } }, t.start);
+      }
     };
   }
 })();

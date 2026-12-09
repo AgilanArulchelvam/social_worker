@@ -91,13 +91,52 @@
       },
       "tools": {},
       "outputs": {
-        "audio/youtube/takes": "c829796f69368bf8b588a93cc1354af370ea18fd02f139d278d5e7ad004ea9ee"
+        "audio/youtube/takes": "a0714e5dddf068d637c676409fafa02dc3a56e9c5ee08ba5b3d862db2472f7bf"
       },
-      "started": "2026-12-08T12:15:15+00:00",
-      "finished": "2026-12-08T12:15:15+00:00",
+      "started": "2026-12-09T03:06:23+00:00",
+      "finished": "2026-12-09T03:06:23+00:00",
+      "error": null,
+      "attempts": 2,
+      "failures": 0,
+      "provider": null,
+      "cost": null
+    },
+    "script:reel": {
+      "status": "done",
+      "key": "0913825208bcb2d65207c682bd182e53da80419eec134383005c390f9a2af9f8",
+      "inputs": {
+        "research": "65cf25ba45e82da9d1d9e79041376120f8200b31b6e8e5ad66d4937f27830aaf"
+      },
+      "configs": {},
+      "tools": {},
+      "outputs": {
+        "script/reel": "6e7d37188b5393c3618302304a367c4392551518e06a11ce0ea4fc49b336d369"
+      },
+      "started": "2026-12-09T03:02:12+00:00",
+      "finished": "2026-12-09T03:02:12+00:00",
       "error": null,
       "attempts": 1,
       "failures": 0,
+      "provider": null,
+      "cost": null
+    },
+    "scenes:youtube": {
+      "status": "failed",
+      "key": "bcfa03439c71aa02d61a73128a7f508551c79124bc30d62ae72f0d3ba7c42a0e",
+      "inputs": {
+        "storyboard/youtube.json": "cec1552d371d9daaa6518c664a4d5f67e6ea5868e6ddd778636dc6241923c966"
+      },
+      "configs": {
+        "visual_style": "638db72737672a9d39ee14f89a039710e02af2bdfec29bfa562bbd4a348d74d9",
+        "platforms": "33c2cd8ed561e0351955633c465013de4e76cd6c61c7ccf88ebe7e5188d826d1"
+      },
+      "tools": {},
+      "outputs": {},
+      "started": "2026-12-09T03:06:23+00:00",
+      "finished": "2026-12-09T03:06:23+00:00",
+      "error": "StageFailed: produced no output at: scenes/youtube",
+      "attempts": 1,
+      "failures": 1,
       "provider": null,
       "cost": null
     }
@@ -158,6 +197,39 @@
       "at": "2026-12-08T12:19:44+00:00",
       "by": "creator",
       "note": "Creator replied 'Approved do it in a single run' in the Claude Code session chat on 8 Dec 2026 to changing only the storyboard's script reference from v1 to v2"
+    },
+    "script:reel": {
+      "subject": {
+        "research": "65cf25ba45e82da9d1d9e79041376120f8200b31b6e8e5ad66d4937f27830aaf",
+        "script/reel": "6e7d37188b5393c3618302304a367c4392551518e06a11ce0ea4fc49b336d369"
+      },
+      "files": {
+        "research/archive/brennan.txt": "70ae7497e2e09f6734a3b278cca18aa0275dae210e666e3b1549cc14f85d8f7b",
+        "research/archive/cooper.txt": "cebfeb1635fce7cea243659230133511f5c81d0ce44a546b631aed2ed98abde1",
+        "research/archive/history.txt": "8a97a491aa7627ab28941734700d08e81670693ef024c921cdee65df34852b5b",
+        "research/archive/ht_ls.txt": "275fff2b5f777e4af30360fb20ce5ab4da8d1fc8223787e97191c62bb01e9527",
+        "research/archive/ht_rs.txt": "902225cf02dd136cbb27b3cbbe44f07dc62d88259877db9c822352f97b6eabb5",
+        "research/archive/lawstreet.txt": "06d9172fffdeaa2994fe85fa0d44a2c659a5744f6ddc828341c8bb03dcd99f35",
+        "research/archive/loc2017.txt": "df59dde44664a3d686d59b54dbb024fa2270c0d9d5ede495bc8fd1cacc4b7977",
+        "research/archive/loc2024.txt": "28574f723ca678dd704caf15355fb0b2af00959ba1cd93c3433d1e8f8fbd65e2",
+        "research/archive/prs132.txt": "a0cd01bc59dc7b8a372de3ff1138670953ab1d868051a263303bf1212b4ba000",
+        "research/archive/prs_del2.txt": "a0c8017388729905ed92be871125988ad437ee8b2bb4c8dd6b1a1be3ee34adbd",
+        "research/archive/rucho.txt": "222546cf452ee14225da6e0c5f275f0d189eeb6556cf9ed6e5f32235cc56e79a",
+        "research/archive/scroll_ka.txt": "717aa20efd90d67ea3f98dc17d1d4367eb830ba037555d77408c3defd59707fc",
+        "research/archive/th_ls.txt": "9407c85eac9e86419b3107ae47888301857c6605a759837360cdff83545b634e",
+        "research/archive/th_rs.txt": "a944735ca3eb7eb3910ec15d2ca3776e7aa99ec96e3a820271bbb6e6a4960b6b",
+        "research/archive/wiki_dc.txt": "8847c29ffcdf43d4fc8b6ebf195b90cd768a4ce1683368a63f485996577865a8",
+        "research/archive/wiki_gerry.txt": "fa287a85dcf5e837cad6a03b8138d1a3f11404868ec648896466ddee56fead05",
+        "research/archive/wiki_rc.txt": "ea8357dfd8eb69d0038a19aa50c1f1229862c520a5374ab436d082d72157f3be",
+        "research/archive/wiki_rus.txt": "1771dbb3d051a7860e19a8d177323dccfcacbe7113ac3f4d969c1e5ed07cd428",
+        "research/claims.json": "99dddfa11e3a80478e7705b379d18b293f214a87e8fcee12d57b7e22ca9edfa8",
+        "research/research.md": "dcdf6a5257fc1d4486394885eca9bbc8c6396d5cdb4dbfa499f8c9629d80a72e",
+        "research/sources.json": "82207ba3a713fe382b061d531ff0f7c7c5439ed7382b11e865cb3836ac82f5a7",
+        "script/reel/v1.md": "13c263479c3d28613016786c3e3300657caca71475692b020743e8328f41d7cd"
+      },
+      "at": "2026-12-09T03:06:23+00:00",
+      "by": "creator",
+      "note": "Creator, Claude Code session 9 Dec 2026: 'Approved both' (reel script v1 and YouTube cut v5)"
     }
   },
   "history": [
@@ -315,6 +387,50 @@
       "stage": "storyboard:youtube",
       "by": "creator",
       "note": "Creator replied 'Approved do it in a single run' in the Claude Code session chat on 8 Dec 2026 to changing only the storyboard's script reference from v1 to v2"
+    },
+    {
+      "at": "2026-12-09T03:02:12+00:00",
+      "event": "started",
+      "stage": "script:reel",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-09T03:02:12+00:00",
+      "event": "done",
+      "stage": "script:reel",
+      "cost": null
+    },
+    {
+      "at": "2026-12-09T03:06:23+00:00",
+      "event": "approved",
+      "stage": "script:reel",
+      "by": "creator",
+      "note": "Creator, Claude Code session 9 Dec 2026: 'Approved both' (reel script v1 and YouTube cut v5)"
+    },
+    {
+      "at": "2026-12-09T03:06:23+00:00",
+      "event": "started",
+      "stage": "scenes:youtube",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-09T03:06:23+00:00",
+      "event": "failed",
+      "stage": "scenes:youtube",
+      "error": "StageFailed: produced no output at: scenes/youtube",
+      "cost": null
+    },
+    {
+      "at": "2026-12-09T03:06:23+00:00",
+      "event": "started",
+      "stage": "voice:youtube",
+      "attempt": 2
+    },
+    {
+      "at": "2026-12-09T03:06:23+00:00",
+      "event": "done",
+      "stage": "voice:youtube",
+      "cost": null
     }
   ]
 }
