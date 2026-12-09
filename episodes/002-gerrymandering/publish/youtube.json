@@ -1,16 +1,36 @@
 {
-  "_about": "Publishing in progress, not yet confirmed. Written by hand until `sw publish` exists (WP9).",
+  "_about": "What was posted, where and when. Written by hand until `sw publish` exists (WP9).",
   "format": "youtube",
   "platform": "youtube",
   "channel_id": "UCbU4w4gtrXClFg8IoYhGoKA",
-  "status": "not confirmed",
-  "attempt": {
-    "at": "2026-12-09T03:38Z",
-    "title": "Gerrymandering Explained: How Politicians Choose Their Voters",
-    "privacy": "public",
-    "video_file": "output/renders/002-gerrymandering/youtube-upload.mp4 (H.264 CRF 18 copy of youtube-final.mp4, audio unchanged)",
-    "video_sha256": "a99c2a02769987a8b5ecee9ae087cdb31d6ed833999d0a0a358770952233bb1a",
-    "result": "Composio YOUTUBE_MULTIPART_UPLOAD_VIDEO returned 'response payload too large'; the next YouTube API calls returned quotaExceeded, and the video is not in the channel's public feed. Treated as not posted; to be checked after the quota resets (08:00 UTC) before any retry, so no duplicate is made."
+  "handle": "@thesocial_worker01",
+  "video_id": "tCD1d-F4oc0",
+  "url": "https://www.youtube.com/watch?v=tCD1d-F4oc0",
+  "privacy": "public",
+  "uploaded_at": "2026-12-09T08:31Z",
+  "title": "Gerrymandering Explained: How Politicians Choose Their Voters",
+  "category_id": "27",
+  "tags": [
+    "gerrymandering",
+    "redistricting",
+    "elections",
+    "democracy",
+    "packing and cracking",
+    "delimitation",
+    "India",
+    "explainer"
+  ],
+  "approved_cut": "review/youtube/002-gerrymandering-youtube-v5.mp4",
+  "video_file": "output/renders/002-gerrymandering/youtube-upload-small.mp4: H.264 2-pass re-encode of youtube-final.mp4 at about 1.95 Mbit/s video (112 MB), audio copied unchanged",
+  "video_sha256": "9815d8414f2e94f891d956470191517a2d11e8e01ee42b442a03e79d1b78e38d",
+  "why_reencoded": "Composio YOUTUBE_MULTIPART_UPLOAD_VIDEO refused the 616 MB CRF 18 copy twice with 'payload too large' (413) and made no video; episode 001's 111 MB film had gone through, so the film was re-encoded to the same size.",
+  "description": "publish/youtube-description.txt (same as review/youtube/package/description.txt)",
+  "captions": {
+    "language": "en",
+    "file": "review/youtube/package/captions.en.srt",
+    "status": "serving"
   },
-  "requested_by": "creator: \"Post all the content youtube video,reel  and Shorts\" (Claude Code session, 9 Dec 2026)"
+  "earlier_attempts": "2026-12-09T03:38Z: 616 MB copy, 'payload too large', then quotaExceeded; checked the uploads list before retrying: no video had been made, so no duplicate.",
+  "requested_by": "creator: \"Post all the content youtube video,reel  and Shorts\" and \"Post the youtube videos and shorts\" (Claude Code session, 9 Dec 2026)",
+  "via": "Composio YOUTUBE_MULTIPART_UPLOAD_VIDEO + YOUTUBE_UPLOAD_CAPTION_TRACK"
 }

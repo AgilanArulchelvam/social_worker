@@ -1,0 +1,20 @@
+{
+  "_about": "What was posted, where and when. Written by hand until `sw publish` exists (WP9).",
+  "format": "reel (posted as a YouTube Short)",
+  "platform": "youtube",
+  "channel_id": "UCbU4w4gtrXClFg8IoYhGoKA",
+  "handle": "@thesocial_worker01",
+  "video_id": "mNzoSWO9Z1E",
+  "url": "https://www.youtube.com/shorts/mNzoSWO9Z1E",
+  "privacy": "public",
+  "uploaded_at": "2026-12-09T08:32Z",
+  "title": "Gerrymandering Explained: How Politicians Choose Their Voters #Shorts",
+  "description": "publish/short-description.txt (the approved reel caption, with the film's link and #Shorts)",
+  "video_file": "output/renders/002-gerrymandering/reel-final.mp4",
+  "video_sha256": "d4a9c1d9ac9bcc9231eecb56eebef04b77b62fb4c58799f6af1b6aa8c7de1e4f",
+  "same_file_as": "publish/reel.json (Instagram)",
+  "subtitles": "none",
+  "links_to": "https://www.youtube.com/watch?v=tCD1d-F4oc0",
+  "requested_by": "creator: \"Post all the content youtube video,reel  and Shorts\" and \"Post the youtube videos and shorts\" (Claude Code session, 9 Dec 2026)",
+  "via": "Composio YOUTUBE_MULTIPART_UPLOAD_VIDEO"
+}
