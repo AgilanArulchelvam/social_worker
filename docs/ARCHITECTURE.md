@@ -475,8 +475,8 @@ See [IMPLEMENTATION_PLAN.md](IMPLEMENTATION_PLAN.md).
    files; nothing depends on one session remembering everything.
 6. **Connector capability gaps** (YouTube captions, thumbnails, analytics through Composio).
    *Mitigation:* verify in WP9 before relying on them; manual upload as a documented fallback.
-7. **Disputed borders and names on maps.** *Mitigation:* a written policy (D7) and a map
-   annotation that names the convention used.
+7. **Disputed borders and names on maps.** *Mitigation:* a written policy (D7): disputed areas hatched and dashed.
+   The convention sentence is no longer shown on screen (the creator, 9 Dec 2026).
 8. **HyperFrames is pinned at 0.10.2.** An upgrade may change behaviour. *Mitigation:* pinned
    version; a fixture-render test before any upgrade.
 
@@ -495,7 +495,7 @@ See [IMPLEMENTATION_PLAN.md](IMPLEMENTATION_PLAN.md).
 | D4 | Large media: Git LFS, or outside git with a backup folder | **Outside git** plus a backup to a cloud drive of your choice; git stores hashes and manifests |
 | D5 | Music and SFX source | Free-licence libraries with recorded licences (for example YouTube Audio Library, downloaded by hand), or a subscription library you already have |
 | D6 | Depicting real people (politicians, public figures) | **No likeness**: a neutral figure, silhouette or name card. Use a real photo only if you have the rights |
-| D7 | Policy for disputed borders and names | Show de facto control with a dashed line for disputed areas, and name the convention on screen |
+| D7 | Policy for disputed borders and names | Show de facto control with a dashed line and hatching for disputed areas; no convention sentence on screen (the creator, 9 Dec 2026) |
 | D8 | Audience, language, posting times | English; global; times decided after the pilot |
 | D9 | Subtitles: burned in for reels, sidecar for YouTube | Yes to both |
 | D10 | LLM work in Claude Code sessions (no API bill) or the Claude API (fully automatic) | **Claude Code sessions** |
