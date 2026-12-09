@@ -1,0 +1,241 @@
+{
+ "_about": "Storyboard (docs/VISUAL_STANDARD.md). Paragraph numbers: `sw script text 003-one-nation-one-election --format reel-r3 --numbered`.",
+ "episode": "003-one-nation-one-election",
+ "format": "reel-r3",
+ "script_version": "v1",
+ "notes": "Reel 3: it happened before. Portrait cut of the approved Scene 5 timeline, turned vertical. Faceless figures; generic parliament; no convention sentence on maps (D7). No burned-in captions (Reels rule, 3 Dec 2026).",
+ "scenes": [
+  {
+   "id": "s01_hook",
+   "title": "Hook",
+   "paragraphs": {
+    "from": 1,
+    "to": 1
+   },
+   "purpose": "Not new: India has largely done it before.",
+   "setting": "The paper timeline",
+   "visual": "The two paper tracks, LOK SABHA and STATE ASSEMBLIES, run top to bottom side by side.",
+   "layout": "Portrait 1080x1920: picture fills the frame; all text and the key action between 288 and 1248 px down and 120-888 px across.",
+   "camera": "Tilt down",
+   "beats": [
+    {
+     "at": "p1",
+     "action": "Tracks unroll"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "INDIA HAS DONE THIS BEFORE",
+     "claims": [
+      "C8"
+     ],
+     "role": "title"
+    }
+   ],
+   "source_cards": [],
+   "characters": [],
+   "assets": [
+    {
+     "id": "s05_history",
+     "kind": "component",
+     "status": "to_build",
+     "path": "episodes/003-one-nation-one-election/scenes/youtube.js",
+     "describes": "The approved YouTube s05_history (two-track timeline, vertical), reframed for portrait."
+    }
+   ],
+   "transition_in": "cut",
+   "hold_after": 0.4,
+   "illustration": false,
+   "sfx": [
+    "paper unroll"
+   ]
+  },
+  {
+   "id": "s02_history",
+   "title": "History",
+   "paragraphs": {
+    "from": 2,
+    "to": 4
+   },
+   "purpose": "Together, then apart.",
+   "setting": "The paper timeline",
+   "visual": "Year markers 1951-52, 1957, 1962, 1967 land on both tracks; some assembly markers drift off in 1968-69; the Lok Sabha track breaks at 1970; 1971 appears alone.",
+   "layout": "Portrait 1080x1920: picture fills the frame; all text and the key action between 288 and 1248 px down and 120-888 px across.",
+   "camera": "Camera follows down the timeline",
+   "beats": [
+    {
+     "at": "p2",
+     "action": "Four joint years land"
+    },
+    {
+     "at": "p3",
+     "action": "Assemblies drift; track snaps at 1970"
+    },
+    {
+     "at": "p4",
+     "action": "1971 alone; tracks separate"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "1951â€“52 Â· 1957 Â· 1962 Â· 1967: MOSTLY TOGETHER",
+     "claims": [
+      "C8"
+     ],
+     "role": "label"
+    },
+    {
+     "text": "1968â€“69: SOME ASSEMBLIES DISSOLVED EARLY",
+     "claims": [
+      "C9"
+     ],
+     "role": "label"
+    },
+    {
+     "text": "1970: LOK SABHA DISSOLVED EARLY",
+     "claims": [
+      "C9"
+     ],
+     "role": "label"
+    },
+    {
+     "text": "1971: FRESH NATIONAL ELECTION",
+     "claims": [
+      "C10"
+     ],
+     "role": "label"
+    }
+   ],
+   "source_cards": [
+    {
+     "text": "Source: PRS Legislative Research; High-Level Committee report, 2024",
+     "claims": [
+      "C8",
+      "C9",
+      "C10"
+     ]
+    }
+   ],
+   "characters": [],
+   "assets": [
+    {
+     "id": "s05_history",
+     "kind": "component",
+     "status": "to_build",
+     "path": "episodes/003-one-nation-one-election/scenes/youtube.js",
+     "describes": "The approved YouTube s05_history (two-track timeline, vertical), reframed for portrait."
+    }
+   ],
+   "transition_in": "cut",
+   "hold_after": 0.4,
+   "illustration": false,
+   "sfx": [
+    "snap at 1970"
+   ]
+  },
+  {
+   "id": "s03_now",
+   "title": "Now",
+   "paragraphs": {
+    "from": 5,
+    "to": 5
+   },
+   "purpose": "A bill proposes bringing them back together.",
+   "setting": "The approved parliament at dusk",
+   "visual": "Cut to the generic parliament at dusk; a bill card slides up.",
+   "layout": "Portrait 1080x1920: picture fills the frame; all text and the key action between 288 and 1248 px down and 120-888 px across.",
+   "camera": "Slow push",
+   "beats": [
+    {
+     "at": "p5",
+     "action": "Bill card"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "CONSTITUTION (129TH AMENDMENT) BILL",
+     "claims": [
+      "C24"
+     ],
+     "role": "label"
+    }
+   ],
+   "source_cards": [
+    {
+     "text": "Source: PRS Legislative Research",
+     "claims": [
+      "C24"
+     ]
+    }
+   ],
+   "characters": [],
+   "assets": [
+    {
+     "id": "s14_power",
+     "kind": "component",
+     "status": "to_build",
+     "path": "episodes/003-one-nation-one-election/scenes/youtube.js",
+     "describes": "The approved YouTube s14_power (generic parliament at dusk), reframed for portrait."
+    }
+   ],
+   "transition_in": "cut",
+   "hold_after": 0.4,
+   "illustration": false,
+   "sfx": [
+    "paper slide"
+   ]
+  },
+  {
+   "id": "s04_payoff",
+   "title": "Payoff",
+   "paragraphs": {
+    "from": 6,
+    "to": 7
+   },
+   "purpose": "Then versus now; send to the film.",
+   "setting": "India at night",
+   "visual": "The India map lights state by state; end card.",
+   "layout": "Portrait 1080x1920: picture fills the frame; all text and the key action between 288 and 1248 px down and 120-888 px across.",
+   "camera": "Pull back",
+   "beats": [
+    {
+     "at": "p6",
+     "action": "Map lights"
+    },
+    {
+     "at": "p7",
+     "action": "End card"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "THEN vs NOW",
+     "claims": [],
+     "role": "title"
+    },
+    {
+     "text": "Full documentary on YouTube",
+     "claims": [],
+     "role": "caption"
+    }
+   ],
+   "source_cards": [],
+   "characters": [],
+   "assets": [
+    {
+     "id": "s14_power",
+     "kind": "component",
+     "status": "to_build",
+     "path": "episodes/003-one-nation-one-election/scenes/youtube.js",
+     "describes": "The approved YouTube s14_power (India map), reframed for portrait."
+    }
+   ],
+   "transition_in": "cut",
+   "hold_after": 0.4,
+   "illustration": false,
+   "sfx": [
+    "low swell"
+   ]
+  }
+ ]
+}

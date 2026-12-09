@@ -1,0 +1,256 @@
+{
+ "_about": "Storyboard (docs/VISUAL_STANDARD.md). Paragraph numbers: `sw script text 003-one-nation-one-election --format short-s3 --numbered`.",
+ "episode": "003-one-nation-one-election",
+ "format": "short-s3",
+ "script_version": "v1",
+ "notes": "Short 3: dictatorship? Portrait cut of the approved Scenes 10, 11, 13 and 15. Captions burned in; scene text stays above them. Faceless figures; generic parliament; no convention sentence on maps (D7).",
+ "scenes": [
+  {
+   "id": "s01_question",
+   "title": "The question",
+   "paragraphs": {
+    "from": 1,
+    "to": 2
+   },
+   "purpose": "Could it lead to dictatorship? Not automatically.",
+   "setting": "The parliament at dusk",
+   "visual": "The generic parliament at dusk; NOT AUTOMATICALLY lands.",
+   "layout": "Portrait 1080x1920: picture fills the frame; all text and the key action between 288 and 1248 px down and 120-888 px across.",
+   "camera": "Slow push",
+   "beats": [
+    {
+     "at": "p1",
+     "action": "Question"
+    },
+    {
+     "at": "p2",
+     "action": "Answer lands"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "DICTATORSHIP?",
+     "claims": [],
+     "role": "title"
+    },
+    {
+     "text": "NOT AUTOMATICALLY",
+     "claims": [],
+     "role": "caption"
+    }
+   ],
+   "source_cards": [],
+   "characters": [],
+   "assets": [
+    {
+     "id": "s14_power",
+     "kind": "component",
+     "status": "to_build",
+     "path": "episodes/003-one-nation-one-election/scenes/youtube.js",
+     "describes": "The approved YouTube s14_power (parliament at dusk), reframed for portrait."
+    }
+   ],
+   "transition_in": "cut",
+   "hold_after": 0.4,
+   "illustration": false,
+   "sfx": [
+    "low hit"
+   ]
+  },
+  {
+   "id": "s02_examples",
+   "title": "Examples",
+   "paragraphs": {
+    "from": 3,
+    "to": 3
+   },
+   "purpose": "Sweden and South Africa vote together, with separate ballots.",
+   "setting": "Night, the two countries",
+   "visual": "Sweden with three layers and its three coloured ballots; South Africa with its layers and ballots.",
+   "layout": "Portrait 1080x1920: picture fills the frame; all text and the key action between 288 and 1248 px down and 120-888 px across.",
+   "camera": "Cut between them",
+   "beats": [
+    {
+     "at": "p3",
+     "action": "Sweden, then South Africa"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "SWEDEN: SAME DAY, 3 BALLOTS",
+     "claims": [
+      "C17",
+      "C18"
+     ],
+     "role": "label"
+    },
+    {
+     "text": "SOUTH AFRICA: NATIONAL + PROVINCIAL TOGETHER",
+     "claims": [
+      "C19"
+     ],
+     "role": "label"
+    }
+   ],
+   "source_cards": [
+    {
+     "text": "Source: Swedish Election Authority; SAnews",
+     "claims": [
+      "C17",
+      "C18",
+      "C19"
+     ]
+    }
+   ],
+   "characters": [],
+   "assets": [
+    {
+     "id": "s10_sweden",
+     "kind": "component",
+     "status": "to_build",
+     "path": "episodes/003-one-nation-one-election/scenes/youtube.js",
+     "describes": "The approved YouTube s10_sweden (layers and ballots), reframed for portrait."
+    },
+    {
+     "id": "s11_south_africa",
+     "kind": "component",
+     "status": "to_build",
+     "path": "episodes/003-one-nation-one-election/scenes/youtube.js",
+     "describes": "The approved YouTube s11_south_africa (layers and ballots), reframed for portrait."
+    }
+   ],
+   "transition_in": "cut",
+   "hold_after": 0.4,
+   "illustration": false,
+   "sfx": [
+    "paper drops"
+   ]
+  },
+  {
+   "id": "s03_questions",
+   "title": "The real questions",
+   "paragraphs": {
+    "from": 4,
+    "to": 7
+   },
+   "purpose": "India's open questions, ending on the deferral gap.",
+   "setting": "The PRS card",
+   "visual": "Three questions appear one by one; then the terracotta PRS card: NO TIME LIMIT SPECIFIED, with the arrow that keeps extending.",
+   "layout": "Portrait 1080x1920: picture fills the frame; all text and the key action between 288 and 1248 px down and 120-888 px across.",
+   "camera": "Slow push-in",
+   "beats": [
+    {
+     "at": "p5",
+     "action": "National campaigns?"
+    },
+    {
+     "at": "p6",
+     "action": "State space?"
+    },
+    {
+     "at": "p7",
+     "action": "PRS card: no time limit"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "NATIONAL CAMPAIGNS DOMINATE?",
+     "claims": [],
+     "role": "label"
+    },
+    {
+     "text": "STATE SPACE?",
+     "claims": [],
+     "role": "label"
+    },
+    {
+     "text": "NO TIME LIMIT ON DELAYING A STATE ELECTION",
+     "claims": [
+      "C22"
+     ],
+     "role": "label"
+    }
+   ],
+   "source_cards": [
+    {
+     "text": "Source: PRS Legislative Research",
+     "claims": [
+      "C22"
+     ]
+    }
+   ],
+   "characters": [],
+   "assets": [
+    {
+     "id": "s13_deferral",
+     "kind": "component",
+     "status": "to_build",
+     "path": "episodes/003-one-nation-one-election/scenes/youtube.js",
+     "describes": "The approved YouTube s13_deferral (PRS card and endless arrow), reframed for portrait."
+    }
+   ],
+   "transition_in": "cut",
+   "hold_after": 0.4,
+   "illustration": false,
+   "sfx": [
+    "tick on each question"
+   ]
+  },
+  {
+   "id": "s04_safeguards",
+   "title": "Safeguards",
+   "paragraphs": {
+    "from": 8,
+    "to": 11
+   },
+   "purpose": "The real test is the safeguards.",
+   "setting": "The three pillars",
+   "visual": "The three pillars rise and catch light; comment prompt.",
+   "layout": "Portrait 1080x1920: picture fills the frame; all text and the key action between 288 and 1248 px down and 120-888 px across.",
+   "camera": "Slow rise",
+   "beats": [
+    {
+     "at": "p9",
+     "action": "Pillars rise"
+    },
+    {
+     "at": "p10",
+     "action": "Light"
+    },
+    {
+     "at": "p11",
+     "action": "Comment prompt"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "COMPETITION Â· STATES Â· INSTITUTIONS",
+     "claims": [],
+     "role": "title"
+    },
+    {
+     "text": "WHAT DO YOU THINK?",
+     "claims": [],
+     "role": "caption"
+    }
+   ],
+   "source_cards": [],
+   "characters": [],
+   "assets": [
+    {
+     "id": "s15_pillars",
+     "kind": "component",
+     "status": "to_build",
+     "path": "episodes/003-one-nation-one-election/scenes/youtube.js",
+     "describes": "The approved YouTube s15_pillars (three pillars), reframed for portrait."
+    }
+   ],
+   "transition_in": "cut",
+   "hold_after": 0.4,
+   "illustration": false,
+   "sfx": [
+    "low swell"
+   ]
+  }
+ ]
+}

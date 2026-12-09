@@ -1,0 +1,240 @@
+{
+ "_about": "Storyboard (docs/VISUAL_STANDARD.md). Paragraph numbers: `sw script text 003-one-nation-one-election --format short-s2 --numbered`.",
+ "episode": "003-one-nation-one-election",
+ "format": "short-s2",
+ "script_version": "v1",
+ "notes": "Short 2: two choices. Portrait cut of the approved Scenes 8 and 9. Captions burned in; scene text stays above them. Faceless figures; generic parliament; no convention sentence on maps (D7).",
+ "scenes": [
+  {
+   "id": "s01_choices",
+   "title": "Two choices",
+   "paragraphs": {
+    "from": 1,
+    "to": 2
+   },
+   "purpose": "Different parties for nation and state is normal.",
+   "setting": "The example voter",
+   "visual": "The voter marks two different choices, one ochre, one blue.",
+   "layout": "Portrait 1080x1920: picture fills the frame; all text and the key action between 288 and 1248 px down and 120-888 px across.",
+   "camera": "Push-in",
+   "beats": [
+    {
+     "at": "p1",
+     "action": "Two different marks"
+    },
+    {
+     "at": "p2",
+     "action": "Hold on both ballots"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "LOK SABHA",
+     "claims": [],
+     "role": "label"
+    },
+    {
+     "text": "STATE ASSEMBLY",
+     "claims": [],
+     "role": "label"
+    }
+   ],
+   "source_cards": [],
+   "characters": [
+    {
+     "who": "An example voter",
+     "depiction": "neutral_figure"
+    }
+   ],
+   "assets": [
+    {
+     "id": "s08_voter",
+     "kind": "component",
+     "status": "to_build",
+     "path": "episodes/003-one-nation-one-election/scenes/youtube.js",
+     "describes": "The approved YouTube s08_voter (two ballots), reframed for portrait."
+    }
+   ],
+   "transition_in": "cut",
+   "hold_after": 0.4,
+   "illustration": false,
+   "sfx": [
+    "two soft clicks"
+   ]
+  },
+  {
+   "id": "s02_together",
+   "title": "Together",
+   "paragraphs": {
+    "from": 3,
+    "to": 4
+   },
+   "purpose": "Same day: national campaigns weigh more.",
+   "setting": "The street",
+   "visual": "National campaign banners unroll over both boxes.",
+   "layout": "Portrait 1080x1920: picture fills the frame; all text and the key action between 288 and 1248 px down and 120-888 px across.",
+   "camera": "Hold",
+   "beats": [
+    {
+     "at": "p3",
+     "action": "Same-day label"
+    },
+    {
+     "at": "p4",
+     "action": "Banners unroll"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "SAME DAY?",
+     "claims": [],
+     "role": "title"
+    },
+    {
+     "text": "NATIONAL CAMPAIGNS WEIGH MORE?",
+     "claims": [],
+     "role": "caption"
+    }
+   ],
+   "source_cards": [],
+   "characters": [
+    {
+     "who": "An example voter",
+     "depiction": "neutral_figure"
+    }
+   ],
+   "assets": [
+    {
+     "id": "s08_voter",
+     "kind": "component",
+     "status": "to_build",
+     "path": "episodes/003-one-nation-one-election/scenes/youtube.js",
+     "describes": "The approved YouTube s08_voter (campaign banners), reframed for portrait."
+    }
+   ],
+   "transition_in": "cut",
+   "hold_after": 0.4,
+   "illustration": false,
+   "sfx": [
+    "fabric unroll"
+   ]
+  },
+  {
+   "id": "s03_research",
+   "title": "The research",
+   "paragraphs": {
+    "from": 5,
+    "to": 6
+   },
+   "purpose": "The finding, and its limit.",
+   "setting": "The blue research card",
+   "visual": "Study card; 21% HIGHER PROBABILITY with its label; then NOT A FORECAST.",
+   "layout": "Portrait 1080x1920: picture fills the frame; all text and the key action between 288 and 1248 px down and 120-888 px across.",
+   "camera": "Slow push-in",
+   "beats": [
+    {
+     "at": "p5",
+     "action": "Statistic lands"
+    },
+    {
+     "at": "p6",
+     "action": "Stamp"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "21% HIGHER PROBABILITY",
+     "claims": [
+      "C14"
+     ],
+     "role": "figure"
+    },
+    {
+     "text": "of the same party winning across national and state tiers",
+     "claims": [
+      "C14"
+     ],
+     "role": "caption"
+    },
+    {
+     "text": "A RESEARCH FINDING, NOT A FORECAST",
+     "claims": [
+      "C14"
+     ],
+     "role": "caption"
+    }
+   ],
+   "source_cards": [
+    {
+     "text": "Source: Balasubramaniam, Bhatiya and Das, Journal of Comparative Economics 53(4), Dec 2025",
+     "claims": [
+      "C14"
+     ]
+    }
+   ],
+   "characters": [],
+   "assets": [
+    {
+     "id": "s09_study",
+     "kind": "component",
+     "status": "to_build",
+     "path": "episodes/003-one-nation-one-election/scenes/youtube.js",
+     "describes": "The approved YouTube s09_study (research card), reframed for portrait."
+    }
+   ],
+   "transition_in": "cut",
+   "hold_after": 0.4,
+   "illustration": false,
+   "sfx": [
+    "impact"
+   ]
+  },
+  {
+   "id": "s04_question",
+   "title": "The question",
+   "paragraphs": {
+    "from": 7,
+    "to": 8
+   },
+   "purpose": "Will state issues be heard?",
+   "setting": "India at night",
+   "visual": "State lights dip but stay on; comment prompt.",
+   "layout": "Portrait 1080x1920: picture fills the frame; all text and the key action between 288 and 1248 px down and 120-888 px across.",
+   "camera": "Pull back",
+   "beats": [
+    {
+     "at": "p7",
+     "action": "Lights dip, hold"
+    },
+    {
+     "at": "p8",
+     "action": "Comment prompt"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "WILL STATE ISSUES BE HEARD?",
+     "claims": [],
+     "role": "title"
+    }
+   ],
+   "source_cards": [],
+   "characters": [],
+   "assets": [
+    {
+     "id": "s14_power",
+     "kind": "component",
+     "status": "to_build",
+     "path": "episodes/003-one-nation-one-election/scenes/youtube.js",
+     "describes": "The approved YouTube s14_power (state lights), reframed for portrait."
+    }
+   ],
+   "transition_in": "cut",
+   "hold_after": 0.4,
+   "illustration": false,
+   "sfx": [
+    "low swell"
+   ]
+  }
+ ]
+}

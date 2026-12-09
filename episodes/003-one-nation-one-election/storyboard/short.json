@@ -1,0 +1,241 @@
+{
+ "_about": "Storyboard (docs/VISUAL_STANDARD.md). Paragraph numbers: `sw script text 003-one-nation-one-election --format short --numbered`.",
+ "episode": "003-one-nation-one-election",
+ "format": "short",
+ "script_version": "v1",
+ "notes": "Short 1: what it is. Portrait cut of the approved Scenes 2, 8 and 4. Captions burned in (subtitles/short.ass); scene text stays above them. Faceless figures; generic parliament; no convention sentence on maps (D7).",
+ "scenes": [
+  {
+   "id": "s01_today",
+   "title": "Today",
+   "paragraphs": {
+    "from": 1,
+    "to": 2
+   },
+   "purpose": "What it is: elections now happen at different times.",
+   "setting": "India at night with calendar cards",
+   "visual": "Calendar cards stand on many states, each a different date.",
+   "layout": "Portrait 1080x1920: picture fills the frame; all text and the key action between 288 and 1248 px down and 120-888 px across.",
+   "camera": "Slow drift",
+   "beats": [
+    {
+     "at": "p1",
+     "action": "Title"
+    },
+    {
+     "at": "p2",
+     "action": "Cards on many states"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "ONE NATION, ONE ELECTION",
+     "claims": [],
+     "role": "title"
+    }
+   ],
+   "source_cards": [],
+   "characters": [],
+   "assets": [
+    {
+     "id": "s02_calendar",
+     "kind": "component",
+     "status": "to_build",
+     "path": "episodes/003-one-nation-one-election/scenes/youtube.js",
+     "describes": "The approved YouTube s02_calendar (many dates), reframed for portrait."
+    }
+   ],
+   "transition_in": "cut",
+   "hold_after": 0.4,
+   "illustration": false,
+   "sfx": [
+    "soft whoosh"
+   ]
+  },
+  {
+   "id": "s02_proposal",
+   "title": "The proposal",
+   "paragraphs": {
+    "from": 3,
+    "to": 5
+   },
+   "purpose": "One shared cycle, separate votes, governments not merged.",
+   "setting": "Calendar ring, then the voter",
+   "visual": "Cards slide to one shared date; then the voter marks two separate ballots.",
+   "layout": "Portrait 1080x1920: picture fills the frame; all text and the key action between 288 and 1248 px down and 120-888 px across.",
+   "camera": "Hold, then cut",
+   "beats": [
+    {
+     "at": "p3",
+     "action": "Cards to one date"
+    },
+    {
+     "at": "p4",
+     "action": "Voter, two ballots"
+    },
+    {
+     "at": "p5",
+     "action": "Label: timing, not merging"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "ONE SHARED CYCLE",
+     "claims": [
+      "C20"
+     ],
+     "role": "label"
+    },
+    {
+     "text": "SEPARATE VOTES",
+     "claims": [
+      "C18"
+     ],
+     "role": "label"
+    },
+    {
+     "text": "TIMING, NOT MERGING",
+     "claims": [
+      "C20"
+     ],
+     "role": "caption"
+    }
+   ],
+   "source_cards": [],
+   "characters": [
+    {
+     "who": "An example voter",
+     "depiction": "neutral_figure"
+    }
+   ],
+   "assets": [
+    {
+     "id": "s02_calendar",
+     "kind": "component",
+     "status": "to_build",
+     "path": "episodes/003-one-nation-one-election/scenes/youtube.js",
+     "describes": "The approved YouTube s02_calendar (ring to one date), reframed for portrait."
+    },
+    {
+     "id": "s08_voter",
+     "kind": "component",
+     "status": "to_build",
+     "path": "episodes/003-one-nation-one-election/scenes/youtube.js",
+     "describes": "The approved YouTube s08_voter (two ballots), reframed for portrait."
+    }
+   ],
+   "transition_in": "cut",
+   "hold_after": 0.4,
+   "illustration": false,
+   "sfx": [
+    "click"
+   ]
+  },
+  {
+   "id": "s03_status",
+   "title": "Where it stands",
+   "paragraphs": {
+    "from": 6,
+    "to": 6
+   },
+   "purpose": "Still with a joint committee.",
+   "setting": "The approved TIMING folder",
+   "visual": "The ochre TIMING folder with the 129th Amendment Bill; stamped WITH A JOINT COMMITTEE.",
+   "layout": "Portrait 1080x1920: picture fills the frame; all text and the key action between 288 and 1248 px down and 120-888 px across.",
+   "camera": "Static",
+   "beats": [
+    {
+     "at": "p6",
+     "action": "Folder; stamp"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "INTRODUCED DEC 2024",
+     "claims": [
+      "C24"
+     ],
+     "role": "label"
+    },
+    {
+     "text": "WITH A JOINT PARLIAMENTARY COMMITTEE",
+     "claims": [
+      "C24"
+     ],
+     "role": "label"
+    }
+   ],
+   "source_cards": [
+    {
+     "text": "Source: PRS Legislative Research",
+     "claims": [
+      "C24"
+     ]
+    }
+   ],
+   "characters": [],
+   "assets": [
+    {
+     "id": "s04_ratify",
+     "kind": "component",
+     "status": "to_build",
+     "path": "episodes/003-one-nation-one-election/scenes/youtube.js",
+     "describes": "The approved YouTube s04_ratify (TIMING folder), reframed for portrait."
+    }
+   ],
+   "transition_in": "cut",
+   "hold_after": 0.4,
+   "illustration": false,
+   "sfx": [
+    "stamp"
+   ]
+  },
+  {
+   "id": "s04_question",
+   "title": "The question",
+   "paragraphs": {
+    "from": 7,
+    "to": 8
+   },
+   "purpose": "Can states keep their independence?",
+   "setting": "India at night",
+   "visual": "State lights glow and hold; comment prompt.",
+   "layout": "Portrait 1080x1920: picture fills the frame; all text and the key action between 288 and 1248 px down and 120-888 px across.",
+   "camera": "Slow pull back",
+   "beats": [
+    {
+     "at": "p7",
+     "action": "Lights hold"
+    },
+    {
+     "at": "p8",
+     "action": "Comment prompt"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "WHAT DO YOU THINK?",
+     "claims": [],
+     "role": "title"
+    }
+   ],
+   "source_cards": [],
+   "characters": [],
+   "assets": [
+    {
+     "id": "s14_power",
+     "kind": "component",
+     "status": "to_build",
+     "path": "episodes/003-one-nation-one-election/scenes/youtube.js",
+     "describes": "The approved YouTube s14_power (India map with state lights), reframed for portrait."
+    }
+   ],
+   "transition_in": "cut",
+   "hold_after": 0.4,
+   "illustration": false,
+   "sfx": [
+    "low swell"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,234 @@
+{
+ "_about": "Storyboard (docs/VISUAL_STANDARD.md). Paragraph numbers: `sw script text 003-one-nation-one-election --format reel-r2 --numbered`.",
+ "episode": "003-one-nation-one-election",
+ "format": "reel-r2",
+ "script_version": "v1",
+ "notes": "Reel 2: a government falls. Portrait cut of the approved Scene 12 hypothetical calendar. Faceless figures; generic parliament; no convention sentence on maps (D7). No burned-in captions (Reels rule, 3 Dec 2026).",
+ "scenes": [
+  {
+   "id": "s01_hook",
+   "title": "Hook",
+   "paragraphs": {
+    "from": 1,
+    "to": 2
+   },
+   "purpose": "Elected for five years, gone after two.",
+   "setting": "The hypothetical calendar 2029-2034",
+   "visual": "A government token is placed on 2029 with a faint five-year bar; it topples at 2031 with a shake.",
+   "layout": "Portrait 1080x1920: picture fills the frame; all text and the key action between 288 and 1248 px down and 120-888 px across.",
+   "camera": "Push-in on the fall",
+   "beats": [
+    {
+     "at": "p1",
+     "action": "Token placed, five-year bar"
+    },
+    {
+     "at": "p2",
+     "action": "Token topples at 2031"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "HYPOTHETICAL",
+     "claims": [
+      "C25"
+     ],
+     "role": "label",
+     "hypothetical": true
+    },
+    {
+     "text": "ELECTED FOR 5 YEARS",
+     "claims": [
+      "C25"
+     ],
+     "role": "title",
+     "hypothetical": true
+    }
+   ],
+   "source_cards": [],
+   "characters": [],
+   "assets": [
+    {
+     "id": "s12_falls",
+     "kind": "component",
+     "status": "to_build",
+     "path": "episodes/003-one-nation-one-election/scenes/youtube.js",
+     "describes": "The approved YouTube s12_falls (hypothetical calendar), reframed for portrait."
+    }
+   ],
+   "transition_in": "cut",
+   "hold_after": 0.4,
+   "illustration": false,
+   "sfx": [
+    "thud on the fall"
+   ]
+  },
+  {
+   "id": "s02_rule",
+   "title": "The rule",
+   "paragraphs": {
+    "from": 3,
+    "to": 5
+   },
+   "purpose": "What the bill says happens next.",
+   "setting": "The same calendar",
+   "visual": "A fresh election token lands at 2031; its bar runs only to 2034. REMAINING TERM â‰ˆ 3 YEARS.",
+   "layout": "Portrait 1080x1920: picture fills the frame; all text and the key action between 288 and 1248 px down and 120-888 px across.",
+   "camera": "Hold, slow drift",
+   "beats": [
+    {
+     "at": "p3",
+     "action": "Title: the bill"
+    },
+    {
+     "at": "p4",
+     "action": "Fresh token; bar to 2034"
+    },
+    {
+     "at": "p5",
+     "action": "2029 Â· 2031 Â· 2034; â‰ˆ 3 years"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "FRESH ELECTION: ONLY FOR THE REST OF THE TERM",
+     "claims": [
+      "C20"
+     ],
+     "role": "label"
+    },
+    {
+     "text": "REMAINING TERM â‰ˆ 3 YEARS",
+     "claims": [
+      "C25"
+     ],
+     "role": "figure",
+     "hypothetical": true
+    }
+   ],
+   "source_cards": [
+    {
+     "text": "Source: PRS Legislative Research; Constitution (129th Amendment) Bill, 2024",
+     "claims": [
+      "C20",
+      "C25"
+     ]
+    }
+   ],
+   "characters": [],
+   "assets": [
+    {
+     "id": "s12_falls",
+     "kind": "component",
+     "status": "to_build",
+     "path": "episodes/003-one-nation-one-election/scenes/youtube.js",
+     "describes": "The approved YouTube s12_falls (hypothetical calendar), reframed for portrait."
+    }
+   ],
+   "transition_in": "cut",
+   "hold_after": 0.4,
+   "illustration": false,
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "id": "s03_question",
+   "title": "The question",
+   "paragraphs": {
+    "from": 6,
+    "to": 6
+   },
+   "purpose": "Another election comes sooner.",
+   "setting": "The calendar",
+   "visual": "The 2034 marker pulses; a second ballot box appears much closer than five years.",
+   "layout": "Portrait 1080x1920: picture fills the frame; all text and the key action between 288 and 1248 px down and 120-888 px across.",
+   "camera": "Static",
+   "beats": [
+    {
+     "at": "p6",
+     "action": "2034 marker pulses"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "ANOTHER ELECTION, SOONER",
+     "claims": [
+      "C25"
+     ],
+     "role": "caption",
+     "hypothetical": true
+    }
+   ],
+   "source_cards": [],
+   "characters": [],
+   "assets": [
+    {
+     "id": "s12_falls",
+     "kind": "component",
+     "status": "to_build",
+     "path": "episodes/003-one-nation-one-election/scenes/youtube.js",
+     "describes": "The approved YouTube s12_falls (hypothetical calendar), reframed for portrait."
+    }
+   ],
+   "transition_in": "cut",
+   "hold_after": 0.4,
+   "illustration": false,
+   "sfx": [
+    "soft pulse"
+   ]
+  },
+  {
+   "id": "s04_payoff",
+   "title": "Payoff",
+   "paragraphs": {
+    "from": 7,
+    "to": 8
+   },
+   "purpose": "Protect the people's choice; send to the film.",
+   "setting": "The three pillars, then the end card",
+   "visual": "The calendar dissolves into the approved pillars; end card.",
+   "layout": "Portrait 1080x1920: picture fills the frame; all text and the key action between 288 and 1248 px down and 120-888 px across.",
+   "camera": "Slow rise",
+   "beats": [
+    {
+     "at": "p7",
+     "action": "Pillars rise"
+    },
+    {
+     "at": "p8",
+     "action": "End card"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "PROTECTING THE PEOPLE'S CHOICE",
+     "claims": [],
+     "role": "title"
+    },
+    {
+     "text": "Full documentary on YouTube",
+     "claims": [],
+     "role": "caption"
+    }
+   ],
+   "source_cards": [],
+   "characters": [],
+   "assets": [
+    {
+     "id": "s15_pillars",
+     "kind": "component",
+     "status": "to_build",
+     "path": "episodes/003-one-nation-one-election/scenes/youtube.js",
+     "describes": "The approved YouTube s15_pillars (three pillars), reframed for portrait."
+    }
+   ],
+   "transition_in": "cut",
+   "hold_after": 0.4,
+   "illustration": false,
+   "sfx": [
+    "low swell"
+   ]
+  }
+ ]
+}

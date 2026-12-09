@@ -193,6 +193,144 @@
       "failures": 0,
       "provider": null,
       "cost": null
+    },
+    "storyboard:reel": {
+      "status": "done",
+      "key": "672fc5266f2635f8d960728b44b73f5cfa937454429ceff162992eea3f7ce174",
+      "inputs": {
+        "script/reel": "e10fab137aa8533b6ad2a362df66f630a33a143b6bb835281c35054d46a466f1",
+        "research": "3325bbc51c34f4f972d2e9f26140a403a52dce2008d13966d79b68f182eb007b"
+      },
+      "configs": {
+        "visual_style": "638db72737672a9d39ee14f89a039710e02af2bdfec29bfa562bbd4a348d74d9",
+        "platforms": "33c2cd8ed561e0351955633c465013de4e76cd6c61c7ccf88ebe7e5188d826d1"
+      },
+      "tools": {},
+      "outputs": {
+        "storyboard/reel.json": "5855c7f8fa955e95ed1160e5d5f24f044bfcda02edb5e2c9707735f53ee4ebe1"
+      },
+      "started": "2026-12-09T17:06:20+00:00",
+      "finished": "2026-12-09T17:06:20+00:00",
+      "error": null,
+      "attempts": 1,
+      "failures": 0,
+      "provider": null,
+      "cost": null
+    },
+    "storyboard:reel-r2": {
+      "status": "done",
+      "key": "7dfab83c11541d3cddd28d5641a52e1890b5b5c1cee8fc333960aafb18a40255",
+      "inputs": {
+        "script/reel-r2": "e010c993065cd94846b145a1193439316dfd37c6c8967a80b3952cea0e1a491c",
+        "research": "3325bbc51c34f4f972d2e9f26140a403a52dce2008d13966d79b68f182eb007b"
+      },
+      "configs": {
+        "visual_style": "638db72737672a9d39ee14f89a039710e02af2bdfec29bfa562bbd4a348d74d9",
+        "platforms": "33c2cd8ed561e0351955633c465013de4e76cd6c61c7ccf88ebe7e5188d826d1"
+      },
+      "tools": {},
+      "outputs": {
+        "storyboard/reel-r2.json": "41effecfeea3c62ea435332fe5633ab117949b97af7e289482eece9307876803"
+      },
+      "started": "2026-12-09T17:06:22+00:00",
+      "finished": "2026-12-09T17:06:22+00:00",
+      "error": null,
+      "attempts": 1,
+      "failures": 0,
+      "provider": null,
+      "cost": null
+    },
+    "storyboard:reel-r3": {
+      "status": "done",
+      "key": "27d6abbe19e08868693eb35bf5cc8b45de2a5b81d542dbae7128ac7f00c709d2",
+      "inputs": {
+        "script/reel-r3": "8ef456f823fdee880456a3abac49c90054a63cf12208c2fb8eab44bdf0b7990e",
+        "research": "3325bbc51c34f4f972d2e9f26140a403a52dce2008d13966d79b68f182eb007b"
+      },
+      "configs": {
+        "visual_style": "638db72737672a9d39ee14f89a039710e02af2bdfec29bfa562bbd4a348d74d9",
+        "platforms": "33c2cd8ed561e0351955633c465013de4e76cd6c61c7ccf88ebe7e5188d826d1"
+      },
+      "tools": {},
+      "outputs": {
+        "storyboard/reel-r3.json": "6911ed72a0282214f1764dbd22cc5acc7ced9563e984668938406e76a1603599"
+      },
+      "started": "2026-12-09T17:06:24+00:00",
+      "finished": "2026-12-09T17:06:24+00:00",
+      "error": null,
+      "attempts": 1,
+      "failures": 0,
+      "provider": null,
+      "cost": null
+    },
+    "storyboard:short": {
+      "status": "done",
+      "key": "d6cefc455c055da1d94b76221f98b7fca3553a3ff6e94b6685ff86cc542ec744",
+      "inputs": {
+        "script/short": "98f77b29a50bb4aaafca27e1c023bef04e4f79ba641db7a651d204b1413c0331",
+        "research": "3325bbc51c34f4f972d2e9f26140a403a52dce2008d13966d79b68f182eb007b"
+      },
+      "configs": {
+        "visual_style": "638db72737672a9d39ee14f89a039710e02af2bdfec29bfa562bbd4a348d74d9",
+        "platforms": "33c2cd8ed561e0351955633c465013de4e76cd6c61c7ccf88ebe7e5188d826d1"
+      },
+      "tools": {},
+      "outputs": {
+        "storyboard/short.json": "f47982cc0ceea0486b811eeb347660b9745852ae7d2ffb82a4b14fbfd1e85760"
+      },
+      "started": "2026-12-09T17:06:27+00:00",
+      "finished": "2026-12-09T17:06:27+00:00",
+      "error": null,
+      "attempts": 1,
+      "failures": 0,
+      "provider": null,
+      "cost": null
+    },
+    "storyboard:short-s3": {
+      "status": "done",
+      "key": "d848045f9af17091b557697afcddae5d521cebd8d52ea55d4a5989d3215126e0",
+      "inputs": {
+        "script/short-s3": "769e9278295f2ca9a051613ef5a7daef52e10c7ec373238a7a74f52d13694ac4",
+        "research": "3325bbc51c34f4f972d2e9f26140a403a52dce2008d13966d79b68f182eb007b"
+      },
+      "configs": {
+        "visual_style": "638db72737672a9d39ee14f89a039710e02af2bdfec29bfa562bbd4a348d74d9",
+        "platforms": "33c2cd8ed561e0351955633c465013de4e76cd6c61c7ccf88ebe7e5188d826d1"
+      },
+      "tools": {},
+      "outputs": {
+        "storyboard/short-s3.json": "7ee0c36d0a2288cbdc1b71f13004676757f7ee12eb76e79a8e032649d923cbf0"
+      },
+      "started": "2026-12-09T17:06:29+00:00",
+      "finished": "2026-12-09T17:06:29+00:00",
+      "error": null,
+      "attempts": 1,
+      "failures": 0,
+      "provider": null,
+      "cost": null
+    },
+    "storyboard:short-s2": {
+      "status": "done",
+      "key": "b59e7011ba83e8616bbaec257ac84be338d4a73dfb8f97d546269c5fc6f53a64",
+      "inputs": {
+        "script/short-s2": "3a1504d7532238314c1e45c360d0d4072cca9fc1b28ee93616680625d4760103",
+        "research": "3325bbc51c34f4f972d2e9f26140a403a52dce2008d13966d79b68f182eb007b"
+      },
+      "configs": {
+        "visual_style": "638db72737672a9d39ee14f89a039710e02af2bdfec29bfa562bbd4a348d74d9",
+        "platforms": "33c2cd8ed561e0351955633c465013de4e76cd6c61c7ccf88ebe7e5188d826d1"
+      },
+      "tools": {},
+      "outputs": {
+        "storyboard/short-s2.json": "2f17dec636e2a64a838c412009888ed54e7d2aad990d74e45da3acc241e533ad"
+      },
+      "started": "2026-12-09T17:06:35+00:00",
+      "finished": "2026-12-09T17:06:35+00:00",
+      "error": null,
+      "attempts": 1,
+      "failures": 0,
+      "provider": null,
+      "cost": null
     }
   },
   "approvals": {
@@ -462,6 +600,72 @@
       "at": "2026-12-09T17:04:47+00:00",
       "by": "creator",
       "note": "Claude Code session 9 Dec 2026, creator wrote: storyboard approved, continue with reels and shorts"
+    },
+    "storyboard:reel": {
+      "subject": {
+        "storyboard/reel.json": "5855c7f8fa955e95ed1160e5d5f24f044bfcda02edb5e2c9707735f53ee4ebe1"
+      },
+      "files": {
+        "storyboard/reel.json": "5855c7f8fa955e95ed1160e5d5f24f044bfcda02edb5e2c9707735f53ee4ebe1"
+      },
+      "at": "2026-12-09T17:07:09+00:00",
+      "by": "creator",
+      "note": "Claude Code session 9 Dec 2026, creator wrote: approved, continue with the stills"
+    },
+    "storyboard:reel-r2": {
+      "subject": {
+        "storyboard/reel-r2.json": "41effecfeea3c62ea435332fe5633ab117949b97af7e289482eece9307876803"
+      },
+      "files": {
+        "storyboard/reel-r2.json": "41effecfeea3c62ea435332fe5633ab117949b97af7e289482eece9307876803"
+      },
+      "at": "2026-12-09T17:07:09+00:00",
+      "by": "creator",
+      "note": "Claude Code session 9 Dec 2026, creator wrote: approved, continue with the stills"
+    },
+    "storyboard:reel-r3": {
+      "subject": {
+        "storyboard/reel-r3.json": "6911ed72a0282214f1764dbd22cc5acc7ced9563e984668938406e76a1603599"
+      },
+      "files": {
+        "storyboard/reel-r3.json": "6911ed72a0282214f1764dbd22cc5acc7ced9563e984668938406e76a1603599"
+      },
+      "at": "2026-12-09T17:07:10+00:00",
+      "by": "creator",
+      "note": "Claude Code session 9 Dec 2026, creator wrote: approved, continue with the stills"
+    },
+    "storyboard:short": {
+      "subject": {
+        "storyboard/short.json": "f47982cc0ceea0486b811eeb347660b9745852ae7d2ffb82a4b14fbfd1e85760"
+      },
+      "files": {
+        "storyboard/short.json": "f47982cc0ceea0486b811eeb347660b9745852ae7d2ffb82a4b14fbfd1e85760"
+      },
+      "at": "2026-12-09T17:07:10+00:00",
+      "by": "creator",
+      "note": "Claude Code session 9 Dec 2026, creator wrote: approved, continue with the stills"
+    },
+    "storyboard:short-s2": {
+      "subject": {
+        "storyboard/short-s2.json": "2f17dec636e2a64a838c412009888ed54e7d2aad990d74e45da3acc241e533ad"
+      },
+      "files": {
+        "storyboard/short-s2.json": "2f17dec636e2a64a838c412009888ed54e7d2aad990d74e45da3acc241e533ad"
+      },
+      "at": "2026-12-09T17:07:11+00:00",
+      "by": "creator",
+      "note": "Claude Code session 9 Dec 2026, creator wrote: approved, continue with the stills"
+    },
+    "storyboard:short-s3": {
+      "subject": {
+        "storyboard/short-s3.json": "7ee0c36d0a2288cbdc1b71f13004676757f7ee12eb76e79a8e032649d923cbf0"
+      },
+      "files": {
+        "storyboard/short-s3.json": "7ee0c36d0a2288cbdc1b71f13004676757f7ee12eb76e79a8e032649d923cbf0"
+      },
+      "at": "2026-12-09T17:07:11+00:00",
+      "by": "creator",
+      "note": "Claude Code session 9 Dec 2026, creator wrote: approved, continue with the stills"
     }
   },
   "history": [
@@ -670,6 +874,120 @@
       "stage": "storyboard:youtube",
       "by": "creator",
       "note": "Claude Code session 9 Dec 2026, creator wrote: storyboard approved, continue with reels and shorts"
+    },
+    {
+      "at": "2026-12-09T17:06:20+00:00",
+      "event": "started",
+      "stage": "storyboard:reel",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-09T17:06:20+00:00",
+      "event": "done",
+      "stage": "storyboard:reel",
+      "cost": null
+    },
+    {
+      "at": "2026-12-09T17:06:22+00:00",
+      "event": "started",
+      "stage": "storyboard:reel-r2",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-09T17:06:22+00:00",
+      "event": "done",
+      "stage": "storyboard:reel-r2",
+      "cost": null
+    },
+    {
+      "at": "2026-12-09T17:06:24+00:00",
+      "event": "started",
+      "stage": "storyboard:reel-r3",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-09T17:06:24+00:00",
+      "event": "done",
+      "stage": "storyboard:reel-r3",
+      "cost": null
+    },
+    {
+      "at": "2026-12-09T17:06:27+00:00",
+      "event": "started",
+      "stage": "storyboard:short",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-09T17:06:27+00:00",
+      "event": "done",
+      "stage": "storyboard:short",
+      "cost": null
+    },
+    {
+      "at": "2026-12-09T17:06:29+00:00",
+      "event": "started",
+      "stage": "storyboard:short-s3",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-09T17:06:29+00:00",
+      "event": "done",
+      "stage": "storyboard:short-s3",
+      "cost": null
+    },
+    {
+      "at": "2026-12-09T17:06:35+00:00",
+      "event": "started",
+      "stage": "storyboard:short-s2",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-09T17:06:35+00:00",
+      "event": "done",
+      "stage": "storyboard:short-s2",
+      "cost": null
+    },
+    {
+      "at": "2026-12-09T17:07:09+00:00",
+      "event": "approved",
+      "stage": "storyboard:reel",
+      "by": "creator",
+      "note": "Claude Code session 9 Dec 2026, creator wrote: approved, continue with the stills"
+    },
+    {
+      "at": "2026-12-09T17:07:09+00:00",
+      "event": "approved",
+      "stage": "storyboard:reel-r2",
+      "by": "creator",
+      "note": "Claude Code session 9 Dec 2026, creator wrote: approved, continue with the stills"
+    },
+    {
+      "at": "2026-12-09T17:07:10+00:00",
+      "event": "approved",
+      "stage": "storyboard:reel-r3",
+      "by": "creator",
+      "note": "Claude Code session 9 Dec 2026, creator wrote: approved, continue with the stills"
+    },
+    {
+      "at": "2026-12-09T17:07:10+00:00",
+      "event": "approved",
+      "stage": "storyboard:short",
+      "by": "creator",
+      "note": "Claude Code session 9 Dec 2026, creator wrote: approved, continue with the stills"
+    },
+    {
+      "at": "2026-12-09T17:07:11+00:00",
+      "event": "approved",
+      "stage": "storyboard:short-s2",
+      "by": "creator",
+      "note": "Claude Code session 9 Dec 2026, creator wrote: approved, continue with the stills"
+    },
+    {
+      "at": "2026-12-09T17:07:11+00:00",
+      "event": "approved",
+      "stage": "storyboard:short-s3",
+      "by": "creator",
+      "note": "Claude Code session 9 Dec 2026, creator wrote: approved, continue with the stills"
     }
   ]
 }

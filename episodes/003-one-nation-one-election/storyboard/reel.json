@@ -1,0 +1,242 @@
+{
+ "_about": "Storyboard (docs/VISUAL_STANDARD.md). Paragraph numbers: `sw script text 003-one-nation-one-election --format reel --numbered`.",
+ "episode": "003-one-nation-one-election",
+ "format": "reel",
+ "script_version": "v1",
+ "notes": "Reel 1: the 21% finding. Portrait cut of the approved Scene 8 (voter) and Scene 9 (blue study card). Faceless figures; generic parliament; no convention sentence on maps (D7). No burned-in captions (Reels rule, 3 Dec 2026).",
+ "scenes": [
+  {
+   "id": "s01_hook",
+   "title": "Hook",
+   "paragraphs": {
+    "from": 1,
+    "to": 1
+   },
+   "purpose": "Stop the scroll: can the date change the winner?",
+   "setting": "The example voter at the two ballot boxes",
+   "visual": "Close on the two ballot boxes; a calendar date card drops between them and both boxes turn the same colour.",
+   "layout": "Portrait 1080x1920: picture fills the frame; all text and the key action between 288 and 1248 px down and 120-888 px across.",
+   "camera": "Fast push-in, then hold",
+   "beats": [
+    {
+     "at": "p1",
+     "action": "Date card drops; boxes tint alike"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "CAN THE DATE CHANGE THE WINNER?",
+     "claims": [],
+     "role": "title"
+    }
+   ],
+   "source_cards": [],
+   "characters": [
+    {
+     "who": "An example voter",
+     "depiction": "neutral_figure"
+    }
+   ],
+   "assets": [
+    {
+     "id": "s08_voter",
+     "kind": "component",
+     "status": "to_build",
+     "path": "episodes/003-one-nation-one-election/scenes/youtube.js",
+     "describes": "The approved YouTube s08_voter (example voter and two ballot boxes), reframed for portrait."
+    }
+   ],
+   "transition_in": "cut",
+   "hold_after": 0.4,
+   "illustration": false,
+   "sfx": [
+    "card drop"
+   ]
+  },
+  {
+   "id": "s02_context",
+   "title": "Context",
+   "paragraphs": {
+    "from": 2,
+    "to": 3
+   },
+   "purpose": "What India is debating, and why it matters.",
+   "setting": "India at night",
+   "visual": "The approved India map; scattered calendar cards slide into one shared date.",
+   "layout": "Portrait 1080x1920: picture fills the frame; all text and the key action between 288 and 1248 px down and 120-888 px across.",
+   "camera": "Slow drift",
+   "beats": [
+    {
+     "at": "p2",
+     "action": "Cards slide to one date"
+    },
+    {
+     "at": "p3",
+     "action": "Map cools to research blue"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "NATIONAL + STATE ELECTIONS TOGETHER?",
+     "claims": [
+      "C24"
+     ],
+     "role": "title"
+    }
+   ],
+   "source_cards": [],
+   "characters": [],
+   "assets": [
+    {
+     "id": "s02_calendar",
+     "kind": "component",
+     "status": "to_build",
+     "path": "episodes/003-one-nation-one-election/scenes/youtube.js",
+     "describes": "The approved YouTube s02_calendar (many dates become one), reframed for portrait."
+    }
+   ],
+   "transition_in": "cut",
+   "hold_after": 0.4,
+   "illustration": false,
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "id": "s03_finding",
+   "title": "The finding",
+   "paragraphs": {
+    "from": 4,
+    "to": 4
+   },
+   "purpose": "The research result, with its full label.",
+   "setting": "The blue research card",
+   "visual": "The study card rises into frame; 21% HIGHER PROBABILITY lands with the full label under it and holds.",
+   "layout": "Portrait 1080x1920: picture fills the frame; all text and the key action between 288 and 1248 px down and 120-888 px across.",
+   "camera": "Static, slow push-in",
+   "beats": [
+    {
+     "at": "p4",
+     "action": "Card in; statistic lands; hold"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "JOURNAL OF COMPARATIVE ECONOMICS Â· DEC 2025",
+     "claims": [
+      "C14"
+     ],
+     "role": "label"
+    },
+    {
+     "text": "21% HIGHER PROBABILITY",
+     "claims": [
+      "C14"
+     ],
+     "role": "figure"
+    },
+    {
+     "text": "of the same party winning across national and state tiers",
+     "claims": [
+      "C14"
+     ],
+     "role": "caption"
+    }
+   ],
+   "source_cards": [
+    {
+     "text": "Source: Balasubramaniam, Bhatiya and Das, Journal of Comparative Economics 53(4), Dec 2025",
+     "claims": [
+      "C14"
+     ]
+    }
+   ],
+   "characters": [],
+   "assets": [
+    {
+     "id": "s09_study",
+     "kind": "component",
+     "status": "to_build",
+     "path": "episodes/003-one-nation-one-election/scenes/youtube.js",
+     "describes": "The approved YouTube s09_study (blue research card), reframed for portrait."
+    }
+   ],
+   "transition_in": "cut",
+   "hold_after": 0.4,
+   "illustration": false,
+   "sfx": [
+    "impact on the statistic"
+   ]
+  },
+  {
+   "id": "s04_payoff",
+   "title": "Payoff",
+   "paragraphs": {
+    "from": 5,
+    "to": 7
+   },
+   "purpose": "Not lost freedom, but design shapes voting; send to the film.",
+   "setting": "The voter, then the end card",
+   "visual": "The voter still marks two separate choices; the card is stamped A RESEARCH FINDING, NOT A FORECAST; end card.",
+   "layout": "Portrait 1080x1920: picture fills the frame; all text and the key action between 288 and 1248 px down and 120-888 px across.",
+   "camera": "Pull back",
+   "beats": [
+    {
+     "at": "p5",
+     "action": "Voter marks two choices"
+    },
+    {
+     "at": "p6",
+     "action": "Stamp: not a forecast"
+    },
+    {
+     "at": "p7",
+     "action": "End card: watch the full documentary"
+    }
+   ],
+   "on_screen_text": [
+    {
+     "text": "A RESEARCH FINDING, NOT A FORECAST",
+     "claims": [
+      "C14"
+     ],
+     "role": "caption"
+    },
+    {
+     "text": "Full documentary on YouTube",
+     "claims": [],
+     "role": "caption"
+    }
+   ],
+   "source_cards": [],
+   "characters": [
+    {
+     "who": "An example voter",
+     "depiction": "neutral_figure"
+    }
+   ],
+   "assets": [
+    {
+     "id": "s08_voter",
+     "kind": "component",
+     "status": "to_build",
+     "path": "episodes/003-one-nation-one-election/scenes/youtube.js",
+     "describes": "The approved YouTube s08_voter (example voter), reframed for portrait."
+    },
+    {
+     "id": "s09_study",
+     "kind": "component",
+     "status": "to_build",
+     "path": "episodes/003-one-nation-one-election/scenes/youtube.js",
+     "describes": "The approved YouTube s09_study (stamp), reframed for portrait."
+    }
+   ],
+   "transition_in": "cut",
+   "hold_after": 0.4,
+   "illustration": false,
+   "sfx": [
+    "stamp"
+   ]
+  }
+ ]
+}
