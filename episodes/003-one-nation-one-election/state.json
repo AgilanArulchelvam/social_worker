@@ -170,6 +170,29 @@
       "failures": 0,
       "provider": null,
       "cost": null
+    },
+    "storyboard:youtube": {
+      "status": "done",
+      "key": "c97c92d821031cf428631c9be922b8c67530e143df88c35f52db75c170ebc050",
+      "inputs": {
+        "script/youtube": "8f9ef01b0a1e515d0070dc3aed45e92589e8bdd96d8afaf32c96a47f241a58e5",
+        "research": "3325bbc51c34f4f972d2e9f26140a403a52dce2008d13966d79b68f182eb007b"
+      },
+      "configs": {
+        "visual_style": "638db72737672a9d39ee14f89a039710e02af2bdfec29bfa562bbd4a348d74d9",
+        "platforms": "33c2cd8ed561e0351955633c465013de4e76cd6c61c7ccf88ebe7e5188d826d1"
+      },
+      "tools": {},
+      "outputs": {
+        "storyboard/youtube.json": "3c8c7a2e720bb01144cc6854f519d6de261237ff117d1248546ad9c583a64da7"
+      },
+      "started": "2026-12-09T16:35:05+00:00",
+      "finished": "2026-12-09T16:35:05+00:00",
+      "error": null,
+      "attempts": 1,
+      "failures": 0,
+      "provider": null,
+      "cost": null
     }
   },
   "approvals": {
@@ -617,6 +640,18 @@
       "stage": "script:short-s3",
       "by": "creator",
       "note": "Creator replied 'appeoved' (approved) in the Claude Code chat, 9 Dec 2026, to approving research and all seven v1 scripts"
+    },
+    {
+      "at": "2026-12-09T16:35:05+00:00",
+      "event": "started",
+      "stage": "storyboard:youtube",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-09T16:35:05+00:00",
+      "event": "done",
+      "stage": "storyboard:youtube",
+      "cost": null
     }
   ]
 }

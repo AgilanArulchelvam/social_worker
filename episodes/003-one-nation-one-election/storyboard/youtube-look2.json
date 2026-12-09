@@ -1,0 +1,1075 @@
+{
+  "_about": "Storyboard (docs/VISUAL_STANDARD.md). Paragraph numbers: `sw script text 003-one-nation-one-election --format youtube --numbered`.",
+  "episode": "003-one-nation-one-election",
+  "format": "youtube-look2",
+  "script_version": "v1",
+  "notes": "Built from the creator's camera, animation and sound directions (9 Dec 2026), within the channel standard: hybrid documentary palette (Midnight/Paper/Terracotta/Ochre), events not slides, score and stills before animation. The creator's palette roles map onto the channel palette: institutions and explanation = Midnight/teal-tinted ink; documents = Paper; proposals and pending = Ochre; research and evidence = a cool blue accent (local to this episode); risks and unresolved questions = Terracotta, used sparingly. GREEN = passed, AMBER = pending (Scene 2). Faceless figures only; Kovind by name card only. The Parliament building is drawn as a generic civic building, not a likeness.",
+  "scenes": [
+    {
+      "id": "s05_history",
+      "title": "India has done this before",
+      "paragraphs": {
+        "from": 29,
+        "to": 39
+      },
+      "purpose": "Show the old cycle and how it came apart gradually, then clarify that 'together' is not one voting day.",
+      "setting": "An archive table: a long paper timeline with two tracks, under projector light",
+      "visual": "Archival paper strip, two tracks: LOK SABHA and STATE ASSEMBLIES. Markers at 1951–52, 1957, 1962, 1967 sit together ('largely'). At 1968–69 some assembly markers peel away one by one to new positions (not all at once). At 1970 the Lok Sabha track snaps; camera shake. 1971 lands on its own. Pull back: two separate calendars drift apart. Then a quick present-day cut: voters in one place drop two ballots, one per box, while phases roll across the map.",
+      "layout": "Landscape; long horizontal timeline; final shot split: two ballot boxes left, phase map right.",
+      "camera": "Horizontal track along the strip; a short shake at 1970; slow zoom into 1971; pull-back to the two calendars",
+      "beats": [
+        {
+          "at": "p31",
+          "action": "Four joint markers appear in order"
+        },
+        {
+          "at": "p33",
+          "action": "Some assembly markers peel off, one by one"
+        },
+        {
+          "at": "p34",
+          "action": "Lok Sabha track breaks at 1970; low impact"
+        },
+        {
+          "at": "p35",
+          "action": "1971 lands on its own"
+        },
+        {
+          "at": "p36",
+          "action": "Two calendars drift apart"
+        },
+        {
+          "at": "p38",
+          "action": "Two ballots, two boxes; phases across the map"
+        }
+      ],
+      "on_screen_text": [
+        {
+          "text": "1951–52 · 1957 · 1962 · 1967",
+          "claims": [
+            "C8"
+          ],
+          "role": "date"
+        },
+        {
+          "text": "MOSTLY HELD TOGETHER",
+          "claims": [
+            "C8"
+          ],
+          "role": "label"
+        },
+        {
+          "text": "1968–69: SOME ASSEMBLIES DISSOLVED EARLY",
+          "claims": [
+            "C9"
+          ],
+          "role": "date"
+        },
+        {
+          "text": "1970: LOK SABHA DISSOLVED EARLY",
+          "claims": [
+            "C9"
+          ],
+          "role": "date"
+        },
+        {
+          "text": "MARCH 1971: FRESH NATIONAL ELECTION",
+          "claims": [
+            "C10"
+          ],
+          "role": "date"
+        },
+        {
+          "text": "TOGETHER ≠ ONE VOTING DAY",
+          "claims": [
+            "C20"
+          ],
+          "role": "caption"
+        }
+      ],
+      "source_cards": [
+        {
+          "text": "Source: PRS Legislative Research; High-Level Committee report, 2024; Wikipedia",
+          "claims": [
+            "C8",
+            "C9",
+            "C10"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "who": "Voters at a booth",
+          "depiction": "neutral_figure"
+        }
+      ],
+      "assets": [
+        {
+          "id": "archive_timeline",
+          "kind": "component",
+          "status": "to_build",
+          "describes": "Two-track paper timeline whose markers can move and break."
+        },
+        {
+          "id": "figures",
+          "kind": "component",
+          "status": "exists",
+          "component": "figure"
+        },
+        {
+          "id": "sfx_projector",
+          "kind": "sfx",
+          "status": "to_build",
+          "describes": "Projector whir, clock, low impact at 1970; generated in-house."
+        }
+      ],
+      "transition_in": "wipe",
+      "hold_after": 0.4,
+      "illustration": false,
+      "sfx": [
+        "projector",
+        "low impact at 1970"
+      ]
+    },
+    {
+      "id": "s06_control_room",
+      "title": "The machinery of an election",
+      "paragraphs": {
+        "from": 40,
+        "to": 44
+      },
+      "purpose": "Make the cost argument concrete: everything that has to move, again and again.",
+      "setting": "An isometric election control room and the country beyond it",
+      "visual": "Isometric diorama: a control room opens onto a landscape. Polling booths unfold, staff figures board buses, security vans roll out, crates of voting machines move. On p43 the whole set-up packs away and unpacks again, twice, faster each time. On p44 officials at desks get up and leave their usual work (empty desks).",
+      "layout": "Landscape; isometric, wide.",
+      "camera": "Isometric glide through the room out to the field",
+      "beats": [
+        {
+          "at": "p42",
+          "action": "Booths, staff, vans and machines deploy"
+        },
+        {
+          "at": "p43",
+          "action": "Pack and unpack, repeated"
+        },
+        {
+          "at": "p44",
+          "action": "Desks emptied: officials diverted"
+        }
+      ],
+      "on_screen_text": [
+        {
+          "text": "HIGH COSTS · OFFICIALS DIVERTED",
+          "claims": [
+            "C11"
+          ],
+          "role": "label"
+        }
+      ],
+      "source_cards": [
+        {
+          "text": "Source: PRS Legislative Research (Law Commission; Parliamentary Standing Committee)",
+          "claims": [
+            "C11"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "who": "Election staff and security",
+          "depiction": "crowd"
+        }
+      ],
+      "assets": [
+        {
+          "id": "control_room",
+          "kind": "component",
+          "status": "to_build",
+          "describes": "Isometric election control room with booths, buses, vans and crates.",
+          "generic_reason": "A generic illustration of election logistics; no real office."
+        },
+        {
+          "id": "crowd",
+          "kind": "component",
+          "status": "exists",
+          "component": "crowd"
+        }
+      ],
+      "transition_in": "cut",
+      "hold_after": 0.3,
+      "illustration": true,
+      "sfx": [
+        "mechanical rhythm",
+        "engines",
+        "crates"
+      ]
+    },
+    {
+      "id": "s07_mcc",
+      "title": "Paused by the rules",
+      "paragraphs": {
+        "from": 45,
+        "to": 51
+      },
+      "purpose": "The Model Code argument and the committee's claims, then the turn: efficiency is not the same as democracy.",
+      "setting": "Split screen: two strips of the same five years",
+      "visual": "LEFT strip: repeated elections; each time, a 'pause' band (Model Code) drops over a government desk, stopping a project. RIGHT strip: one shared cycle; one pause band. Label: POSSIBLE REDUCTION IN REPEATED DEPLOYMENT. Then four claims from the Kovind committee appear as an amber card (a proposal, not a result). On p50 a scale: EFFICIENCY on one side, DEMOCRACY on the other, not settling.",
+      "layout": "Landscape; symmetrical split, then a centred scale.",
+      "camera": "Side-by-side tracking; slow zoom into the scale",
+      "beats": [
+        {
+          "at": "p46",
+          "action": "Pause band drops over the desk"
+        },
+        {
+          "at": "p47",
+          "action": "Left strip: pauses repeat; right: one"
+        },
+        {
+          "at": "p48",
+          "action": "Amber card: committee's four aims"
+        },
+        {
+          "at": "p50",
+          "action": "Scale: EFFICIENCY vs DEMOCRACY"
+        }
+      ],
+      "on_screen_text": [
+        {
+          "text": "MODEL CODE OF CONDUCT: election rules that limit new announcements",
+          "claims": [
+            "C12"
+          ],
+          "role": "caption"
+        },
+        {
+          "text": "POSSIBLE REDUCTION IN REPEATED DEPLOYMENT",
+          "claims": [
+            "C11"
+          ],
+          "role": "label"
+        },
+        {
+          "text": "HIGH-LEVEL COMMITTEE: stability · less policy paralysis · lower costs · more voters",
+          "claims": [
+            "C13"
+          ],
+          "role": "label"
+        },
+        {
+          "text": "ADMINISTRATIVE SAVINGS ≠ GUARANTEED GROWTH",
+          "claims": [],
+          "role": "caption"
+        }
+      ],
+      "source_cards": [
+        {
+          "text": "Source: PRS Legislative Research; High-Level Committee report, 2024",
+          "claims": [
+            "C11",
+            "C12",
+            "C13"
+          ]
+        }
+      ],
+      "characters": [
+        {
+          "who": "Ram Nath Kovind",
+          "real_person": true,
+          "depiction": "name_card"
+        }
+      ],
+      "assets": [
+        {
+          "id": "split_strips",
+          "kind": "component",
+          "status": "to_build",
+          "describes": "Two five-year strips with pause bands."
+        },
+        {
+          "id": "scale",
+          "kind": "svg",
+          "status": "to_build",
+          "describes": "A balance scale."
+        }
+      ],
+      "transition_in": "push",
+      "hold_after": 0.4,
+      "illustration": true,
+      "sfx": [
+        "paper shuffle",
+        "controlled percussion"
+      ]
+    },
+    {
+      "id": "s08_voter",
+      "title": "One voter, two choices",
+      "paragraphs": {
+        "from": 52,
+        "to": 58
+      },
+      "purpose": "Bring it to human scale: a voter who splits their vote, and how a shared day may pull the choices together.",
+      "setting": "A polling booth in an openly generic town, morning light",
+      "visual": "Street level: a faceless voter walks into a booth. Two ballot boxes, LOK SABHA and STATE ASSEMBLY. The voter marks two different colours. Then campaign banners for the national race unroll across the street and over both boxes; the second choice wavers (never changes on screen).",
+      "layout": "Landscape; eye-level, voter centre, boxes either side.",
+      "camera": "Eye-level dolly with the voter; close-up on the two marks",
+      "beats": [
+        {
+          "at": "p53",
+          "action": "Voter enters"
+        },
+        {
+          "at": "p54",
+          "action": "Two different marks"
+        },
+        {
+          "at": "p56",
+          "action": "Label: FEDERAL: power shared between centre and states"
+        },
+        {
+          "at": "p57",
+          "action": "National banners spread over both boxes"
+        }
+      ],
+      "on_screen_text": [
+        {
+          "text": "LOK SABHA",
+          "claims": [],
+          "role": "label"
+        },
+        {
+          "text": "STATE ASSEMBLY",
+          "claims": [],
+          "role": "label"
+        },
+        {
+          "text": "AN EXAMPLE VOTER",
+          "claims": [],
+          "role": "caption",
+          "hypothetical": true
+        }
+      ],
+      "source_cards": [],
+      "characters": [
+        {
+          "who": "Example voter",
+          "depiction": "neutral_figure"
+        }
+      ],
+      "assets": [
+        {
+          "id": "booth_town",
+          "kind": "component",
+          "status": "to_build",
+          "describes": "Generic polling booth and street.",
+          "real_place": true,
+          "generic_reason": "The narration names Tamil Nadu as an example; the street is drawn openly generic, with no real landmarks."
+        },
+        {
+          "id": "figures",
+          "kind": "component",
+          "status": "exists",
+          "component": "figure"
+        }
+      ],
+      "transition_in": "cut",
+      "hold_after": 0.3,
+      "illustration": true,
+      "sfx": [
+        "street ambience",
+        "ballot drops"
+      ]
+    },
+    {
+      "id": "s09_study",
+      "title": "What the study found",
+      "paragraphs": {
+        "from": 59,
+        "to": 66
+      },
+      "purpose": "The evidence: one study's finding, its limits, and what it does not mean.",
+      "setting": "A dark research room; a blue data card on a light table",
+      "visual": "Music drops. A blue research card slides onto a light table: journal name and date. Push in to 21% HIGHER PROBABILITY with the full label under it, held long enough to read. Then three smaller findings appear as blue tiles; the 'no effect on development' tile is equally prominent. Finally the card is stamped A RESEARCH FINDING, NOT A FORECAST.",
+      "layout": "Landscape; card centred; statistic 120–150 px; source line 18 px.",
+      "camera": "Static, then a slow push-in on the statistic (under 6%)",
+      "beats": [
+        {
+          "at": "p59",
+          "action": "Research card slides in"
+        },
+        {
+          "at": "p60",
+          "action": "Impact: 21% HIGHER PROBABILITY with label; hold"
+        },
+        {
+          "at": "p61",
+          "action": "Tiles: straight-ticket voting; small rise in turnout"
+        },
+        {
+          "at": "p62",
+          "action": "Tile: no effect on development outcomes"
+        },
+        {
+          "at": "p64",
+          "action": "Stamp: NOT A FORECAST"
+        }
+      ],
+      "on_screen_text": [
+        {
+          "text": "JOURNAL OF COMPARATIVE ECONOMICS · DECEMBER 2025",
+          "claims": [
+            "C14"
+          ],
+          "role": "label"
+        },
+        {
+          "text": "21% HIGHER PROBABILITY",
+          "claims": [
+            "C14"
+          ],
+          "role": "figure"
+        },
+        {
+          "text": "of the same party winning across national and state tiers",
+          "claims": [
+            "C14"
+          ],
+          "role": "caption"
+        },
+        {
+          "text": "More straight-ticket voting · Small rise in turnout",
+          "claims": [
+            "C15"
+          ],
+          "role": "label"
+        },
+        {
+          "text": "No effect on development outcomes",
+          "claims": [
+            "C16"
+          ],
+          "role": "label"
+        },
+        {
+          "text": "A RESEARCH FINDING, NOT A FORECAST",
+          "claims": [
+            "C14"
+          ],
+          "role": "caption"
+        }
+      ],
+      "source_cards": [
+        {
+          "text": "Source: Balasubramaniam, Bhatiya and Das, Journal of Comparative Economics 53(4), Dec 2025, DOI 10.1016/j.jce.2025.07.004",
+          "claims": [
+            "C14",
+            "C15",
+            "C16"
+          ]
+        }
+      ],
+      "characters": [],
+      "assets": [
+        {
+          "id": "research_card",
+          "kind": "component",
+          "status": "to_build",
+          "describes": "Blue research card with statistic and tiles."
+        }
+      ],
+      "transition_in": "fade",
+      "hold_after": 1,
+      "illustration": false,
+      "sfx": [
+        "music ducks",
+        "short impact on p60"
+      ]
+    },
+    {
+      "id": "s10_sweden",
+      "title": "Sweden: one day, three ballots",
+      "paragraphs": {
+        "from": 67,
+        "to": 70
+      },
+      "purpose": "A democracy that votes for three levels on one day, with separate choices.",
+      "setting": "Globe, then Sweden's outline; three coloured ballot papers",
+      "visual": "A globe turns from India to Sweden and the camera descends. Over Sweden's outline three layers lift apart: national, regional, local. Three ballot papers drop in: yellow, blue, white, one per layer.",
+      "layout": "Landscape; map left, layered stack and ballots right.",
+      "camera": "Globe orbit, aerial descent",
+      "beats": [
+        {
+          "at": "p68",
+          "action": "Globe turns to Sweden"
+        },
+        {
+          "at": "p69",
+          "action": "Three layers lift apart; EVERY 4 YEARS"
+        },
+        {
+          "at": "p70",
+          "action": "Yellow, blue and white ballots drop in"
+        }
+      ],
+      "on_screen_text": [
+        {
+          "text": "EVERY 4 YEARS · SAME DAY",
+          "claims": [
+            "C17"
+          ],
+          "role": "label"
+        },
+        {
+          "text": "RIKSDAG · REGION · MUNICIPALITY",
+          "claims": [
+            "C17"
+          ],
+          "role": "label"
+        },
+        {
+          "text": "SEPARATE BALLOTS",
+          "claims": [
+            "C18"
+          ],
+          "role": "label"
+        }
+      ],
+      "source_cards": [
+        {
+          "text": "Source: Swedish Election Authority; Sveriges Riksdag",
+          "claims": [
+            "C17",
+            "C18"
+          ]
+        }
+      ],
+      "characters": [],
+      "assets": [
+        {
+          "id": "globe",
+          "kind": "component",
+          "status": "to_build",
+          "describes": "Turning globe from Natural Earth data."
+        },
+        {
+          "id": "sweden_map",
+          "kind": "component",
+          "status": "exists",
+          "component": "placeMap",
+          "describes": "Sweden's outline; borders as administered."
+        }
+      ],
+      "transition_in": "push",
+      "hold_after": 0.3,
+      "illustration": false,
+      "sfx": [
+        "light transition",
+        "soft ambience"
+      ]
+    },
+    {
+      "id": "s11_south_africa",
+      "title": "South Africa, and the safeguards question",
+      "paragraphs": {
+        "from": 71,
+        "to": 78
+      },
+      "purpose": "A second example, then the caution: different systems, not copies; the question is safeguards.",
+      "setting": "South Africa's outline; then a comparison frame of three countries",
+      "visual": "Sideways track to South Africa. Two layers: national and provincial, with separate ballot papers. Then a fixed comparison frame: India, Sweden, South Africa side by side, each with a different-shaped base (different systems). The scene ends with an empty SAFEGUARDS slot under India.",
+      "layout": "Landscape; then three equal columns.",
+      "camera": "Sideways tracking; then fixed frame",
+      "beats": [
+        {
+          "at": "p72",
+          "action": "Two layers; EVERY 5 YEARS"
+        },
+        {
+          "at": "p73",
+          "action": "Separate ballots, 2024"
+        },
+        {
+          "at": "p75",
+          "action": "Three-country frame, different bases"
+        },
+        {
+          "at": "p78",
+          "action": "Empty SAFEGUARDS slot under India"
+        }
+      ],
+      "on_screen_text": [
+        {
+          "text": "EVERY 5 YEARS · NATIONAL + PROVINCIAL",
+          "claims": [
+            "C19"
+          ],
+          "role": "label"
+        },
+        {
+          "text": "2024: SEPARATE BALLOT PAPERS",
+          "claims": [
+            "C19"
+          ],
+          "role": "label"
+        },
+        {
+          "text": "DIFFERENT SYSTEMS. NOT COPIES OF INDIA.",
+          "claims": [],
+          "role": "caption"
+        },
+        {
+          "text": "SAFEGUARDS?",
+          "claims": [],
+          "role": "caption"
+        }
+      ],
+      "source_cards": [
+        {
+          "text": "Source: SAnews (South African Government); Wikipedia",
+          "claims": [
+            "C19"
+          ]
+        }
+      ],
+      "characters": [],
+      "assets": [
+        {
+          "id": "sa_map",
+          "kind": "component",
+          "status": "exists",
+          "component": "placeMap",
+          "describes": "South Africa's outline; borders as administered."
+        },
+        {
+          "id": "india_map",
+          "kind": "component",
+          "status": "exists",
+          "component": "indiaMap"
+        }
+      ],
+      "transition_in": "push",
+      "hold_after": 0.4,
+      "illustration": false,
+      "sfx": [
+        "light transition"
+      ]
+    },
+    {
+      "id": "s12_falls",
+      "title": "A government falls",
+      "paragraphs": {
+        "from": 79,
+        "to": 87
+      },
+      "purpose": "The hypothetical: an early fall means a shorter term for the next government.",
+      "setting": "A five-year calendar on a dark table, labelled HYPOTHETICAL",
+      "visual": "Top-down: a five-year calendar 2029–2034, HYPOTHETICAL tag fixed in the corner. A state government token is placed at 2029. At 2031 the table jolts and the token tips over. Silence after 'What happens next?'. A fresh election token drops at 2031; a shorter bar runs only to 2034 in a different shade: REMAINING TERM ≈ 3 YEARS. A second, wider bar (Lok Sabha) shows the same rule.",
+      "layout": "Landscape; calendar full width.",
+      "camera": "Top-down; sudden zoom to 2031; tracking along the remaining term",
+      "beats": [
+        {
+          "at": "p81",
+          "action": "Token placed at 2029"
+        },
+        {
+          "at": "p82",
+          "action": "Jolt; token tips; bass drop"
+        },
+        {
+          "at": "p83",
+          "action": "Brief silence"
+        },
+        {
+          "at": "p84",
+          "action": "Fresh election token at 2031"
+        },
+        {
+          "at": "p85",
+          "action": "Short bar runs to 2034"
+        },
+        {
+          "at": "p87",
+          "action": "Lok Sabha bar: same rule"
+        }
+      ],
+      "on_screen_text": [
+        {
+          "text": "HYPOTHETICAL",
+          "claims": [],
+          "role": "caption",
+          "hypothetical": true
+        },
+        {
+          "text": "2029 · 2031 · 2034",
+          "claims": [
+            "C25"
+          ],
+          "role": "date",
+          "hypothetical": true
+        },
+        {
+          "text": "REMAINING TERM ≈ 3 YEARS",
+          "claims": [
+            "C25"
+          ],
+          "role": "figure",
+          "hypothetical": true
+        },
+        {
+          "text": "EARLY DISSOLUTION → ELECTION FOR THE REST OF THE TERM ONLY",
+          "claims": [
+            "C20"
+          ],
+          "role": "label"
+        }
+      ],
+      "source_cards": [
+        {
+          "text": "Source: PRS Legislative Research; Constitution (129th Amendment) Bill, 2024",
+          "claims": [
+            "C20",
+            "C25"
+          ]
+        }
+      ],
+      "characters": [],
+      "assets": [
+        {
+          "id": "term_calendar",
+          "kind": "component",
+          "status": "to_build",
+          "describes": "Five-year calendar with tokens and term bars."
+        }
+      ],
+      "transition_in": "cut",
+      "hold_after": 0.5,
+      "illustration": true,
+      "sfx": [
+        "ticking clock",
+        "bass drop on p82",
+        "silence on p83"
+      ]
+    },
+    {
+      "id": "s13_deferral",
+      "title": "An election put off",
+      "paragraphs": {
+        "from": 88,
+        "to": 95
+      },
+      "purpose": "The deferral mechanism (what the bill says) kept apart from PRS's concerns (what it doesn't say).",
+      "setting": "The same calendar; a single state's election marker on a separate track",
+      "visual": "One state's election marker is lifted off the shared date. An amber card WHAT THE BILL SAYS lays out the steps as arrows: Election Commission recommends → President orders a later date → term still ends with the Lok Sabha. The marker slides right on an arrow with no end point. A terracotta card QUESTIONS RAISED BY PRS: no time limit; no Article 356-style approval by Parliament; a state could be without an assembly. Slow push to 'No time limit specified'. No President's Rule shown.",
+      "layout": "Landscape; amber card left, terracotta card right.",
+      "camera": "Slow push towards 'No time limit specified'",
+      "beats": [
+        {
+          "at": "p89",
+          "action": "One marker lifts off the shared date"
+        },
+        {
+          "at": "p90",
+          "action": "Amber steps: EC → President → later date"
+        },
+        {
+          "at": "p92",
+          "action": "Open-ended arrow: NO TIME LIMIT SPECIFIED"
+        },
+        {
+          "at": "p93",
+          "action": "Article 356 comparison line"
+        },
+        {
+          "at": "p94",
+          "action": "An empty assembly chamber outline"
+        }
+      ],
+      "on_screen_text": [
+        {
+          "text": "WHAT THE BILL SAYS",
+          "claims": [
+            "C21"
+          ],
+          "role": "title"
+        },
+        {
+          "text": "Election Commission recommends → President orders a later date → term ends with Lok Sabha",
+          "claims": [
+            "C21"
+          ],
+          "role": "label"
+        },
+        {
+          "text": "QUESTIONS RAISED BY PRS",
+          "claims": [
+            "C22",
+            "C23"
+          ],
+          "role": "title"
+        },
+        {
+          "text": "NO TIME LIMIT SPECIFIED",
+          "claims": [
+            "C22"
+          ],
+          "role": "caption"
+        },
+        {
+          "text": "Article 356: specific conditions + Parliament's approval. The bill: neither.",
+          "claims": [
+            "C23"
+          ],
+          "role": "label"
+        }
+      ],
+      "source_cards": [
+        {
+          "text": "Source: PRS Legislative Research; Constitution (129th Amendment) Bill, 2024",
+          "claims": [
+            "C21",
+            "C22",
+            "C23"
+          ]
+        }
+      ],
+      "characters": [],
+      "assets": [
+        {
+          "id": "term_calendar",
+          "kind": "component",
+          "status": "to_build",
+          "describes": "Shared with s12."
+        },
+        {
+          "id": "law_cards",
+          "kind": "component",
+          "status": "to_build",
+          "describes": "Amber (provision) and terracotta (concern) cards."
+        }
+      ],
+      "transition_in": "match_cut",
+      "hold_after": 0.5,
+      "illustration": false,
+      "sfx": [
+        "paper",
+        "low tone under the concerns"
+      ]
+    },
+    {
+      "id": "s14_power",
+      "title": "Could it concentrate power?",
+      "paragraphs": {
+        "from": 96,
+        "to": 104
+      },
+      "purpose": "Ask the sensitive question carefully: not automatic, but real risks.",
+      "setting": "Low-angle generic parliament, then the India map with each state lit",
+      "visual": "Low-angle shot of the generic parliament building at dusk. Cut to India: every state glows with its own light. A national layer spreads across the map, but the camera stops before any state light goes out. Three risk labels appear in restrained terracotta, each next to what it would affect.",
+      "layout": "Landscape; map centred; labels outside the map.",
+      "camera": "Low-angle hold; then wide shot with slow push",
+      "beats": [
+        {
+          "at": "p97",
+          "action": "Low-angle parliament"
+        },
+        {
+          "at": "p99",
+          "action": "Map: each state lit"
+        },
+        {
+          "at": "p100",
+          "action": "Sweden and South Africa flash in as small reminders"
+        },
+        {
+          "at": "p102",
+          "action": "National layer spreads; state lights hold"
+        },
+        {
+          "at": "p104",
+          "action": "Risk labels appear"
+        }
+      ],
+      "on_screen_text": [
+        {
+          "text": "ELECTIONS HELD TOGETHER ≠ DICTATORSHIP",
+          "claims": [],
+          "role": "caption"
+        },
+        {
+          "text": "National campaigns dominate? · State issues heard? · Delays without limits?",
+          "claims": [
+            "C22"
+          ],
+          "role": "label"
+        }
+      ],
+      "source_cards": [
+        {
+          "text": "Source: PRS Legislative Research; Swedish Election Authority; SAnews",
+          "claims": [
+            "C17",
+            "C19",
+            "C22"
+          ]
+        }
+      ],
+      "characters": [],
+      "assets": [
+        {
+          "id": "parliament_generic",
+          "kind": "component",
+          "status": "exists",
+          "component": "civicBuilding",
+          "real_place": true,
+          "generic_reason": "Drawn as an openly generic institution; no likeness of the real building is claimed."
+        },
+        {
+          "id": "india_map",
+          "kind": "component",
+          "status": "exists",
+          "component": "indiaMap"
+        }
+      ],
+      "transition_in": "cut",
+      "hold_after": 0.3,
+      "illustration": false,
+      "sfx": [
+        "low atmosphere, building tension"
+      ]
+    },
+    {
+      "id": "s15_pillars",
+      "title": "What actually protects democracy",
+      "paragraphs": {
+        "from": 105,
+        "to": 108
+      },
+      "purpose": "Define what matters: institutions, not dates. The tension resolves.",
+      "setting": "A dark plain; three pillars rise",
+      "visual": "The election calendar dissolves into sand. Three neutral pillars rise: POLITICAL COMPETITION, FEDERAL AUTONOMY, INDEPENDENT INSTITUTIONS. On p106 small elements lean against them: courts, a free press, a ballot box. The music resolves.",
+      "layout": "Landscape; three pillars evenly spaced.",
+      "camera": "Slow orbit round the pillars; a close-up on each as named",
+      "beats": [
+        {
+          "at": "p105",
+          "action": "Calendar dissolves"
+        },
+        {
+          "at": "p106",
+          "action": "Three pillars rise"
+        },
+        {
+          "at": "p108",
+          "action": "Music resolves; pillars lit"
+        }
+      ],
+      "on_screen_text": [
+        {
+          "text": "POLITICAL COMPETITION · FEDERAL AUTONOMY · INDEPENDENT INSTITUTIONS",
+          "claims": [],
+          "role": "title"
+        }
+      ],
+      "source_cards": [],
+      "characters": [],
+      "assets": [
+        {
+          "id": "pillars",
+          "kind": "component",
+          "status": "to_build",
+          "describes": "Three neutral pillars."
+        }
+      ],
+      "transition_in": "fade",
+      "hold_after": 0.6,
+      "illustration": true,
+      "sfx": [
+        "resolving chord"
+      ]
+    },
+    {
+      "id": "s16_balance",
+      "title": "The balance",
+      "paragraphs": {
+        "from": 109,
+        "to": 130
+      },
+      "purpose": "Close: set benefits and risks side by side, no verdict, and hand the question to the viewer.",
+      "setting": "Split screen of two calendars; then all of India; then one ballot",
+      "visual": "Symmetrical split: LEFT staggered calendar, RIGHT shared calendar. Possible benefits gather on one side, possible risks on the other, one by one as named. Slow dolly-out: the calendars fade, leaving a wide aerial view of India at dawn. Final extreme close-up on a single ballot paper. The three lines hold at least four seconds: EFFICIENCY MATTERS. REPRESENTATION MATTERS. ACCOUNTABILITY MATTERS. Fade to black.",
+      "layout": "Landscape; symmetrical split, then full bleed.",
+      "camera": "Symmetrical frame; slow dolly-out; aerial; macro on the ballot",
+      "beats": [
+        {
+          "at": "p110",
+          "action": "Benefits begin to gather"
+        },
+        {
+          "at": "p114",
+          "action": "Risks gather"
+        },
+        {
+          "at": "p119",
+          "action": "Dolly-out; calendars fade"
+        },
+        {
+          "at": "p123",
+          "action": "Aerial India at dawn"
+        },
+        {
+          "at": "p127",
+          "action": "Macro on the ballot"
+        },
+        {
+          "at": "end",
+          "action": "Final words hold 4 s; fade to black"
+        }
+      ],
+      "on_screen_text": [
+        {
+          "text": "POSSIBLE BENEFITS",
+          "claims": [],
+          "role": "title"
+        },
+        {
+          "text": "POSSIBLE RISKS",
+          "claims": [],
+          "role": "title"
+        },
+        {
+          "text": "EFFICIENCY MATTERS. REPRESENTATION MATTERS. ACCOUNTABILITY MATTERS.",
+          "claims": [],
+          "role": "caption"
+        },
+        {
+          "text": "What do you think?",
+          "claims": [],
+          "role": "cta"
+        }
+      ],
+      "source_cards": [],
+      "characters": [],
+      "assets": [
+        {
+          "id": "india_map",
+          "kind": "component",
+          "status": "exists",
+          "component": "indiaMap"
+        },
+        {
+          "id": "ballot_macro",
+          "kind": "svg",
+          "status": "to_build",
+          "describes": "Shared with s01."
+        }
+      ],
+      "transition_in": "fade",
+      "hold_after": 4,
+      "illustration": false,
+      "sfx": [
+        "music rises gently",
+        "quiet final note"
+      ]
+    }
+  ]
+}

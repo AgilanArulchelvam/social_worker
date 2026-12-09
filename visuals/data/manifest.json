@@ -17,7 +17,7 @@
     },
     {
       "path": "places.js",
-      "sha256": "0a3cb95b9afa94e91d13b0c32741ef66d4d3861cbf164d3a296f3c56bee2cbbd",
+      "sha256": "d7ba0d07333b34671a7a79e9425d522c9d6ce460b90ced0f99851a6a59229104",
       "licence": "Public domain (Natural Earth, https://www.naturalearthdata.com/about/terms-of-use/)",
       "source": {
         "repository": "https://github.com/nvkelso/natural-earth-vector",

@@ -1,7 +1,7 @@
 // Episode 003, look stills for scenes s01-s04 (YouTube, script v1). Scores: storyboard/scores/youtube/.
 // Canvas 2D in the channel palette (VISUAL_STANDARD "Production standard"). India from
-// visuals/data/india.js (Natural Earth), borders as administered, disputed areas hatched, the
-// convention on screen (D7). Counts and lists are asserted in code against the research claims.
+// visuals/data/india.js (Natural Earth), borders as administered, disputed areas hatched and dashed,
+// no convention sentence on screen (D7). Counts and lists are asserted in code against the research claims.
 (function () {
   const SW = window.SW;
   const P = { mid: '#101E27', mid2: '#17303D', paper: '#E8DFCC', terra: '#C85C43', ochre: '#D1A957', ochreDk: '#7E611A',

@@ -216,6 +216,9 @@ PLACES = {
     "Massachusetts": {"layer": "admin1", "key": ("adm0_a3", "USA"), "neighbours": "admin1"},
     "North Carolina": {"layer": "admin1", "key": ("adm0_a3", "USA"), "neighbours": "admin1"},
     "Malaysia": {"layer": "admin0", "key": ("ADM0_A3", "MYS"), "neighbours": "admin0"},
+    # episode 003: the two comparison countries
+    "Sweden": {"layer": "admin0", "key": ("ADM0_A3", "SWE"), "neighbours": "admin0"},
+    "South Africa": {"layer": "admin0", "key": ("ADM0_A3", "ZAF"), "neighbours": "admin0"},
 }
 PAD = 0.18                                                   # frame margin round the place, as a share
 
