@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "episode": "003-one-nation-one-election",
+  "stages": {
+    "topic": {
+      "status": "done",
+      "key": "99d7611e18e715e73f0e445fb81e4869f9770429bab8c5e5c9def03832306574",
+      "inputs": {},
+      "configs": {},
+      "tools": {},
+      "outputs": {
+        "topic.md": "5ec090319820ff0d71b2d56979a3c43866cea857a29827de09550fbfc3fbfa4b"
+      },
+      "started": "2026-12-09T16:16:49+00:00",
+      "finished": "2026-12-09T16:16:49+00:00",
+      "error": null,
+      "attempts": 1,
+      "failures": 0,
+      "provider": null,
+      "cost": null
+    }
+  },
+  "approvals": {
+    "topic": {
+      "subject": {
+        "topic.md": "5ec090319820ff0d71b2d56979a3c43866cea857a29827de09550fbfc3fbfa4b"
+      },
+      "files": {
+        "topic.md": "5ec090319820ff0d71b2d56979a3c43866cea857a29827de09550fbfc3fbfa4b"
+      },
+      "at": "2026-12-09T16:18:19+00:00",
+      "by": "creator",
+      "note": "Creator replied 'approved' in the Claude Code chat, 9 Dec 2026"
+    }
+  },
+  "history": [
+    {
+      "at": "2026-12-09T16:16:32+00:00",
+      "event": "created",
+      "stage": "-",
+      "title": "One Nation, One Election: After Delimitation, What Next?",
+      "formats": [
+        "youtube",
+        "reel",
+        "short"
+      ]
+    },
+    {
+      "at": "2026-12-09T16:16:49+00:00",
+      "event": "started",
+      "stage": "topic",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-09T16:16:49+00:00",
+      "event": "done",
+      "stage": "topic",
+      "cost": null
+    },
+    {
+      "at": "2026-12-09T16:18:19+00:00",
+      "event": "approved",
+      "stage": "topic",
+      "by": "creator",
+      "note": "Creator replied 'approved' in the Claude Code chat, 9 Dec 2026"
+    }
+  ]
+}
