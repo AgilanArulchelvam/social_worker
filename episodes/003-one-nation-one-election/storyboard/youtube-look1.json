@@ -1,0 +1,446 @@
+{
+    "_about":  "Look stills for scenes s01-s04 (placeholder timing, no narration yet).",
+    "episode":  "003-one-nation-one-election",
+    "format":  "youtube-look1",
+    "script_version":  "v1",
+    "notes":  "Built from the creator\u0027s camera, animation and sound directions (9 Dec 2026), within the channel standard: hybrid documentary palette (Midnight/Paper/Terracotta/Ochre), events not slides, score and stills before animation. The creator\u0027s palette roles map onto the channel palette: institutions and explanation = Midnight/teal-tinted ink; documents = Paper; proposals and pending = Ochre; research and evidence = a cool blue accent (local to this episode); risks and unresolved questions = Terracotta, used sparingly. GREEN = passed, AMBER = pending (Scene 2). Faceless figures only; Kovind by name card only. The Parliament building is drawn as a generic civic building, not a likeness.",
+    "scenes":  [
+                   {
+                       "id":  "s01_ballot",
+                       "title":  "A ballot and a map",
+                       "paragraphs":  {
+                                          "from":  1,
+                                          "to":  4
+                                      },
+                       "purpose":  "Open on the voter\u0027s act and the news: India redraws its map, and a second idea waits.",
+                       "setting":  "Night: a ballot paper on a table, then the whole of India seen from high above",
+                       "visual":  "Extreme close-up of a blank ballot paper under a warm lamp, paper grain visible. Pull back through the paper\u0027s edge to a dark map of India; constituency lines draw themselves across it like veins of light. A second faint layer (calendar pages) waits behind the map. On the cue, the words ONE NATION, ONE ELECTION land in kinetic serif type.",
+                       "layout":  "Landscape, full bleed; title centred low third.",
+                       "camera":  "One continuous pull-back from macro to aerial, then a slow drone drift east across the map",
+                       "beats":  [
+                                     {
+                                         "at":  "p1",
+                                         "action":  "Macro on the ballot paper; lamp light flickers"
+                                     },
+                                     {
+                                         "at":  "p2",
+                                         "action":  "Pull-back reveals India; constituency lines draw themselves"
+                                     },
+                                     {
+                                         "at":  "p3",
+                                         "action":  "Calendar pages fade in faintly behind the map"
+                                     },
+                                     {
+                                         "at":  "cue:onoe",
+                                         "action":  "Title lands with a deep impact: ONE NATION, ONE ELECTION"
+                                     }
+                                 ],
+                       "on_screen_text":  [
+                                              {
+                                                  "text":  "ONE NATION, ONE ELECTION",
+                                                  "claims":  [
+
+                                                             ],
+                                                  "role":  "title"
+                                              }
+                                          ],
+                       "source_cards":  [
+
+                                        ],
+                       "characters":  [
+
+                                      ],
+                       "assets":  [
+                                      {
+                                          "id":  "ballot_macro",
+                                          "kind":  "svg",
+                                          "status":  "to_build",
+                                          "describes":  "A blank generic ballot paper with paper texture (no party symbols)."
+                                      },
+                                      {
+                                          "id":  "india_map",
+                                          "kind":  "component",
+                                          "status":  "exists",
+                                          "component":  "indiaMap",
+                                          "describes":  "India as administered, D7 convention line."
+                                      },
+                                      {
+                                          "id":  "constituency_lines",
+                                          "kind":  "component",
+                                          "status":  "exists",
+                                          "component":  "constituencyMesh",
+                                          "describes":  "Illustrative constituency mesh drawing itself."
+                                      },
+                                      {
+                                          "id":  "sfx_s01",
+                                          "kind":  "sfx",
+                                          "status":  "to_build",
+                                          "describes":  "Clock tick, low drone, rising pulse, deep impact on the title; generated in-house."
+                                      }
+                                  ],
+                       "transition_in":  "fade",
+                       "hold_after":  0.5,
+                       "illustration":  false,
+                       "sfx":  [
+                                   "clock ticking",
+                                   "low drone",
+                                   "deep impact on cue:onoe"
+                               ]
+                   },
+                   {
+                       "id":  "s02_calendar",
+                       "title":  "Many dates become one",
+                       "paragraphs":  {
+                                          "from":  5,
+                                          "to":  12
+                                      },
+                       "purpose":  "Show the idea as an event: scattered election dates slide into one. Then raise the three questions without answering them.",
+                       "setting":  "The same aerial map, now with election dates standing over the states",
+                       "visual":  "Over each state, a small calendar leaf shows its own election date, at different heights and times. The leaves flutter, then slide across the map towards one shared date, and freeze a breath before they fully merge. On the three questions, the national layer glows brighter while a few state lights dim slightly (never out). A fast push towards a generic parliament building ends the scene.",
+                       "layout":  "Landscape; map tilted 2.5D, leaves standing up from it.",
+                       "camera":  "Slow orbit over the tilted map; fast push-in at the end",
+                       "beats":  [
+                                     {
+                                         "at":  "p5",
+                                         "action":  "Date leaves appear over the states"
+                                     },
+                                     {
+                                         "at":  "p6",
+                                         "action":  "Leaves slide together towards one date"
+                                     },
+                                     {
+                                         "at":  "p7",
+                                         "action":  "Freeze just before the merge"
+                                     },
+                                     {
+                                         "at":  "p9",
+                                         "action":  "National layer brightens"
+                                     },
+                                     {
+                                         "at":  "p10",
+                                         "action":  "Some state lights dim slightly"
+                                     },
+                                     {
+                                         "at":  "p12",
+                                         "action":  "Fast push towards the parliament building"
+                                     }
+                                 ],
+                       "on_screen_text":  [
+                                              {
+                                                  "text":  "DELIMITATION → REPRESENTATION → ELECTION TIMING",
+                                                  "claims":  [
+
+                                                             ],
+                                                  "role":  "caption"
+                                              }
+                                          ],
+                       "source_cards":  [
+
+                                        ],
+                       "characters":  [
+
+                                      ],
+                       "assets":  [
+                                      {
+                                          "id":  "india_map",
+                                          "kind":  "component",
+                                          "status":  "exists",
+                                          "component":  "indiaMap"
+                                      },
+                                      {
+                                          "id":  "date_leaves",
+                                          "kind":  "component",
+                                          "status":  "to_build",
+                                          "describes":  "Calendar leaves standing on the map, able to slide and merge.",
+                                          "generic_reason":  "Dates on the leaves are illustrative; the scene states no real election date."
+                                      },
+                                      {
+                                          "id":  "parliament_generic",
+                                          "kind":  "component",
+                                          "status":  "exists",
+                                          "component":  "civicBuilding",
+                                          "describes":  "Generic civic building standing in for Parliament.",
+                                          "real_place":  true,
+                                          "generic_reason":  "Drawn as an openly generic institution; no likeness of the real building is claimed."
+                                      }
+                                  ],
+                       "transition_in":  "match_cut",
+                       "hold_after":  0.4,
+                       "illustration":  true,
+                       "sfx":  [
+                                   "paper flutter",
+                                   "clock",
+                                   "whoosh on the final push"
+                               ]
+                   },
+                   {
+                       "id":  "s03_bills",
+                       "title":  "Three bills on a desk",
+                       "paragraphs":  {
+                                          "from":  13,
+                                          "to":  20
+                                      },
+                       "purpose":  "Establish the facts of the delimitation package.",
+                       "setting":  "An editorial desk seen from above, daylight from a window",
+                       "visual":  "Three bill documents slide onto a paper desk, one at a time. Macro on each bill number. As each change is named, the matching line on the top bill lights in ochre and a small object on the desk shows it: a row of seats grows by half; a stack of state seat-shares is tied with a ribbon labelled 2051; a map under the bills redraws its lines; a ribbon marks women\u0027s reservation.",
+                       "layout":  "Landscape; top-down desk, documents left of centre, small labels in the margin.",
+                       "camera":  "Overhead, slow track across the three documents; one macro insert on the bill numbers",
+                       "beats":  [
+                                     {
+                                         "at":  "p14",
+                                         "action":  "Three bills slide in one by one; date stamp 30 NOV 2026"
+                                     },
+                                     {
+                                         "at":  "p15",
+                                         "action":  "Under the bills, a constituency map shows its lines"
+                                     },
+                                     {
+                                         "at":  "p16",
+                                         "action":  "Green stamp: PASSED BY PARLIAMENT"
+                                     },
+                                     {
+                                         "at":  "p17",
+                                         "action":  "Seat row grows by 50%"
+                                     },
+                                     {
+                                         "at":  "p18",
+                                         "action":  "State shares tied, tag 2051"
+                                     },
+                                     {
+                                         "at":  "p19",
+                                         "action":  "Map lines redraw"
+                                     },
+                                     {
+                                         "at":  "p20",
+                                         "action":  "Women\u0027s reservation ribbon"
+                                     }
+                                 ],
+                       "on_screen_text":  [
+                                              {
+                                                  "text":  "30 NOV 2026",
+                                                  "claims":  [
+                                                                 "C1"
+                                                             ],
+                                                  "role":  "date"
+                                              },
+                                              {
+                                                  "text":  "Constitution (132nd Amendment) Bill · Delimitation (Second) Bill · UT Laws (Amendment) Second Bill",
+                                                  "claims":  [
+                                                                 "C1"
+                                                             ],
+                                                  "role":  "label"
+                                              },
+                                              {
+                                                  "text":  "PASSED BY PARLIAMENT",
+                                                  "claims":  [
+                                                                 "C2"
+                                                             ],
+                                                  "role":  "label"
+                                              },
+                                              {
+                                                  "text":  "+50% SEATS",
+                                                  "claims":  [
+                                                                 "C3"
+                                                             ],
+                                                  "role":  "figure"
+                                              },
+                                              {
+                                                  "text":  "STATE SHARES FROZEN UNTIL 2051",
+                                                  "claims":  [
+                                                                 "C3"
+                                                             ],
+                                                  "role":  "label"
+                                              },
+                                              {
+                                                  "text":  "LATEST CENSUS",
+                                                  "claims":  [
+                                                                 "C4"
+                                                             ],
+                                                  "role":  "label"
+                                              },
+                                              {
+                                                  "text":  "WOMEN\u0027S RESERVATION",
+                                                  "claims":  [
+                                                                 "C5"
+                                                             ],
+                                                  "role":  "label"
+                                              }
+                                          ],
+                       "source_cards":  [
+                                            {
+                                                "text":  "Source: PRS Legislative Research; The Thursday Times",
+                                                "claims":  [
+                                                               "C1",
+                                                               "C2",
+                                                               "C3",
+                                                               "C4",
+                                                               "C5"
+                                                           ]
+                                            }
+                                        ],
+                       "characters":  [
+
+                                      ],
+                       "assets":  [
+                                      {
+                                          "id":  "bill_documents",
+                                          "kind":  "svg",
+                                          "status":  "to_build",
+                                          "describes":  "Three generic bill documents with their titles; no official crest."
+                                      },
+                                      {
+                                          "id":  "desk_texture",
+                                          "kind":  "svg",
+                                          "status":  "to_build",
+                                          "describes":  "Paper desk surface with grain."
+                                      },
+                                      {
+                                          "id":  "sfx_paper",
+                                          "kind":  "sfx",
+                                          "status":  "to_build",
+                                          "describes":  "Paper slides, stamp, mechanical clicks; generated in-house."
+                                      }
+                                  ],
+                       "transition_in":  "cut",
+                       "hold_after":  0.3,
+                       "illustration":  false,
+                       "sfx":  [
+                                   "paper slides",
+                                   "stamp on p16",
+                                   "clicks"
+                               ]
+                   },
+                   {
+                       "id":  "s04_ratify",
+                       "title":  "Not law yet",
+                       "paragraphs":  {
+                                          "from":  21,
+                                          "to":  28
+                                      },
+                       "purpose":  "Passed is not the same as in force: states must agree. Then separate the two reforms.",
+                       "setting":  "India map on a tilted table, states as raised tiles",
+                       "visual":  "The map is neutral. As the narrator says half the states must agree, a counter 0 / 14 appears. Seven state tiles rise and turn amber one by one (Assam, Bihar, Andhra Pradesh, Madhya Pradesh, Manipur, Meghalaya, Arunachal Pradesh), never the whole map. Counter: AT LEAST 7 / 14 NEEDED. A short silence, then THE PROCESS IS NOT COMPLETE. Finally two folders separate on the desk: REPRESENTATION (delimitation) and TIMING (One Nation, One Election).",
+                       "layout":  "Landscape; map right, counter left; folders full-width at the end.",
+                       "camera":  "Slow orbit round the map; close-up on the counter; cut to the two folders",
+                       "beats":  [
+                                     {
+                                         "at":  "p23",
+                                         "action":  "Counter appears: 0 / 14"
+                                     },
+                                     {
+                                         "at":  "p24",
+                                         "action":  "Seven tiles turn amber, one by one; counter AT LEAST 7"
+                                     },
+                                     {
+                                         "at":  "cue:not_complete",
+                                         "action":  "Pause; text THE PROCESS IS NOT COMPLETE"
+                                     },
+                                     {
+                                         "at":  "p26",
+                                         "action":  "Two folders slide apart"
+                                     },
+                                     {
+                                         "at":  "p27",
+                                         "action":  "REPRESENTATION lights"
+                                     },
+                                     {
+                                         "at":  "p28",
+                                         "action":  "TIMING lights"
+                                     }
+                                 ],
+                       "on_screen_text":  [
+                                              {
+                                                  "text":  "14 OF 28 STATES MUST AGREE",
+                                                  "claims":  [
+                                                                 "C6"
+                                                             ],
+                                                  "role":  "label"
+                                              },
+                                              {
+                                                  "text":  "AT LEAST 7 AGREED (9 DEC 2026)",
+                                                  "claims":  [
+                                                                 "C7"
+                                                             ],
+                                                  "role":  "figure"
+                                              },
+                                              {
+                                                  "text":  "PRESIDENT\u0027S ASSENT: PENDING",
+                                                  "claims":  [
+                                                                 "C6"
+                                                             ],
+                                                  "role":  "label"
+                                              },
+                                              {
+                                                  "text":  "THE PROCESS IS NOT COMPLETE",
+                                                  "claims":  [
+                                                                 "C6",
+                                                                 "C7"
+                                                             ],
+                                                  "role":  "caption"
+                                              },
+                                              {
+                                                  "text":  "REPRESENTATION",
+                                                  "claims":  [
+                                                                 "C1"
+                                                             ],
+                                                  "role":  "label"
+                                              },
+                                              {
+                                                  "text":  "TIMING",
+                                                  "claims":  [
+                                                                 "C24"
+                                                             ],
+                                                  "role":  "label"
+                                              }
+                                          ],
+                       "source_cards":  [
+                                            {
+                                                "text":  "Source: India TV; ETV Bharat; Greater Kashmir (as of 9 Dec 2026)",
+                                                "claims":  [
+                                                               "C6",
+                                                               "C7"
+                                                           ]
+                                            },
+                                            {
+                                                "text":  "Source: PRS Legislative Research",
+                                                "claims":  [
+                                                               "C1",
+                                                               "C24"
+                                                           ]
+                                            }
+                                        ],
+                       "characters":  [
+
+                                      ],
+                       "assets":  [
+                                      {
+                                          "id":  "india_map_states",
+                                          "kind":  "component",
+                                          "status":  "exists",
+                                          "component":  "indiaMap",
+                                          "describes":  "States as raised tiles; ratifying states amber."
+                                      },
+                                      {
+                                          "id":  "ratify_counter",
+                                          "kind":  "component",
+                                          "status":  "to_build",
+                                          "describes":  "Counter x / 14 with amber fill."
+                                      },
+                                      {
+                                          "id":  "folders",
+                                          "kind":  "svg",
+                                          "status":  "to_build",
+                                          "describes":  "Two labelled folders."
+                                      }
+                                  ],
+                       "transition_in":  "cut",
+                       "hold_after":  0.6,
+                       "illustration":  false,
+                       "sfx":  [
+                                   "soft tick per state",
+                                   "silence before not_complete",
+                                   "restrained percussion"
+                               ]
+                   }
+               ]
+}
