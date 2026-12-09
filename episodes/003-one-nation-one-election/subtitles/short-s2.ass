@@ -1,0 +1,33 @@
+[Script Info]
+ScriptType: v4.00+
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Inter SemiBold,60,&H00DDE9EF,&H00DDE9EF,&H001B1714,&H301B1714,0,0,0,0,100,100,0,0,3,14,0,2,120,192,696,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.53,Caption,,0,0,0,,Imagine supporting\None party
+Dialogue: 0,0:00:01.53,0:00:03.27,Caption,,0,0,0,,for India's\Nnational government,
+Dialogue: 0,0:00:03.27,0:00:05.64,Caption,,0,0,0,,and a different\Nparty for your state.
+Dialogue: 0,0:00:05.81,0:00:08.32,Caption,,0,0,0,,That is a normal\Ndemocratic choice.
+Dialogue: 0,0:00:08.48,0:00:09.65,Caption,,0,0,0,,But what happens\Nwhen both elections
+Dialogue: 0,0:00:09.65,0:00:12.41,Caption,,0,0,0,,are held\Non the same day?
+Dialogue: 0,0:00:12.60,0:00:13.89,Caption,,0,0,0,,National\Ncampaigns could
+Dialogue: 0,0:00:13.89,0:00:15.21,Caption,,0,0,0,,carry more weight.
+Dialogue: 0,0:00:15.34,0:00:16.68,Caption,,0,0,0,,According to a 2025
+Dialogue: 0,0:00:16.68,0:00:18.50,Caption,,0,0,0,,study of Indian\Nelections,
+Dialogue: 0,0:00:18.50,0:00:20.61,Caption,,0,0,0,,holding them\Ntogether led to a
+Dialogue: 0,0:00:20.61,0:00:22.99,Caption,,0,0,0,,21% higher probability\Nof the same
+Dialogue: 0,0:00:22.99,0:00:25.59,Caption,,0,0,0,,political party\Nwinning across tiers,
+Dialogue: 0,0:00:25.59,0:00:27.27,Caption,,0,0,0,,national and state.
+Dialogue: 0,0:00:27.46,0:00:28.40,Caption,,0,0,0,,That does not mean
+Dialogue: 0,0:00:28.40,0:00:30.57,Caption,,0,0,0,,voters cannot choose\Nindependently.
+Dialogue: 0,0:00:30.79,0:00:32.76,Caption,,0,0,0,,But it raises\Nan important question:
+Dialogue: 0,0:00:32.76,0:00:33.90,Caption,,0,0,0,,will state issues get
+Dialogue: 0,0:00:33.90,0:00:35.72,Caption,,0,0,0,,the attention\Nthey deserve?
+Dialogue: 0,0:00:35.96,0:00:37.72,Caption,,0,0,0,,Tell us what you\Nthink in the comments.

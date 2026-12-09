@@ -1,0 +1,40 @@
+[Script Info]
+ScriptType: v4.00+
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Inter SemiBold,60,&H00DDE9EF,&H00DDE9EF,&H001B1714,&H301B1714,0,0,0,0,100,100,0,0,3,14,0,2,120,192,696,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.12,Caption,,0,0,0,,Could One Nation,
+Dialogue: 0,0:00:01.12,0:00:03.71,Caption,,0,0,0,,One Election lead\Nto dictatorship?
+Dialogue: 0,0:00:03.93,0:00:05.45,Caption,,0,0,0,,Not automatically.
+Dialogue: 0,0:00:05.58,0:00:07.29,Caption,,0,0,0,,Sweden elects\Nits national,
+Dialogue: 0,0:00:07.29,0:00:08.99,Caption,,0,0,0,,regional\Nand local councils
+Dialogue: 0,0:00:08.99,0:00:10.00,Caption,,0,0,0,,on the same day.
+Dialogue: 0,0:00:10.00,0:00:11.71,Caption,,0,0,0,,South Africa\Nholds national
+Dialogue: 0,0:00:11.71,0:00:14.20,Caption,,0,0,0,,and provincial\Nelections together.
+Dialogue: 0,0:00:14.45,0:00:17.38,Caption,,0,0,0,,But India has real\Nquestions to answer.
+Dialogue: 0,0:00:17.57,0:00:19.46,Caption,,0,0,0,,Could national\Ncampaigns drown
+Dialogue: 0,0:00:19.46,0:00:21.01,Caption,,0,0,0,,out state politics?
+Dialogue: 0,0:00:21.06,0:00:22.50,Caption,,0,0,0,,Could state\Ngovernments lose
+Dialogue: 0,0:00:22.50,0:00:24.19,Caption,,0,0,0,,their own\Npolitical space?
+Dialogue: 0,0:00:24.29,0:00:25.82,Caption,,0,0,0,,Could delayed\Nelections
+Dialogue: 0,0:00:25.82,0:00:26.81,Caption,,0,0,0,,cause problems?
+Dialogue: 0,0:00:26.81,0:00:29.07,Caption,,0,0,0,,PRS Legislative\NResearch notes the
+Dialogue: 0,0:00:29.07,0:00:30.60,Caption,,0,0,0,,bill sets no\Ntime limit
+Dialogue: 0,0:00:30.60,0:00:32.88,Caption,,0,0,0,,on delaying\Na state election.
+Dialogue: 0,0:00:33.01,0:00:34.05,Caption,,0,0,0,,The real test is not
+Dialogue: 0,0:00:34.05,0:00:36.17,Caption,,0,0,0,,whether elections\Nhappen together.
+Dialogue: 0,0:00:36.22,0:00:38.14,Caption,,0,0,0,,It is whether\Nfree competition,
+Dialogue: 0,0:00:38.14,0:00:40.13,Caption,,0,0,0,,independent\Ninstitutions and the
+Dialogue: 0,0:00:40.13,0:00:41.31,Caption,,0,0,0,,power of the states
+Dialogue: 0,0:00:41.31,0:00:42.59,Caption,,0,0,0,,stay protected.
+Dialogue: 0,0:00:42.75,0:00:43.86,Caption,,0,0,0,,Because democracy\Nneeds more
+Dialogue: 0,0:00:43.86,0:00:46.35,Caption,,0,0,0,,than an election\Ncalendar.
+Dialogue: 0,0:00:46.68,0:00:48.27,Caption,,0,0,0,,Tell us what you\Nthink in the comments.

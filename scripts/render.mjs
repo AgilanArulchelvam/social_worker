@@ -117,7 +117,8 @@ if (stills || uniq.length) {
 
 // ---- picture (HyperFrames), then narration (ffmpeg)
 const env = { ...process.env, HYPERFRAMES_NO_TELEMETRY: '1', DO_NOT_TRACK: '1', HYPERFRAMES_NO_UPDATE_CHECK: '1' };
-const run = (cmd, a, o) => execFileSync(cmd, a, { cwd: ROOT, env, stdio: o?.capture ? 'pipe' : 'inherit', encoding: 'utf8' });
+// on Windows npx is npx.cmd, which Node runs only through a shell
+const run = (cmd, a, o) => execFileSync(cmd, a, { cwd: ROOT, env, stdio: o?.capture ? 'pipe' : 'inherit', encoding: 'utf8', shell: process.platform === 'win32' && cmd === 'npx' });
 const picture = path.join(OUT, `${fmt}-picture.mp4`);
 const t0 = Date.now();
 if (!(args.includes('--audio-only') && fs.existsSync(picture))) {   // --audio-only: keep the last picture
@@ -156,7 +157,9 @@ if (cap) {   // burn the captions in: re-encode the picture once
   if (!fs.existsSync(capFile) || fs.statSync(capFile).mtimeMs < fs.statSync(path.join(EP, 'audio', fmt, 'timing.json')).mtimeMs) {
     throw new Error(`subtitles/${fmt}.ass is missing or older than the timing: run \`sw subtitles ${epId} --format ${fmt}\``);
   }
-  audioGraph = `[0:v]ass=filename='${capFile}':fontsdir='${path.dirname(cap.font_file)}'[v];` + audioGraph;
+  // relative, forward-slash paths: ffmpeg's filter syntax breaks on a Windows drive colon
+  const rel = (p) => path.relative(ROOT, path.resolve(ROOT, p)).split(path.sep).join('/');
+  audioGraph = `[0:v]ass=filename='${rel(capFile)}':fontsdir='${rel(path.dirname(cap.font_file))}'[v];` + audioGraph;
   video = ['-map', '[v]', '-c:v', 'libx264', '-preset', 'medium', '-crf', '17', '-pix_fmt', 'yuv420p'];
 }
 run('ffmpeg', ['-loglevel', 'error', '-y', '-i', picture, ...takes.flatMap((f) => ['-i', f]), '-filter_complex',

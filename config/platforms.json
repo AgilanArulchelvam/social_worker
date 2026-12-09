@@ -35,7 +35,7 @@
       "min_seconds": 15,
       "max_seconds": 180,
       "subtitles": "none",
-      "captions": { "line_chars": 22, "font": "Inter SemiBold", "font_file": "/usr/share/fonts/opentype/inter/Inter-SemiBold.otf", "size_px": 60, "box_px": 14, "lift_px": 24 },
+      "captions": { "line_chars": 22, "font": "Inter SemiBold", "font_file": "brand/fonts/Inter-SemiBold.ttf", "size_px": 60, "box_px": 14, "lift_px": 24 },
       "safe_zone": { "top": 288, "bottom": 672, "left": 120, "right": 192 },
       "thumbnail": { "width": 1080, "height": 1920 }
     },
@@ -52,7 +52,7 @@
       "min_seconds": 15,
       "max_seconds": 180,
       "subtitles": "burned",
-      "captions": { "line_chars": 22, "font": "Inter SemiBold", "font_file": "/usr/share/fonts/opentype/inter/Inter-SemiBold.otf", "size_px": 60, "box_px": 14, "lift_px": 24 },
+      "captions": { "line_chars": 22, "font": "Inter SemiBold", "font_file": "brand/fonts/Inter-SemiBold.ttf", "size_px": 60, "box_px": 14, "lift_px": 24 },
       "safe_zone": { "top": 288, "bottom": 672, "left": 120, "right": 192 },
       "thumbnail": { "width": 1080, "height": 1920 }
     }
