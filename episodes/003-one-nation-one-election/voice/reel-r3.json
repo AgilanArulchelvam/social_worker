@@ -1,0 +1,23 @@
+{
+  "_about": "Narration takes (sw/voice.py). Media files are in audio/, outside git.",
+  "format": "reel-r3",
+  "takes": [
+    {
+      "section": "s01",
+      "take": 1,
+      "key": "114c39d1da8ebf5583a1ce6b664ce4568cc2443e678c9d3f51670d02a70a3b26",
+      "file": "s01-114c39d1da8e-t1.mp3",
+      "sha256": "925161e1985f02a28998b5474153ca0218f0981eec7f3d471a33c92448a487ee",
+      "seconds": 42.527,
+      "chars": 566,
+      "voice_id": "KMLpM4tgKxYUlv81Ue0p",
+      "model": "eleven_v4",
+      "provider": "elevenlabs-mcp",
+      "flow_id": null,
+      "url": null,
+      "credits": null,
+      "imported": "2026-12-09T20:41:57+00:00",
+      "note": "Generated in the ElevenLabs web UI (Christian, eleven_v4) while MCP was unavailable; creator asked for web generation 2026-12-10"
+    }
+  ]
+}
