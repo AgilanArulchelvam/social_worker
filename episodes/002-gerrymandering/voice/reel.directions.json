@@ -1,0 +1,8 @@
+{
+  "_about": "Tone directions for the Reel narration (sw/voice.py): eleven_v4 audio tags put before each paragraph's voiced text. Paragraph numbers as `sw script text --format reel --numbered`. Delivery only: the script's words are unchanged. A brisk hook, clear in the worked example, even-handed at the caveat, warm at the close.",
+  "script": "v1",
+  "paragraphs": {
+    "1": "[intrigued]", "2": "[curious]", "3": "[calmly]", "5": "[confidently]", "7": "[firmly]",
+    "8": "[serious]", "9": "[firmly]", "10": "[serious]", "11": "[thoughtfully]", "12": "[warmly]"
+  }
+}

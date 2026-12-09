@@ -1,0 +1,18 @@
+{
+  "_about": "What was posted, where and when. Written by hand until `sw publish` exists (WP9).",
+  "format": "reel",
+  "platform": "instagram",
+  "handle": "@thesocial_worker01",
+  "ig_user_id": "17841447394845088",
+  "media_id": "18134962534695443",
+  "url": "https://www.instagram.com/reel/DgtopX1BlOM/",
+  "posted_at": "2026-12-09T03:41:03Z",
+  "shared_to_feed": true,
+  "video_file": "output/renders/002-gerrymandering/reel-final.mp4 (review copy review/reel/002-gerrymandering-reel-v2.mp4)",
+  "video_sha256": "d4a9c1d9ac9bcc9231eecb56eebef04b77b62fb4c58799f6af1b6aa8c7de1e4f",
+  "subtitles": "none (Reels rule, 3 Dec 2026)",
+  "caption": "review/reel/package/caption.txt (kept here as caption.txt)",
+  "links_to": "https://www.youtube.com/@thesocial_worker01 (the channel; the film's own link was not yet known)",
+  "requested_by": "creator: \"Post all the content youtube video,reel  and Shorts\" (Claude Code session, 9 Dec 2026)",
+  "via": "Composio INSTAGRAM_POST_IG_USER_MEDIA + _PUBLISH"
+}
