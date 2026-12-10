@@ -177,7 +177,7 @@ def ass(cues: list[dict], *, width: int, height: int, zone: dict, cap: dict, col
     t = lambda s: f"{int(s // 3600)}:{int(s % 3600 // 60):02}:{s % 60:05.2f}"
     style = (f"Style: Caption,{cap['font']},{cap['size_px']},{_ass_colour(colours['paper'])},{_ass_colour(colours['paper'])},"
              f"{_ass_colour(colours['night'], 0)},{_ass_colour(colours['night'], 0x30)},0,0,0,0,100,100,0,0,3,"
-             f"{cap['box_px']},0,2,{zone['left']},{zone['right']},{zone['bottom'] + cap['lift_px']},1")
+             f"{cap['box_px']},0,2,{zone['left']},{zone['right']},{cap.get('bottom_px', zone['bottom'] + cap['lift_px'])},1")
     head = ("[Script Info]\nScriptType: v4.00+\nWrapStyle: 2\nScaledBorderAndShadow: yes\n"
             f"PlayResX: {width}\nPlayResY: {height}\n\n[V4+ Styles]\n"
             "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, "

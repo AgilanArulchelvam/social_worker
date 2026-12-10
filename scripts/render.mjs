@@ -37,7 +37,7 @@ const zone = platform.safe_zone;
 // the band they use, the bottom of the safe zone, two lines high
 const cap = platform.subtitles === 'burned' ? platform.captions : null;
 const capFile = path.join(EP, 'subtitles', `${fmt}.ass`);
-const bandTop = cap ? H - zone.bottom - cap.lift_px - Math.ceil(2 * cap.size_px * 1.22) - cap.box_px : H;
+const bandTop = cap ? H - (cap.bottom_px ?? zone.bottom + cap.lift_px) - Math.ceil(2 * cap.size_px * 1.22) - cap.box_px : H;
 if (board.script_version !== timing.script) throw new Error(`storyboard is for script ${board.script_version}, narration for ${timing.script}`);
 const ids = board.scenes.map((s) => s.id).join(',');
 if (ids !== timing.scenes.map((s) => s.id).join(',')) throw new Error('storyboard scenes and timing scenes differ: run `sw voice align` again');
@@ -95,7 +95,7 @@ if (!problems.length) {
       if (x.l < zone.left - 1 || x.r > W - zone.right + 1 || x.t < zone.top - 1 || x.b > H - zone.bottom + 1) {
         problems.push(`${t.toFixed(1)} s: "${x.text}" is outside the safe zone (${Math.round(x.l)},${Math.round(x.t)})-(${Math.round(x.r)},${Math.round(x.b)})`);
       }
-      if (cap && x.b > bandTop + 1 && x.t < H - zone.bottom) {
+      if (cap && x.b > bandTop + 1 && x.t < H - (cap.bottom_px ?? zone.bottom)) {
         problems.push(`${t.toFixed(1)} s: "${x.text}" is under the captions (bottom ${Math.round(x.b)}, captions from ${bandTop})`);
       }
     }

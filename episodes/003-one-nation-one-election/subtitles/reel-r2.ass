@@ -7,7 +7,7 @@ PlayResY: 1920
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Caption,Inter SemiBold,60,&H00DDE9EF,&H00DDE9EF,&H001B1714,&H301B1714,0,0,0,0,100,100,0,0,3,14,0,2,120,192,696,1
+Style: Caption,Inter SemiBold,60,&H00DDE9EF,&H00DDE9EF,&H001B1714,&H301B1714,0,0,0,0,100,100,0,0,3,14,0,2,120,192,400,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
