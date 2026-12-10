@@ -57,6 +57,7 @@ window.SW_FMT = 'short-s2';
   const TITLE = (top, css) => Object.assign({ top: top + 'px', font: '700 72px var(--font-display)' }, css || {});
   const BODY = (top, css) => Object.assign({ top: top + 'px', font: '600 58px var(--font-text)' }, css || {});
   const SRC = (top = 930, css) => Object.assign({ top: top + 'px', font: '500 56px var(--font-text)', color: 'rgba(232,223,204,0.86)', textShadow: '0 2px 12px rgba(16,30,39,0.8)' }, css || {});
+  const countUp = (e, time, a, d, n, tail) => { const k = clamp((time - a) / d); e.textContent = Math.round(n * out(k)) + tail; };
   const INKT = { color: P.ink, textShadow: 'none' };
 
   // ---- backgrounds ----
@@ -110,11 +111,11 @@ window.SW_FMT = 'short-s2';
   function calCard(g, x, y, s, a) { g.save(); g.globalAlpha = a; g.translate(x, y); g.scale(s, s);
     g.fillStyle = 'rgba(0,0,0,0.35)'; g.fillRect(-15, -34, 36, 40); g.fillStyle = '#F4ECDB'; g.fillRect(-18, -38, 36, 40); g.fillStyle = P.terra; g.fillRect(-18, -38, 36, 10);
     g.fillStyle = 'rgba(30,30,30,0.35)'; for (let i = 0; i < 3; i++) g.fillRect(-12 + i * 9, -22, 6, 6); g.restore(); }
-  function cardsToOne(g, X, k, time) {
+  function cardsToOne(g, X, k, time, shown = 1) {
     const I = india(), names = Object.keys(I.states).filter((n) => !SMALL.includes(n)), [tx, ty] = X.pt(520, 560);
-    names.forEach((n, i) => { const [x, y] = X.pt(...I.states[n].c); const kk = clamp(k * 1.4 - (i / names.length) * 0.4);
+    names.forEach((n, i) => { const pop = clamp((shown * names.length - i) / 1.5); if (pop <= 0) return; const [x, y] = X.pt(...I.states[n].c); const kk = clamp(k * 1.4 - (i / names.length) * 0.4);
       const a = (i / names.length) * 6.283 + time * 0.2, rx = tx + Math.cos(a) * 150 * kk, ry = ty + Math.sin(a) * 90 * kk;
-      calCard(g, lerp(x, rx, io(kk)), lerp(y, ry, io(kk)), 1.1, 1); });
+      calCard(g, lerp(x, rx, io(kk)), lerp(y, ry, io(kk)), 1.1 * back(pop), 1); });
     if (k > 0.6) { const a = ramp(k, 0.6, 0.4); g.save(); g.globalAlpha = a; g.fillStyle = 'rgba(0,0,0,0.4)'; g.fillRect(tx - 66, ty - 76, 140, 150); g.fillStyle = '#F4ECDB'; g.fillRect(tx - 72, ty - 82, 144, 150);
       g.fillStyle = P.ochre; g.fillRect(tx - 72, ty - 82, 144, 34); g.strokeStyle = P.terra; g.lineWidth = 6; g.beginPath(); g.arc(tx, ty + 10, 30, 0, 7); g.stroke(); g.restore(); }
   }
@@ -147,7 +148,7 @@ window.SW_FMT = 'short-s2';
   // the voter's street: hazy generic buildings, the booth, two boxes, the voter
   function street(g, time, o) {
     g.setTransform(1, 0, 0, 1, 0, 0);
-    const sky = g.createLinearGradient(0, 0, 0, H); sky.addColorStop(0, '#F3E6CC'); sky.addColorStop(1, '#D9C7A4'); g.fillStyle = sky; g.fillRect(0, 0, W, H); g.setTransform(1, 0, 0, 1, 0, 300);
+    const sky = g.createLinearGradient(0, 0, 0, H); sky.addColorStop(0, '#F3E6CC'); sky.addColorStop(1, '#D9C7A4'); g.fillStyle = sky; g.fillRect(0, 0, W, H); g.setTransform(1, 0, 0, 1, 0, 420);
     for (let i = 0; i < 6; i++) { const x = i * 200 - 40, h = 380 + ((i * 97) % 200); g.fillStyle = mix(['#E3CDA8', '#D9BE9A', '#E8D6B7'][i % 3], '#F3E6CC', 0.45); g.fillRect(x, 1000 - h, 190, h);
       g.fillStyle = 'rgba(90,70,50,0.18)'; for (let w = 0; w < 3; w++) for (let r = 0; r < 3; r++) g.fillRect(x + 26 + w * 56, 1000 - h + 40 + r * 90, 28, 46); }
     g.fillStyle = '#C9B48E'; g.fillRect(0, 1000, W, H);
@@ -178,7 +179,7 @@ window.SW_FMT = 'short-s2';
     nightBg(g); const hz = g.createLinearGradient(0, 1100, 0, H); hz.addColorStop(0, 'rgba(232,223,204,0.08)'); hz.addColorStop(1, 'rgba(232,223,204,0)'); g.fillStyle = hz; g.fillRect(0, 1100, W, 820);
     [0, 1, 2].forEach((i) => { const k = ramp(time, rise + i * 0.5, 1.0, back); if (k <= 0) return; const x = 260 + i * 280, h = 560 * clamp(k, 0, 1.1), base = 1180;
       g.fillStyle = 'rgba(0,0,0,0.35)'; g.beginPath(); g.ellipse(x + 16, base, 110, 22, 0, 0, 7); g.fill();
-      const lk = ramp(time, lit, 1.2), pg = g.createLinearGradient(x - 70, 0, x + 70, 0); pg.addColorStop(0, mix('#CFC3AA', '#FFF4DC', lk * 0.5)); pg.addColorStop(1, '#6E6658');
+      const lk = ramp(time, Array.isArray(lit) ? lit[i] : lit, 1.2), pg = g.createLinearGradient(x - 70, 0, x + 70, 0); pg.addColorStop(0, mix('#CFC3AA', '#FFF4DC', lk * 0.5)); pg.addColorStop(1, '#6E6658');
       g.fillStyle = pg; g.fillRect(x - 62, base - h, 124, h); g.fillStyle = 'rgba(0,0,0,0.12)'; for (let f = 0; f < 4; f++) g.fillRect(x - 50 + f * 30, base - h + 26, 8, h - 52);
       g.fillStyle = '#E2D7BF'; g.fillRect(x - 86, base - h - 28, 172, 30); g.fillRect(x - 86, base - 20, 172, 24); });
     dust(g, time, 'pillars-p', 60, [0, 300, W, 1000], '#FFF2D0');
@@ -222,7 +223,7 @@ window.SW_FMT = 'short-s2';
       tx.add('CAN THE DATE CHANGE THE WINNER?', TITLE(300, INKT), 0.3);
       run(tl, t, END, (time) => { const d = ramp(time, 0.8, 0.7, back);
         street(g, time, { m1: 1, m2: 1, same: true, tint: ramp(time, 1.6, 1.2) > 0 ? '#D1A957' : 0 });
-        if (d > 0) { g.save(); g.translate(540, lerp(-200, 1200, clamp(d, 0, 1.1))); g.scale(2.4, 2.4); calCard(g, 0, 0, 1, 1); g.restore(); }
+        if (d > 0) { g.save(); g.translate(540, lerp(-200, 1320, clamp(d, 0, 1.1))); g.scale(2.4, 2.4); calCard(g, 0, 0, 1, 1); g.restore(); }
         finish(g, time, 0.3); tx.update(time); }); },
     s02_context(tl, ctx, layer, t) { const { T, END, g, tx } = setup(layer, t);
       tx.add('NATIONAL + STATE ELECTIONS TOGETHER?', TITLE(300), 0.3);
@@ -231,10 +232,10 @@ window.SW_FMT = 'short-s2';
         finish(g, time); tx.update(time); }); },
     s03_finding(tl, ctx, layer, t) { const { T, END, g, tx } = setup(layer, t); const a = T(4);
       tx.add('JOURNAL OF COMPARATIVE ECONOMICS · DEC 2025', BODY(320, { font: '700 56px var(--font-text)', color: '#DCE8F6' }), a + 0.5);
-      tx.add('21% HIGHER PROBABILITY', TITLE(500, { font: '700 104px var(--font-display)' }), a + 1.4);
+      const num = tx.add('0% HIGHER PROBABILITY', TITLE(500, { font: '700 104px var(--font-display)' }), a + 1.4);
       tx.add('of the same party winning across national and state tiers', BODY(740, { font: '500 56px var(--font-text)', color: '#DCE8F6' }), a + 2.0);
-      tx.add('Source: J. Comparative Economics, 2025', SRC(1080), a + 0.8);
-      run(tl, t, END, (time) => { studyCard(g, time, a); const gl = ramp(time, a + 1.4, 0.5); if (gl > 0) { g.globalCompositeOperation = 'lighter'; const r = g.createRadialGradient(540, 600, 20, 540, 600, 600); r.addColorStop(0, `rgba(160,200,255,${0.16 * gl})`); r.addColorStop(1, 'rgba(160,200,255,0)'); g.fillStyle = r; g.fillRect(0, 0, W, H); g.globalCompositeOperation = 'source-over'; }
+      tx.add('Source: J. Comparative Economics, 2025', SRC(905), a + 0.8);
+      run(tl, t, END, (time) => { countUp(num, time, a + 1.4, 1.6, 21, '% HIGHER PROBABILITY'); const z = 1 + Math.max(0, time - a) * 0.004; g.setTransform(z, 0, 0, z, 540 * (1 - z), 760 * (1 - z)); studyCard(g, time, a); g.setTransform(1, 0, 0, 1, 0, 0); const gl = ramp(time, a + 1.4, 0.5); if (gl > 0) { g.globalCompositeOperation = 'lighter'; const r = g.createRadialGradient(540, 600, 20, 540, 600, 600); r.addColorStop(0, `rgba(160,200,255,${0.16 * gl})`); r.addColorStop(1, 'rgba(160,200,255,0)'); g.fillStyle = r; g.fillRect(0, 0, W, H); g.globalCompositeOperation = 'source-over'; }
         finish(g, time); tx.update(time); }); },
     s04_payoff(tl, ctx, layer, t) { const { T, END, g, tx } = setup(layer, t);
       tx.add('A RESEARCH FINDING, NOT A FORECAST', TITLE(300, { color: '#F4D7A0' }), T(6), T(7) - 0.2);
@@ -260,6 +261,7 @@ window.SW_FMT = 'short-s2';
         finish(g, time); tx.update(time); }); },
     s02_rule(tl, ctx, layer, t) { const { T, END, g, tx } = setup(layer, t);
       tx.add('HYPOTHETICAL', BODY(300, { font: '800 56px var(--font-text)', color: P.amber, letterSpacing: '0.1em' }), 0.2);
+      tx.add('GONE AFTER 2', TITLE(400, { color: '#E5826B' }), 0.1, T(4) - 0.2);
       tx.add('FRESH ELECTION: ONLY FOR THE REST OF THE TERM', TITLE(390, { font: '700 64px var(--font-display)' }), T(4), T(5) - 0.1);
       tx.add('REMAINING TERM ≈ 3 YEARS', TITLE(400, { color: P.amber }), T(5));
       tx.add('Source: PRS', SRC(665), T(4));
@@ -279,7 +281,10 @@ window.SW_FMT = 'short-s2';
     s04_payoff(tl, ctx, layer, t) { const { T, END, g, tx } = setup(layer, t);
       tx.add('PROTECTING THE PEOPLE\'S CHOICE', TITLE(320), T(7), T(8) - 0.2);
       tx.add('FULL DOCUMENTARY ON YOUTUBE', TITLE(320), T(8));
-      run(tl, t, END, (time) => { pillars(g, time, T(7) + 0.2, T(7) + 2); finish(g, time); tx.update(time); }); },
+      run(tl, t, END, (time) => { yearsCal(g);
+        termBar(g, R1, 2029, 2034, '#8FB3C9', 1, true); termBar(g, R1, 2029, 2031, '#4F6A78'); token(g, YX(2029) + 50, R1, '#6E8C9C', 1.5);
+        termBar(g, R2, 2031, 2034, P.ochre); token(g, YX(2031) + 50, R2, P.amber, 0);
+        g.fillStyle = `rgba(22,35,44,${0.45 * ramp(time, T(8), 0.6)})`; g.fillRect(0, 0, W, H); finish(g, time); tx.update(time); }); },
   };
 
   // ---- Reel 3: it happened before (C8-C10), the approved timeline turned vertical ----
@@ -296,30 +301,33 @@ window.SW_FMT = 'short-s2';
   B['reel-r3'] = {
     s01_hook(tl, ctx, layer, t) { const { T, END, g, tx } = setup(layer, t);
       tx.add('INDIA HAS DONE THIS BEFORE', TITLE(300, INKT), 0.3);
-      run(tl, t, END, (time) => { vTimeline(g, time, { joint: 1.2 }); finish(g, time, 0.3); tx.update(time); }); },
+      run(tl, t, END, (time) => { vTimeline(g, time, { joint: -2 }); finish(g, time, 0.3); tx.update(time); }); },
     s02_history(tl, ctx, layer, t) { const { T, END, g, tx } = setup(layer, t);
       const K = { joint: T(2) - 4, peel: T(3), snap: T(3) + 2.5, y71: T(4), apart: T(4) + 1 };
-      tx.add('1951–1967: MOSTLY TOGETHER', TITLE(300, INKT), T(2), T(3) - 0.2);
-      tx.add('1968–69: SOME ASSEMBLIES DISSOLVED EARLY', TITLE(300, { ...INKT, color: '#8A3B2A', font: '700 64px var(--font-display)' }), T(3), K.snap - 0.2);
-      tx.add('1970: LOK SABHA DISSOLVED EARLY', TITLE(300, { ...INKT, color: '#8A3B2A', font: '700 64px var(--font-display)' }), K.snap, T(4) - 0.2);
-      tx.add('1971: FRESH NATIONAL ELECTION', TITLE(300, INKT), T(4));
-      tx.add('Source: PRS; HLC 2024', SRC(1170, { ...INKT, color: '#3D4A57' }), T(2));
+      tx.add('1951–1967: MOSTLY TOGETHER', TITLE(352, INKT), T(2), T(3) - 0.2);
+      tx.add('1968–69: SOME ASSEMBLIES DISSOLVED EARLY', TITLE(352, { ...INKT, color: '#8A3B2A', font: '700 64px var(--font-display)' }), T(3), K.snap - 0.2);
+      tx.add('1970: LOK SABHA DISSOLVED EARLY', TITLE(352, { ...INKT, color: '#8A3B2A', font: '700 64px var(--font-display)' }), K.snap, T(4) - 0.2);
+      tx.add('1971: FRESH NATIONAL ELECTION', TITLE(352, INKT), T(4));
+      tx.add('Source: PRS; HLC 2024', SRC(288, { ...INKT, color: '#3D4A57' }), T(2));
       run(tl, t, END, (time) => { vTimeline(g, time, K); finish(g, time, 0.3); tx.update(time); }); },
     s03_now(tl, ctx, layer, t) { const { T, END, g, tx } = setup(layer, t);
       tx.add('CONSTITUTION (129TH AMENDMENT) BILL', TITLE(830, { ...INKT, font: '700 64px var(--font-display)' }), 0.9);
-      tx.add('Source: PRS', SRC(1170), 0.9);
+      tx.add('Source: PRS', SRC(990), 0.9);
       run(tl, t, END, (time) => { parliament(g, time); const k = ramp(time, 0.5, 0.8, out); card(g, 110, lerp(2000, 770, k), 860, 290, '#F4ECDB'); finish(g, time, 0.4); tx.update(time); }); },
     s04_payoff(tl, ctx, layer, t) { const { T, END, g, tx } = setup(layer, t);
       tx.add('THEN vs NOW', TITLE(300), T(6), T(7) - 0.2);
       tx.add('FULL DOCUMENTARY ON YOUTUBE', TITLE(300), T(7));
-      run(tl, t, END, (time) => { nightBg(g); const X = mapXf(540, 980, 0.78, 0.9, -0.08); drawIndia(g, X, { lift: 8 }); stateLights(g, X, ramp(time, T(6), 2.0) * 0.9); finish(g, time); tx.update(time); }); },
+      tx.add('THEN: TOGETHER', BODY(420, { color: P.ochre }), T(6) + 0.3, T(7) - 0.2);
+      tx.add('NOW: AT DIFFERENT TIMES', BODY(500, { color: '#E5826B' }), T(6) + 1.3, T(7) - 0.2);
+      run(tl, t, END, (time) => { nightBg(g); const X = mapXf(540, 1000, 0.72, 0.9, -0.08); drawIndia(g, X, { lift: 8 });
+        cardsToOne(g, X, 1 - ramp(time, T(6) + 1.3, 1.6), time); finish(g, time); tx.update(time); }); },
   };
 
   // ---- Short 1: what it is ----
   B.short = {
     s01_today(tl, ctx, layer, t) { const { T, END, g, tx } = setup(layer, t);
       tx.add('ONE NATION, ONE ELECTION', TITLE(300), 0.3);
-      run(tl, t, END, (time) => { nightBg(g); const X = mapXf(540, 1040, 0.82, 0.9, -0.08); drawIndia(g, X, { lift: 8 }); cardsToOne(g, X, 0, time); finish(g, time); tx.update(time); }); },
+      run(tl, t, END, (time) => { nightBg(g); const X = mapXf(540, 1040, 0.82, 0.9, -0.08); drawIndia(g, X, { lift: 8 }); cardsToOne(g, X, 0, time, ramp(time, 0.2, 3.5, (x) => x)); finish(g, time); tx.update(time); }); },
     s02_proposal(tl, ctx, layer, t) { const { T, END, g, tx } = setup(layer, t);
       tx.add('ONE SHARED CYCLE', TITLE(300), T(3), T(4) - 0.2);
       tx.add('SEPARATE VOTES', TITLE(300, INKT), T(4), T(5) - 0.2);
@@ -330,6 +338,7 @@ window.SW_FMT = 'short-s2';
         tx.update(time); }); },
     s03_status(tl, ctx, layer, t) { const { T, END, g, tx } = setup(layer, t);
       tx.add('INTRODUCED DEC 2024', TITLE(300, INKT), 0.4);
+      tx.add('129TH AMENDMENT BILL', BODY(530, { ...INKT, font: '800 56px var(--font-text)' }), 0.5, 1.3);
       tx.add('WITH A JOINT PARLIAMENTARY COMMITTEE', BODY(620, { ...INKT, color: '#5A4210', font: '800 58px var(--font-text)' }), 1.4);
       tx.add('Source: PRS Legislative Research', SRC(920, { ...INKT, color: '#3D4A57' }), 0.6);
       run(tl, t, END, (time) => { paperBg(g); const k = ramp(time, 0.2, 0.7, out);   // the ochre TIMING folder (approved Scene 4)
@@ -346,18 +355,18 @@ window.SW_FMT = 'short-s2';
   // ---- Short 2: two choices ----
   B['short-s2'] = {
     s01_choices(tl, ctx, layer, t) { const { T, END, g, tx } = setup(layer, t);
-      tx.add('LOK SABHA', BODY(300, INKT), 0.6); tx.add('STATE ASSEMBLY', BODY(380, INKT), 1.4);
+      tx.add('LOK SABHA', BODY(300, { ...INKT, font: '800 64px var(--font-text)', color: '#8A6A12' }), 0.6); tx.add('STATE ASSEMBLY', BODY(390, { ...INKT, font: '800 64px var(--font-text)', color: '#2F5F92' }), 1.4);
       run(tl, t, END, (time) => { street(g, time, { m1: ramp(time, 0.6, 0.6, out), m2: ramp(time, 1.4, 0.6, out), arm: ramp(time, 0.3, 0.4) }); finish(g, time, 0.3); tx.update(time); }); },
     s02_together(tl, ctx, layer, t) { const { T, END, g, tx } = setup(layer, t);
       tx.add('SAME DAY?', TITLE(560, INKT), T(3), T(4));
       tx.add('NATIONAL CAMPAIGNS WEIGH MORE?', TITLE(300, INKT), T(4));
       run(tl, t, END, (time) => { street(g, time, { m1: 1, m2: 1, banners: T(4) }); finish(g, time, 0.3); tx.update(time); }); },
     s03_research(tl, ctx, layer, t) { const { T, END, g, tx } = setup(layer, t); const a = T(5);
-      tx.add('21% HIGHER PROBABILITY', TITLE(330, { font: '700 104px var(--font-display)' }), a + 0.8);
+      const num = tx.add('0% HIGHER PROBABILITY', TITLE(330, { font: '700 104px var(--font-display)' }), a + 0.8);
       tx.add('of the same party winning across national and state tiers', BODY(570, { font: '500 56px var(--font-text)', color: '#DCE8F6' }), a + 1.4);
-      tx.add('A RESEARCH FINDING, NOT A FORECAST', BODY(740, { font: '800 58px var(--font-text)', color: '#F4D7A0' }), T(6));
+      tx.add('A RESEARCH FINDING, NOT A FORECAST', BODY(740, { font: '800 58px var(--font-text)', color: '#F4D7A0' }), a + 2.2);
       tx.add('Source: J. Comparative Economics, 2025', SRC(915), a + 0.6);
-      run(tl, t, END, (time) => { studyCard(g, time, a - 0.4); finish(g, time); tx.update(time); }); },
+      run(tl, t, END, (time) => { countUp(num, time, a + 0.8, 1.6, 21, '% HIGHER PROBABILITY'); const z = 1 + Math.max(0, time - a) * 0.004; g.setTransform(z, 0, 0, z, 540 * (1 - z), 700 * (1 - z)); studyCard(g, time, a - 0.4); g.setTransform(1, 0, 0, 1, 0, 0); finish(g, time); tx.update(time); }); },
     s04_question(tl, ctx, layer, t) { const { T, END, g, tx } = setup(layer, t);
       tx.add('WILL STATE ISSUES BE HEARD?', TITLE(300), 0.3, T(8) - 0.2);
       tx.add('WHAT DO YOU THINK?', TITLE(300, { color: P.ochre }), T(8));
@@ -380,6 +389,7 @@ window.SW_FMT = 'short-s2';
           [['#5B8FC9', 0], ['#E8955A', 0.25], ['#E7A3B8', 0.5]].forEach(([c, d], i) => ballotPaper(g, 680 + i * 120, 800, c, ramp(time, mid + 1 + d, 0.6, back), (i - 1) * 0.08)); }
         finish(g, time); tx.update(time); }); },
     s03_questions(tl, ctx, layer, t) { const { T, END, g, tx } = setup(layer, t);
+      tx.add('REAL QUESTIONS', TITLE(320), 0.3, T(5) - 0.2);
       tx.add('NATIONAL CAMPAIGNS DOMINATE?', BODY(320, { color: '#F0A28E' }), T(5), T(7) - 0.2);
       tx.add('STATE SPACE?', BODY(480, { color: '#F0A28E' }), T(6), T(7) - 0.2);
       tx.add('NO TIME LIMIT ON DELAYING A STATE ELECTION', TITLE(330, { font: '700 66px var(--font-display)' }), T(7));
@@ -392,7 +402,7 @@ window.SW_FMT = 'short-s2';
     s04_safeguards(tl, ctx, layer, t) { const { T, END, g, tx } = setup(layer, t);
       tx.add('COMPETITION · STATES · INSTITUTIONS', TITLE(300, { font: '700 64px var(--font-display)' }), T(9), T(11) - 0.2);
       tx.add('WHAT DO YOU THINK?', TITLE(300, { color: P.ochre }), T(11));
-      run(tl, t, END, (time) => { pillars(g, time, T(9) - 0.5, T(10)); finish(g, time); tx.update(time); }); },
+      run(tl, t, END, (time) => { pillars(g, time, 0.1, [T(9), T(9) + (T(10) - T(9)) / 2, T(10)]); finish(g, time); tx.update(time); }); },
   };
 
   must(B[FMT], 'no portrait scenes for format ' + FMT);

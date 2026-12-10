@@ -1,0 +1,31 @@
+[Script Info]
+ScriptType: v4.00+
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Inter SemiBold,60,&H00DDE9EF,&H00DDE9EF,&H001B1714,&H301B1714,0,0,0,0,100,100,0,0,3,14,0,2,120,192,696,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.78,Caption,,0,0,0,,One Nation, One\NElection is not new.
+Dialogue: 0,0:00:02.78,0:00:05.22,Caption,,0,0,0,,India has largely\Ndone it before.
+Dialogue: 0,0:00:05.31,0:00:07.30,Caption,,0,0,0,,In 1951 and 1952,\Nand in 1957,
+Dialogue: 0,0:00:07.30,0:00:08.23,Caption,,0,0,0,,1962 and 1967,
+Dialogue: 0,0:00:08.23,0:00:10.09,Caption,,0,0,0,,Lok Sabha\Nand state assembly
+Dialogue: 0,0:00:10.09,0:00:12.69,Caption,,0,0,0,,elections were\Nmostly held together.
+Dialogue: 0,0:00:12.69,0:00:16.45,Caption,,0,0,0,,But in 1968\Nand 1969 some
+Dialogue: 0,0:00:16.45,0:00:19.44,Caption,,0,0,0,,state assemblies\Nwere dissolved early,
+Dialogue: 0,0:00:19.44,0:00:22.09,Caption,,0,0,0,,and in 1970 the Lok\NSabha was too.
+Dialogue: 0,0:00:22.11,0:00:23.33,Caption,,0,0,0,,A fresh national\Nelection
+Dialogue: 0,0:00:23.33,0:00:24.86,Caption,,0,0,0,,followed in 1971,
+Dialogue: 0,0:00:24.86,0:00:28.62,Caption,,0,0,0,,and the two cycles\Ndrifted apart.
+Dialogue: 0,0:00:28.62,0:00:29.34,Caption,,0,0,0,,Now a bill\Nin Parliament
+Dialogue: 0,0:00:29.34,0:00:30.78,Caption,,0,0,0,,proposes bringing\Nthem back together.
+Dialogue: 0,0:00:30.86,0:00:34.50,Caption,,0,0,0,,But can a system from\NIndia's early years
+Dialogue: 0,0:00:34.50,0:00:39.73,Caption,,0,0,0,,work for the much\Nbigger India of now?
+Dialogue: 0,0:00:39.81,0:00:41.22,Caption,,0,0,0,,Watch the full\Ndocumentary,
+Dialogue: 0,0:00:41.22,0:00:42.53,Caption,,0,0,0,,and tell us\Nwhat you think.

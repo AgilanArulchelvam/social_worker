@@ -352,6 +352,8 @@
     const g = canvasIn(layer), tx = texts(layer);
     const K = { counter: T(23), amber: T(24), stop: T(25), folders: T(26), rep: T(27), tim: T(28) };
     const L = { left: '120px', font: '600 48px var(--font-text)', color: P.cream, textShadow: '0 2px 14px rgba(16,30,39,0.9)' };
+    // review v1 (10 Dec): the map was bare for p21-p22; say it on screen
+    tx.add('PASSED PARLIAMENT.<br>NOT YET LAW.', { left: '120px', top: '300px', width: '900px', font: '700 84px var(--font-display)', color: P.cream, lineHeight: '1.15', textShadow: '0 4px 30px rgba(16,30,39,0.95)' }, T(21) + 0.4, K.counter - 0.2);
     tx.add(`${NEEDED} OF ${STATES_TOTAL} STATES MUST AGREE`, Object.assign({ top: '200px' }, L), K.counter, K.stop - 0.2);
     const count = tx.add('0', { left: '120px', top: '290px', font: '700 150px var(--font-display)', color: P.amber, textShadow: '0 4px 24px rgba(16,30,39,0.9)' }, K.counter, K.stop - 0.2, 0);
     tx.add(`/ ${NEEDED} NEEDED`, { left: '230px', top: '360px', font: '600 56px var(--font-text)', color: 'rgba(232,223,204,0.8)' }, K.counter, K.stop - 0.2);
@@ -360,8 +362,8 @@
     tx.add('THE PROCESS IS NOT COMPLETE', { left: '50%', top: '480px', marginLeft: '-700px', width: '1400px', textAlign: 'center', font: '600 84px var(--font-display)', color: P.cream, textShadow: '0 4px 30px rgba(16,30,39,0.95)' }, K.stop + 0.5, K.folders - 0.3);
     tx.add('Source: India TV; ETV Bharat; Greater Kashmir (as of 9 Dec 2026)', SRC(), K.counter + 0.5, K.folders - 0.3);
     const FL = { top: '300px', font: '700 64px var(--font-display)', color: '#1E2A33', textAlign: 'center', width: '640px' };
-    tx.add('REPRESENTATION<div style="font:500 44px var(--font-text);color:#3D4A57;margin-top:10px">Delimitation · 132nd Amendment</div>', Object.assign({ left: '230px' }, FL), K.rep);
-    tx.add('TIMING<div style="font:500 44px var(--font-text);color:#3D4A57;margin-top:10px">One Nation, One Election · 129th Amendment Bill</div>', Object.assign({ left: '1050px', width: '700px', whiteSpace: 'normal' }, FL), K.tim);
+    tx.add('REPRESENTATION<div style="font:500 44px var(--font-text);color:#3D4A57;margin-top:10px">Delimitation · 132nd Amendment</div>', Object.assign({ left: '230px' }, FL), K.folders + 1.2);   // review v1: label the folders as they land
+    tx.add('TIMING<div style="font:500 44px var(--font-text);color:#3D4A57;margin-top:10px">One Nation, One Election · 129th Amendment Bill</div>', Object.assign({ left: '1050px', width: '700px', whiteSpace: 'normal' }, FL), K.folders + 2.0);
     tx.add('Source: PRS Legislative Research', SRC({ color: '#3D4A57', textShadow: 'none' }), K.folders + 0.5);
 
     function folder(x, y, a, col) { g.save(); g.globalAlpha = a; g.translate(x, y);
@@ -376,7 +378,7 @@
         folder(lerp(610, 200, k), 210, 1, ramp(time, K.rep, 0.6) > 0 ? mix('#E9DDC3', '#F4E7C6', ramp(time, K.rep, 0.6)) : '#E9DDC3');
         folder(lerp(610, 1020, k), 210, 1, ramp(time, K.tim, 0.6) > 0 ? mix('#E9DDC3', '#F2D9A0', ramp(time, K.tim, 0.6)) : '#E9DDC3');
         // what each folder holds: a map with lines; a calendar with one day marked
-        const ia = ramp(time, K.rep, 0.6), ib = ramp(time, K.tim, 0.6);
+        const ia = ramp(time, K.folders + 1.2, 0.6), ib = ramp(time, K.folders + 2.0, 0.6);
         if (ia > 0) { const X = mapXf(550, 620, 0.2, 1, 0); g.save(); g.globalAlpha = ia; g.setTransform(...X.m); g.fillStyle = '#D9CBA9'; g.fill(india().all); g.strokeStyle = 'rgba(30,42,51,0.6)'; g.lineWidth = 1.2 / X.s; g.stroke(india().all); g.restore();
           g.save(); g.globalAlpha = ia; drawMesh(g, X, 1, 'rgba(30,42,51,0.4)'); g.restore(); }
         if (ib > 0) { g.save(); g.globalAlpha = ib; g.translate(1370, 620); g.fillStyle = '#FBF6EA'; g.fillRect(-110, -110, 220, 210); g.fillStyle = P.terra; g.fillRect(-110, -110, 220, 44);
@@ -895,6 +897,12 @@
     [['Fewer repeated arrangements', T(111)], ['Better planning of staff', T(112)], ['Fewer periods under election rules', T(113)]].forEach(([s, a], i) => tx.add(s, { left: '150px', top: 640 + i * 80 + 'px', ...DARK, font: '600 44px var(--font-text)' }, a, K.out));
     [['National campaigns weigh more', T(115)], ['Regional choices less heard', T(116)], ['Shorter terms after a fall', T(117)], ['Safeguards for delays', T(118)]].forEach(([s, a], i) => tx.add(s, { left: '1050px', top: 640 + i * 80 + 'px', ...DARK, font: '600 44px var(--font-text)' }, a, K.out));
     tx.add('EFFICIENCY MATTERS.<br>REPRESENTATION MATTERS.<br>ACCOUNTABILITY MATTERS.', { left: '50%', marginLeft: '-700px', width: '1400px', textAlign: 'center', top: '560px', font: '700 64px var(--font-display)', color: P.cream, lineHeight: '1.25', textShadow: '0 4px 30px rgba(16,30,39,0.95)' }, K.words);
+    // review v1 (10 Dec): the map held ~40 s with nothing changing; the closing lines now land with the voice
+    const CL = { left: '50%', marginLeft: '-760px', width: '1520px', textAlign: 'center', top: '150px', font: '700 64px var(--font-display)', color: P.cream, lineHeight: '1.2', textShadow: '0 4px 30px rgba(16,30,39,0.95)' };
+    tx.add('JUDGED BY MORE THAN<br>THE MONEY OR TIME IT SAVES', CL, T(121), T(122) - 0.2);
+    tx.add('STATES · VOTERS · INSTITUTIONS', { ...CL, color: P.amber }, T(122), T(124) - 0.2);
+    tx.add('EVERY LEVEL OF DEMOCRACY<br>KEEPS A REAL VOICE', CL, T(124), T(126) - 0.2);
+    tx.add('VOTES THAT HOLD<br>POWER TO ACCOUNT', { ...CL, color: P.ochre }, T(126), K.ballot);
     tx.add('What do you think?', { left: '50%', marginLeft: '-400px', width: '800px', textAlign: 'center', top: '160px', font: '600 56px var(--font-text)', color: P.ochre }, T(130));
     function cal(x, y, shared, a) { g.save(); g.globalAlpha = a; g.fillStyle = '#E9DEC6'; g.fillRect(x, y, 700, 380); g.fillStyle = P.terra; g.fillRect(x, y, 700, 50);
       for (let r = 0; r < 4; r++) for (let c = 0; c < 10; c++) { g.fillStyle = 'rgba(30,30,30,0.25)'; g.fillRect(x + 30 + c * 66, y + 80 + r * 72, 40, 40); }
@@ -906,6 +914,8 @@
       if (fade > 0) { g.fillStyle = 'rgba(232,223,204,0.25)'; g.fillRect(W / 2 - 2, 120, 4, 860); cal(150, 220, false, fade); cal(1050, 220, true, fade); }
       const ia = ramp(time, K.out + 1.0, 2.5) * (1 - ramp(time, K.ballot, 1.5));
       if (ia > 0) { g.globalAlpha = ia; const s = 0.9 - ramp(time, K.out + 1, 14, (x) => x) * 0.15; drawIndia(g, mapXf(W / 2, H / 2 + 30, s, 0.86, -0.1), { lift: 10, fill: () => '#2C4A58' });
+        const I = india(), X = mapXf(W / 2, H / 2 + 30, s, 0.86, -0.1), la = ramp(time, T(122), 4) * 0.42 + 0.12 * Math.sin(time * 1.3) * ramp(time, T(122), 2);
+        if (la > 0) { g.globalCompositeOperation = 'lighter'; for (const n of Object.keys(I.states)) { const [x, y] = X.pt(...I.states[n].c); const gl = g.createRadialGradient(x, y, 0, x, y, 46); gl.addColorStop(0, rgba('#FFD58A', la)); gl.addColorStop(1, 'rgba(255,213,138,0)'); g.fillStyle = gl; g.fillRect(x - 46, y - 46, 92, 92); } g.globalCompositeOperation = 'source-over'; }
         const dawn = g.createLinearGradient(W, 0, 0, 0); dawn.addColorStop(0, 'rgba(255,190,130,0.25)'); dawn.addColorStop(1, 'rgba(255,190,130,0)'); g.fillStyle = dawn; g.fillRect(0, 0, W, H); g.globalAlpha = 1; }
       const ba = ramp(time, K.ballot, 1.5); if (ba > 0) { g.globalAlpha = ba; const s = 1 + (time - K.ballot) * 0.006; g.save(); g.translate(W / 2, H / 2 + 40); g.scale(s, s);
         g.fillStyle = '#F4ECDB'; g.fillRect(-500, -560, 1000, 1200); g.strokeStyle = 'rgba(40,40,40,0.35)'; g.lineWidth = 2;

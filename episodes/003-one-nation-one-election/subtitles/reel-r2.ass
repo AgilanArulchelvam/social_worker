@@ -1,0 +1,34 @@
+[Script Info]
+ScriptType: v4.00+
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Inter SemiBold,60,&H00DDE9EF,&H00DDE9EF,&H001B1714,&H301B1714,0,0,0,0,100,100,0,0,3,14,0,2,120,192,696,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.92,Caption,,0,0,0,,Imagine electing\Na government
+Dialogue: 0,0:00:01.92,0:00:03.27,Caption,,0,0,0,,for five years.
+Dialogue: 0,0:00:03.32,0:00:05.89,Caption,,0,0,0,,But it collapses\Nafter just two.
+Dialogue: 0,0:00:06.11,0:00:07.27,Caption,,0,0,0,,India is debating a
+Dialogue: 0,0:00:07.27,0:00:08.54,Caption,,0,0,0,,bill to hold national
+Dialogue: 0,0:00:08.54,0:00:10.66,Caption,,0,0,0,,and state\Nelections together.
+Dialogue: 0,0:00:10.75,0:00:11.67,Caption,,0,0,0,,Under that bill,
+Dialogue: 0,0:00:11.67,0:00:13.44,Caption,,0,0,0,,a fresh election\Nwould be held.
+Dialogue: 0,0:00:13.44,0:00:15.96,Caption,,0,0,0,,But the new government\Nwould serve only what
+Dialogue: 0,0:00:15.96,0:00:18.43,Caption,,0,0,0,,is left of the shared\Nfive-year term.
+Dialogue: 0,0:00:18.52,0:00:20.24,Caption,,0,0,0,,Elected in 2029,\Nfalling in 2031,
+Dialogue: 0,0:00:20.24,0:00:22.12,Caption,,0,0,0,,the new\Ngovernment would
+Dialogue: 0,0:00:22.12,0:00:25.09,Caption,,0,0,0,,have about\Nthree years.
+Dialogue: 0,0:00:25.09,0:00:27.40,Caption,,0,0,0,,So voters could choose\Na new government,
+Dialogue: 0,0:00:27.40,0:00:29.14,Caption,,0,0,0,,and face another\Nelection much
+Dialogue: 0,0:00:29.14,0:00:31.16,Caption,,0,0,0,,sooner than five\Nyears later.
+Dialogue: 0,0:00:31.23,0:00:32.40,Caption,,0,0,0,,The challenge is not
+Dialogue: 0,0:00:32.40,0:00:34.27,Caption,,0,0,0,,just holding\Nelections together.
+Dialogue: 0,0:00:34.27,0:00:36.79,Caption,,0,0,0,,It is protecting\Nthe people's choice.
+Dialogue: 0,0:00:36.96,0:00:38.44,Caption,,0,0,0,,Watch the full\Ndocumentary,
+Dialogue: 0,0:00:38.44,0:00:39.71,Caption,,0,0,0,,and tell us\Nwhat you think.
