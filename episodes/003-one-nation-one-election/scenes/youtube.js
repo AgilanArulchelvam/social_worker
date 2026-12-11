@@ -925,4 +925,32 @@
     }
     run(tl, t, END, frame);
   };
+
+  // ---- key points: a read-along line for narration that had no text on screen (wording from script v1) ----
+  // [first paragraph, last paragraph (exclusive end at its start; 0 = scene end), text, top px]
+  const KEYS = {
+    s01_ballot: [[1, 2, 'A BIG CHANGE TO HOW INDIA IS REPRESENTED'], [2, 3, 'A NEW ELECTION MAP HAS PASSED BOTH HOUSES OF PARLIAMENT'], [3, 4, 'ANOTHER IDEA IS WAITING']],
+    s02_calendar: [[5, 7, 'PARLIAMENT AND EVERY STATE ASSEMBLY, ELECTED TOGETHER'], [7, 8, 'A SIMPLE CHANGE OF DATES?'], [8, 9, 'OR A CHANGE IN WHO HOLDS POWER?'],
+      [9, 10, 'STRONGER NATIONAL POLITICS?'], [10, 11, 'QUIETER REGIONAL VOICES?'], [11, 12, 'NEW PROBLEMS FOR DEMOCRACY?']],
+    s03_bills: [[14, 15, '3 BILLS: CONSTITUTION · DELIMITATION · UNION TERRITORIES'], [15, 16, 'DELIMITATION = REDRAWING THE CONSTITUENCY MAP']],
+    s05_history: [[29, 31, 'NOT A NEW IDEA']],
+    s06_control_room: [[40, 41, "THE GOVERNMENT'S CASE: A PRACTICAL PROBLEM"], [41, 42, 'ELECTIONS NEED HUGE ARRANGEMENTS']],
+    s08_voter: [[57, 0, 'SAME DAY: NATIONAL CAMPAIGNS MAY WEIGH ON BOTH CHOICES', 180]],
+    s10_sweden: [[67, 68, 'TWO DEMOCRACIES THAT VOTE TOGETHER']],
+    s12_falls: [[79, 81, 'WHAT IF A STATE GOVERNMENT FALLS EARLY?']],
+    s13_deferral: [[88, 90, "WHAT IF ONE STATE CAN'T VOTE WITH THE REST?"]],
+    s15_pillars: [[105, 107, 'DICTATORSHIP IS NOT DEFINED BY AN ELECTION DATE', 120], [107, 0, 'THE TEST: DOES IT PROTECT THE INSTITUTIONS?', 120]],
+    s16_balance: [[109, 110, 'IS ONE NATION, ONE ELECTION A GOOD IDEA?', 900]],
+  };
+  for (const [id, keys] of Object.entries(KEYS)) {
+    const scene = SW.SCENES[id]; must(scene, 'no scene ' + id);
+    SW.SCENES[id] = function (tl, ctx, layer, t) {
+      scene(tl, ctx, layer, t);
+      const T = (n) => t.p(n) - t.start, END = t.end - t.start + 1.2, kt = texts(layer);
+      for (const [a, b, s, top = 880] of keys) kt.add(`<span style="background:rgba(16,30,39,0.82);padding:10px 28px;border-radius:6px">${s}</span>`,
+        { left: '160px', top: top + 'px', width: '1600px', textAlign: 'center', font: '700 52px var(--font-text)', color: P.cream },
+        T(a) + 0.1, b ? T(b) - 0.2 : 1e9);
+      run(tl, t, END, (time) => kt.update(time));
+    };
+  }
 })();
